@@ -2,9 +2,6 @@ by Kyle Steinfeld
 # A Local Implementation of DrawFast by TLDraw
 
 
-![Screenshot 2023-08-19 112441](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/d684c07d-e479-42f1-8c28-ae7cb01611f8)
-
-
 _[include a "splash image" here]_
 
 ## Rationale & Intended Outcomes
