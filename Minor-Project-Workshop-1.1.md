@@ -1,4 +1,4 @@
 # Placeholder Title (Author, Author)
-## Minor Project Workshop 1.1 
+The authors of this workshop should add their "worksheet" content here. 
 
-TODO: The authors of this workshop should add their content here. To preserve the links here on our class wiki, do not rename this page.
+NOTE: To preserve the links here on our class wiki, **do not rename this page**.
