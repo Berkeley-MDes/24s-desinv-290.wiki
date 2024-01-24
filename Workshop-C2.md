@@ -1,5 +1,5 @@
 by Kyle Steinfeld
-# A Local Implementation of DrawFast by TLDraw (Kyle Steinfeld)
+# A Local Implementation of DrawFast by TLDraw
 
 _[include a "splash image" here]_
 
