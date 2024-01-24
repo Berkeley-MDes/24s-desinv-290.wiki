@@ -1,6 +1,6 @@
 This page indexes documentation 'worksheets' and 'problem sets' related to our minor project workshops.
 
-## Sample
+## Workshop Group 0
 * [0.1 A Local Implementation of DrawFast by TLDraw (Kyle Steinfeld)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Minor-Project-Workshop-0.1)
 
 ## Workshop Group 1 (Week 6)
