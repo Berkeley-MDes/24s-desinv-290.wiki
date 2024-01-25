@@ -1,8 +1,8 @@
 by Kyle Steinfeld
 # A Local Implementation of DrawFast by TLDraw
 
+![tldraw](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/20ab3fdb-68e9-4b18-8fad-3846f79292ae)
 
-_[include a "splash image" here]_
 
 ## Rationale & Intended Outcomes
 _add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
