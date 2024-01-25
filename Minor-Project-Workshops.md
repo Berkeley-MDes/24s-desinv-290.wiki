@@ -1,7 +1,5 @@
 This page indexes documentation 'worksheets' and 'problem sets' related to our minor project workshops.
 
-## Core Workshops
-* [C2 A Local Implementation of DrawFast by TLDraw (Kyle Steinfeld)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-C2)
 
 ## Workshop Group 1 (Week 6)
 * [1.1 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-M1.1)
