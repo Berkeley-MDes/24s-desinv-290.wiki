@@ -35,19 +35,34 @@ In advance of this workshop, students should complete the following steps:
 
 ### 1. Clone the Repo
 
-#### Background
+#### Explainer
+To complete this step, we need to hold a conceptual understanding of **version control systems**, and a working understanding of "GitHub". 
+
+GitHub is a web-based platform widely used for version control and collaborative software development. First launched in 2008 and now a subsidiary of Microsoft, GitHub hosts code repositories using Git, a distributed version control system, and offers tools for source code management, issue tracking, and code review, making it an essential resource for developers and teams working on projects ranging from small personal endeavors to large-scale enterprise applications.
+
 
 ### 2. Get a Fal key
+To complete this step, we need to hold a conceptual understanding of a **web "microservice"**, and a working understanding of something called "Fal". 
 
-#### Background
+#### Explainer
+Fal is a serverless “microservice” platform that lets software developers author and run ML models on the cloud, and access these models via an API. See Replicate.
+
+
 
 ### 3. Setup environment variables
 
-#### Background
+#### Explainer
+To complete this step, we need to hold a conceptual understanding of **how web frameworks are structured**, and a working understanding of something called an "environment variable" in relation to three interconnected technologies used in web development - Node.js, React, and Next.js. In very broad terms:
+* [Node.js](https://nodejs.org/en) is a JavaScript runtime environment that allows JavaScript to run on a server (rather than on your browser).
+* [React is](https://react.dev/) a JavaScript library for building user interfaces, primarily for single-page applications.
+* [Next.js](https://nextjs.org/) is a React framework that provides additional structure and features for building React applications.
+
 
 ### 4. Build and Run
 
-#### Background
+#### Explainer
+To complete this step, we need to hold a conceptual understanding of **local development servers**, and a working understanding of interacting via something called the "command line" in a shell environment. 
+
 
 
 # Problem Set
