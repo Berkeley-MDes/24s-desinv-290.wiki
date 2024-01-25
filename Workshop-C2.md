@@ -35,12 +35,19 @@ In advance of this workshop, students should complete the following steps:
 
 ### 1. Clone the Repo
 
+#### Background
+
 ### 2. Get a Fal key
+
+#### Background
 
 ### 3. Setup environment variables
 
+#### Background
+
 ### 4. Build and Run
 
+#### Background
 
 
 # Problem Set
