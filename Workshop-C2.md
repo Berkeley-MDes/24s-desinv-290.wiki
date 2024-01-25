@@ -15,6 +15,7 @@ After completing this workshop, students should understand:
 * Basic usage of Visual Studio Code
 * The commands to build and run a local Next.js app
 
+
 ## Resources
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
 
@@ -30,8 +31,15 @@ In advance of this workshop, students should complete the following steps:
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
+
+### 1. Clone the Repo
+
+### 2. Get a Fal key
+
+### 3. Setup environment variables
+
+### 4. Build and Run
 
 
 
@@ -51,4 +59,6 @@ _this is the "main" body of the problem set - articulate the steps to complete t
 _describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
 
 
+# Disclosure
+This tutorial was shamelessly ripped from [TLDraw's existing tutorial](https://tldraw.notion.site/Draw-Fast-help-038edf9a982847e19df078854c54c8dd). This is setting a bad example for students who might be looking to this worksheet as an example of how to prepare for their own workshops, as we expect students to be much less shameless, and to develop their own workshop content.
 
