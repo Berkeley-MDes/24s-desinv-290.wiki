@@ -7,14 +7,26 @@ by Kyle Steinfeld
 ## Rationale & Intended Outcomes
 In this workshop, we build a prototype web app using the tldraw library - a tool for creating whiteboards and other infinite canvases. By being "thrown headlong" into the world of web application development, we aim to build familiarity with and practical knowledge in developing apps for the modern web. More than developing deep knowledge, through this workshop students will **get to know what it "feels like"** to work through certain aspects of web development - such as GitHub repository cloning, command line operations, and Next.js apps. 
 
+The primary outcome of this workshop is **a locally-running web app that integrates real-time image-to-image translation with a 'whiteboard' style drawing interface**.
+
+After completing this workshop, students should understand:
+* How to clone an existing repository in GitHub
+* Basic command line interface operations
+* Basic usage of Visual Studio Code
+* The commands to build and run a local Next.js app
 
 ## Resources
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
-
+In advance of this workshop, students should complete the following steps:
+* Download and install [Visual Studio Code](https://code.visualstudio.com/download)
+* Download and install [Node.js and NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+* Create a [GitHub account](https://github.com/) if you don't already have one
+* Download and install [GitHub Desktop](https://desktop.github.com/)
+* Create a [Fal](https://www.fal.ai/) account
+* Review the steps outlined on [TLDraw's tutorial](https://tldraw.notion.site/Draw-Fast-help-038edf9a982847e19df078854c54c8dd), which this workshop is based upon.
 
 
 ## Walkthrough
