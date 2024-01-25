@@ -5,7 +5,7 @@ by Kyle Steinfeld
 
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+In this workshop, we build a prototype web app using the tldraw library - a tool for creating whiteboards and other infinite canvases. By being "thrown headlong" into the world of web application development, we aim to build familiarity with and practical knowledge in developing apps for the modern web. More than developing deep knowledge, through this workshop students will **get to know what it "feels like"** to work through certain aspects of web development - such as GitHub repository cloning, command line operations, and Next.js apps. 
 
 
 ## Resources
