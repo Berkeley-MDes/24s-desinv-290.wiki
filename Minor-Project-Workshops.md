@@ -2,7 +2,7 @@ This page indexes documentation 'worksheets' and 'problem sets' related to our m
 
 
 ## Workshop Group 1 (Week 6)
-* [1.1 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-M1.1)
+* [1.1 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/_Workshop-M1.1)
 * [1.2 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-M1.2)
 * [1.3 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-M1.3)
 * [1.4 Placeholder Title (Author, Author)](https://github.com/Berkeley-MDes/24s-desinv-290/wiki/Workshop-M1.4)
