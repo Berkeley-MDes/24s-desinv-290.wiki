@@ -98,6 +98,9 @@ To complete this step, we need to hold a conceptual understanding of **how web f
 
 ### 4. Build and Run
 
+Open a command line interface on your computer, and complete the following steps:
+
+
 #### Explainer
 To complete this step, we need to hold a conceptual understanding of **local development servers**, and a working understanding of interacting via something called the "command line" in a shell environment. 
 
