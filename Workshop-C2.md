@@ -63,7 +63,7 @@ Assuming that you already have an account set up with Fal, complete these steps 
 * The key will now be displayed (it looks like a long string of letters and numbers). Copy this to the clipboard (you can click "copy key", and paste it into a scratch file. This is your only chance to do so - the key can not be displayed like this again.
 * You'll know things have worked if you see a new entry in the "keys" list on Fal, as seen in the second screenshot below.
 
-<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/0009c9a1-30a2-4245-a401-5ca94415e5a9" width="26%">
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/0009c9a1-30a2-4245-a401-5ca94415e5a9" width="50%">
 <img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/d7789769-88b7-466a-9064-c5e5bf4cc3ae" width="75%">
 
 
