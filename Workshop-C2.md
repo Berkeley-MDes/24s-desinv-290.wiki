@@ -97,8 +97,26 @@ To complete this step, we need to hold a conceptual understanding of **how web f
 
 
 ### 4. Build and Run
+Still working in Visual Studio Code, complete the following steps:
+* Open a Terminal in VS Code.
+   * Alternatively, you can work in a CLI on your computer such as the Command Prompt or Powershell in Windows, or Terminal in MacOS)
+* Ensure that you are working in the **"Repo Directory"**.
+   * VS Code should take you there by default. There are different ways to navigate to directory locations depending on your OS and the CLI you choose.
+* Invoke the following command. This is an NPM command that initiates a process that downloads and "installs" to the local file system all the dependencies listed in a project's package.json file. This ensures that all necessary packages and libraries are available in the project for it to run correctly.
+`npm install`
 
-Open a command line interface on your computer, and complete the following steps:
+If everything goes well, you should see some positive-sounding messages in the console, such as: `added 373 packages, and audited 374 packages in 39s`.
+
+* Invoke this last command. This is an NPM command that starts the "development" server, with certain features (e.g. hot reloading and detailed error reporting) that allow developers to see and test changes in real-time.
+`npm run dev`
+
+
+If everything goes well, this command will continue to run until you explicitly stop it, and will "serve up" a local website that you can access in your browser. The URL for this website should be displayed in the terminal. For me, this is [`http://localhost:3000`](http://localhost:3000), but it may be different for you. When you first navigate to this URL, it may take some time to load. 
+
+* When you're ready to stop your server, you can do so by invoking `cntl+C`, and you can start it again by invoking `npm run dev`.
+
+
+
 
 
 #### Explainer
