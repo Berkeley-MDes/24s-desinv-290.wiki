@@ -35,6 +35,17 @@ In advance of this workshop, students should complete the following steps:
 
 ### 1. Clone the Repo
 
+ In GitHub Desktop:
+* Go to File->Clone Repository
+* In the "Repository URL" field enter: `https://github.com/tldraw/draw-fast`
+* In the "Local Path" field enter the location that you store GitHub repos locally. Let's call this location the **"Repo Directory"**. If you don't know what that means, use the default location, but be sure to take note of this directory location.
+* Click "clone" and wait.
+* You'll know things have worked if you see stuff in the **Repo Directory** in your file browser.
+
+
+![Screenshot 2024-01-25 171958](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/f3596dfd-02fd-404b-b85f-8c61c63dcda2)
+
+
 #### Explainer
 To complete this step, we need to hold a conceptual understanding of **version control systems**, and a working understanding of "GitHub". 
 
