@@ -55,7 +55,20 @@ GitHub is a web-based platform widely used for version control and collaborative
 ### 2. Get a Fal key
 To complete this step, we need to hold a conceptual understanding of a **web "microservice"**, and a working understanding of something called "Fal". 
 
+Assuming that you already have an account set up with Fal, complete these steps in a web browser:
+* Head to [`https://www.fal.ai/dashboard/keys`](https://www.fal.ai/dashboard/keys)
+* Click the "Add Key" button.
+* Make sure the "Scope" of this key is set to "API". Name the key whatever you'd like in the "Alias" field, and click the "Create Key" button.
+* The key will now be displayed (it looks like a long string of letters and numbers). Copy this to the clipboard (you can click "copy key", and paste it into a scratch file. This is your only chance to do so - the key can not be displayed like this again.
+* You'll know things have worked if you see a new entry in the "keys" list on Fal, as seen in the second screenshot below.
+
+
+![Screenshot 2024-01-25 172502](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/0009c9a1-30a2-4245-a401-5ca94415e5a9)
+![Screenshot 2024-01-25 172850](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/d7789769-88b7-466a-9064-c5e5bf4cc3ae)
+
+
 #### Explainer
+
 Fal is a serverless “microservice” platform that lets software developers author and run ML models on the cloud, and access these models via an API. See Replicate.
 
 
