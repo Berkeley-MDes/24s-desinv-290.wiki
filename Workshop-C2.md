@@ -42,8 +42,9 @@ In advance of this workshop, students should complete the following steps:
 * Click "clone" and wait.
 * You'll know things have worked if you see stuff in the **Repo Directory** in your file browser.
 
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/f3596dfd-02fd-404b-b85f-8c61c63dcda2e" width="50%">
 
-![Screenshot 2024-01-25 171958](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/f3596dfd-02fd-404b-b85f-8c61c63dcda2)
+
 
 
 #### Explainer
@@ -62,18 +63,31 @@ Assuming that you already have an account set up with Fal, complete these steps 
 * The key will now be displayed (it looks like a long string of letters and numbers). Copy this to the clipboard (you can click "copy key", and paste it into a scratch file. This is your only chance to do so - the key can not be displayed like this again.
 * You'll know things have worked if you see a new entry in the "keys" list on Fal, as seen in the second screenshot below.
 
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/0009c9a1-30a2-4245-a401-5ca94415e5a9" width="25%">
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/d7789769-88b7-466a-9064-c5e5bf4cc3ae" width="50%">
 
-![Screenshot 2024-01-25 172502](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/0009c9a1-30a2-4245-a401-5ca94415e5a9)
-![Screenshot 2024-01-25 172850](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/d7789769-88b7-466a-9064-c5e5bf4cc3ae)
 
 
 #### Explainer
 
-Fal is a serverless “microservice” platform that lets software developers author and run ML models on the cloud, and access these models via an API. See Replicate.
+Fal is a serverless “microservice” platform that lets software developers author and run ML models on the cloud, and access these models via an API. 
 
 
 
 ### 3. Setup environment variables
+
+Assuming that you already have Visual Studio Code installed, complete these steps:
+* Open Visual Studio Code.
+* Select "File->Open Folder", and open the **"Repo Directory"** established in step 1. The "explorer" view on VS Code should display something like this:
+
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/3cfd9a17-a1fb-4af1-945b-5700742833c2" width="25%">
+
+
+* Create a new empty file in the **"Repo Directory"** called `.env`. 
+   * One way to do this is by right-clicking in an empty part of the "explorer" view shown above (for me, that's just below the `tsconfig.json` file, and invoking "New File".
+* Edit this file in VSCode to contain a single line of text that reads as follows (replacing the `[your key]` with the key you created in step 2 (your file shouldn't have the square-brackets shown below - those are just to indicate the portion to replace):
+`FAL_KEY=[your_key]`
+
 
 #### Explainer
 To complete this step, we need to hold a conceptual understanding of **how web frameworks are structured**, and a working understanding of something called an "environment variable" in relation to three interconnected technologies used in web development - Node.js, React, and Next.js. In very broad terms:
