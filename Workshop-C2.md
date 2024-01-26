@@ -1,7 +1,8 @@
 by Kyle Steinfeld
 # A Local Implementation of DrawFast by TLDraw
 
-![tldraw](https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/20ab3fdb-68e9-4b18-8fad-3846f79292ae)
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/20ab3fdb-68e9-4b18-8fad-3846f79292ae" width="75%">
+
 
 
 ## Rationale & Intended Outcomes
@@ -113,7 +114,7 @@ If everything goes well, you should see some positive-sounding messages in the c
 
 If everything goes well, this command will continue to run until you explicitly stop it, and will "serve up" a local website that you can access in your browser. The URL for this website should be displayed in the terminal. For me, this is [`http://localhost:3000`](http://localhost:3000), but it may be different for you. When you first navigate to this URL, it may take some time to load. 
 
-* When you're ready to stop your server, you can do so by invoking `cntl+C`, and you can start it again by invoking `npm run dev`.
+* When you're ready to stop your server, you can do so by invoking `cntl+C` and responding `Y` to the prompt. You can start it again by invoking `npm run dev`.
 
 
 
