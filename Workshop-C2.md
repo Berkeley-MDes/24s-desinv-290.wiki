@@ -126,19 +126,32 @@ To complete this step, we need to hold a conceptual understanding of **local dev
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+In this problem set, students demonstrate that they are able to implement a local version of a pre-built prototype web app. 
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+The primary outcome of this workshop is a web app that runs locally on the student's computer, and that integrates real-time image-to-image translation with a 'whiteboard' style drawing interface. This web app has been "pre-built" by TLDraw, and posted to a repository on GitHub. 
+
+By completing this problem set, students demonstrate competency in:
+* cloning existing repositories from GitHub
+* working with files and directories in Visual Studio Code
+* configuring the environment variables for a Next.js app
+* executing basic command line interface operations
+* building and running a local Next.js app
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+To demonstrate that they've successfully implemented the "Draw Fast" application, students are required to post an animated GIF of their use of this application.
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+1. Implement a local version of the Draw Fast web app, as described above.
+2. If you don't already have a way of capturing your screen as an animated GIF, download [LICEcap](https://www.cockos.com/licecap/) and install it.
+3. With the Fast Draw app running, create an animated GIF of the composition of a sketch along with the synthetic interpretation of this sketch (as shown in the "splash image" of this assignment). 
+4. Upload your animated GIF to the submission page for this problem set.
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+* 0 pts - No attempt.
+* 6 pts - Deliverables are incomplete or submitted after the deadline.
+* 9 pts - A complete set of deliverables submitted on time.
+* 10 pts - All steps completed on time, with a super cool sketch / awesome image resulting.
 
 
 # Disclosure
