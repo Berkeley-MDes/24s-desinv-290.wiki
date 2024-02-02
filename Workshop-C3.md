@@ -1,6 +1,7 @@
 by Kyle Steinfeld
 # Running Stable Diffusion via AUTOMATIC1111 on Google Colab
 
+<img width="907" alt="Screenshot 2024-02-01 200532" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/ed3fab9e-ef45-47f6-af45-5b128128dd9a">
 
 
 ## Rationale & Intended Outcomes
@@ -44,7 +45,8 @@ In advance of this workshop, students should complete the following steps:
 <img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/88400794-7e13-4e2a-acc6-ea0992ed68f2" width="75%">
 
 
-
+* If you're using SDXL, don't forget to change the resolution to 1024x1024.
+* To avoid using compute credits unnecessarily, don't forget to shut down your cloud computer in Google Colab by going to the menu, and selecting Runtime->Disconnect and Delete Runtime.
 
 
 # Problem Set
