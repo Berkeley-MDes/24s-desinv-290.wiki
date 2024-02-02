@@ -18,7 +18,7 @@ After completing this workshop, students should understand:
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+* See [TLDraw's tutorial](https://tldraw.notion.site/Draw-Fast-help-038edf9a982847e19df078854c54c8dd), which this workshop is based upon.
 
 
 ## Preparatory Steps
@@ -28,7 +28,7 @@ In advance of this workshop, students should complete the following steps:
 * Create a [GitHub account](https://github.com/) if you don't already have one
 * Download and install [GitHub Desktop](https://desktop.github.com/)
 * Create a [Fal](https://www.fal.ai/) account
-* Review the steps outlined on [TLDraw's tutorial](https://tldraw.notion.site/Draw-Fast-help-038edf9a982847e19df078854c54c8dd), which this workshop is based upon.
+
 
 
 ## Walkthrough
