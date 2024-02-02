@@ -20,8 +20,7 @@ After completing this workshop, students should understand:
 **NOTE:** *Running AUTOMATIC111 on Google Colab requires a 'Colab Pro' account. Sadly, campus does not allow us to pay for Colab Pro using our berkeley.edu Google accounts. As such, to follow along with this tutorial, you must 1) use a non-berkeley Google account (such as your personal gmail) and 2) sign up for Colab Pro (using the link in the "resources" section below) using this account. I suggest making the minimal purchase of $10 worth of credits.*
 
 ## Resources
-* The [C3 Workshop Resources Folder](https://drive.google.com/drive/folders/12fvl-XPLg2kH_FTAoXmJonv_ALOXjoW2), which can be found in the [ARCH 229 / DESINV 290 Instructional Resources](https://drive.google.com/drive/folders/1s8OqCJ_jh9pbDe4AEcgg8X0edlpLcYKX?usp=drive_link) folder on Google Drive.
-* The [AUTOMATIC1111.ipynb](https://colab.research.google.com/drive/1DmqFxHIgwGDDrmMXsjghlXGGy8-_LK83?usp=drive_link) notebook, which contains most of the instruction for this workshop.
+* The **[AUTOMATIC1111.ipynb](https://colab.research.google.com/drive/1DmqFxHIgwGDDrmMXsjghlXGGy8-_LK83?usp=drive_link) notebook**, which contains most of the instruction for this workshop.
 * The [Google Colab Pro Signup Page](https://colab.research.google.com/signup) - be sure to use a non-berkeley email for this.
 * The [Stable Diffusion Art Guide to AUTOMATIC1111](https://stable-diffusion-art.com/automatic1111-colab/)
 * For those that are interested in running AUTOMATIC1111 on their local GPU, see the following guides:
