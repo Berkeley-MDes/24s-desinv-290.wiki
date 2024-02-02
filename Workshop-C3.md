@@ -1,7 +1,6 @@
 by Kyle Steinfeld
 # Running Stable Diffusion via AUTOMATIC1111 on Google Colab
 
-<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/88400794-7e13-4e2a-acc6-ea0992ed68f2" width="75%">
 
 
 ## Rationale & Intended Outcomes
@@ -28,6 +27,8 @@ After completing this workshop, students should understand:
 * For those that are interested in running AUTOMATIC1111 on their local GPU, see the following guides:
   * The [Stable Diffusion Art Guide to running AUTOMATIC1111 on Windows](https://stable-diffusion-art.com/install-windows/) 
   * The [Stable Diffusion Art Guide to running AUTOMATIC1111 on Mac](https://stable-diffusion-art.com/install-mac/)
+  * There are a number of setup guides available on the [AUTOMATIC1111 GitHub Wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki)
+* For a complete tour of the features of AUTOMATIC1111, see the [Feature Showcase Page](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features)
 
 ## Preparatory Steps
 In advance of this workshop, students should complete the following steps:
@@ -38,8 +39,11 @@ In advance of this workshop, students should complete the following steps:
 
 ## Walkthrough
 
+**this is a stub. return here for a full walkthrough**
+**in class, we will use the Colab Notebook for our walkthrough**
 
-### 1. Clone the Repo
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/2659599/88400794-7e13-4e2a-acc6-ea0992ed68f2" width="75%">
+
 
 
 
