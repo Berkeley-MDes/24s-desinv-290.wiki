@@ -1,4 +1,4 @@
-by Author & Author
+by ZHANG Yuechao & LU Cing
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
