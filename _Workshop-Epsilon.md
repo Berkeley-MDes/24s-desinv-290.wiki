@@ -1,4 +1,4 @@
-by Author & Author
+by LEEM Yoojin & KIM Rayoung (Ray)
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
