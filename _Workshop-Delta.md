@@ -1,4 +1,4 @@
-by Author & Author
+by SITA John & CHEN Jeremy
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
