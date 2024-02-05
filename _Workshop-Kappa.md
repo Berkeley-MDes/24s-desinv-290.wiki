@@ -1,4 +1,4 @@
-by Author & Author
+by MRIZIQ Amer
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
