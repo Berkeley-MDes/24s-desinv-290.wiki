@@ -1,4 +1,4 @@
-by Author & Author
+by GUO Fang & MACMURRAY Hannah
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
