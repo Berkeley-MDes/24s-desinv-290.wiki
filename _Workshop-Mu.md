@@ -1,4 +1,4 @@
-by Author & Author
+by SUN Yuhang & LESLIE Monica
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
