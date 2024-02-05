@@ -1,4 +1,4 @@
-by Author & Author
+by GU Mingzhou (Ming) & LIN Yibo
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
