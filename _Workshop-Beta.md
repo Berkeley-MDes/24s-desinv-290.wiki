@@ -1,4 +1,4 @@
-by Author & Author
+by CAI Wenzhuo (Vence) & ZHAO Wenteng
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
