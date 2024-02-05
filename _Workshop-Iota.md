@@ -1,4 +1,4 @@
-by Author & Author
+by FU Zhongyuan & CHIGHITASHVILI Ana
 # Placeholder Workshop Title
 
 _[include a "splash image" here]_
