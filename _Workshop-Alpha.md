@@ -1,22 +1,48 @@
 by RIETSCHEL Moritz & WANG Shaoyi
-# Placeholder Workshop Title
+# Open AI in Grasshopper
 
 _[include a "splash image" here]_
-
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
+<img src="https://drive.google.com/drive/u/1/folders/1oNphvN_qw8fvD2sCXfI3u8VXgUrvEGal" width="75%">
 
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+
+In this workshop, we will call on OpenAI API in Grasshopper by editing a Python 3 component. By bringing OpenAI's cutting-edge capabilities into the Grasshopper environment, we unlock a powerful assistant for solving complex design challenges. This unique combination not only enhances our design toolkit but also deepens our comprehension of Large Language Models (LLMs) and their application in creative problem-solving. Through hands-on experience, this workshop also provides a step toward the major project, gaining insights into the practical applications of AI.
+
+The primary outcome of this workshop is running ChatGPT/DALLE locally on your computer in Grasshopper, and calculating the embodied carbon of a building using a custom AI agent. 
+
+After this workshop, students will be able to:
+* Call on OpenAI API in Python environment via Grasshopper
+* Generate text/images from prompts in Grasshopper
+* Building a custom AI Agent that combines database information with LLM reasoning
+* Interact with the custom agent directly from Grasshopper 
+
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+
+[Text/Image generation](https://platform.openai.com/docs/api-reference)
+
+[Grasshopper Python Scripts](https://developer.rhino3d.com/guides/rhinopython/your-first-python-script-in-grasshopper/)
+
+[Assistants](https://platform.openai.com/docs/assistants/overview)
+
+[Free embodied carbon database ICE](https://circularecology.com/embodied-carbon-footprint-database.html)
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
+In advance of this workshop, students should complete the following steps:
+* Install[** Rhino 8**](https://www.rhino3d.com/download/) (Download a 90-day trial Version for free, **Rhino 7 does not work for this workshop**)
+  * Recommend: Install Bitmap Plus in PackageManager
+  * Search “PackageManager” in Rhino Command line 
+  * Search “BitmapPlus” and install
+
+  * Restart Rhino
+
+* Buy some [OpenAI credits](https://platform.openai.com/account/billing/overview) (5$ is enough). 
+  *This is not the same as a ChatGPT subscription. Please buy the credits at least one day before the workshop, they take some time to show up in your account.
+* Make sure you have administrator privileges on your computer
 
 
 
