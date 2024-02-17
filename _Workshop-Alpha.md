@@ -3,6 +3,8 @@ by RIETSCHEL Moritz & WANG Shaoyi
 
 <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/9.gif?raw=true" width="75%">
 
+
+
 ## Rationale & Intended Outcomes
 
 In this workshop, we will call on OpenAI API in Grasshopper by editing a Python 3 component. By bringing OpenAI's cutting-edge capabilities into the Grasshopper environment, we unlock a powerful assistant for solving complex design challenges. This unique combination not only enhances our design toolkit but also deepens our comprehension of Large Language Models (LLMs) and their application in creative problem-solving. Through hands-on experience, this workshop also provides a step toward the major project, gaining insights into the practical applications of AI.
@@ -16,6 +18,8 @@ After this workshop, students will be able to:
 * Interact with the custom agent directly from Grasshopper 
 
 
+
+
 ## Resources
 
 [Text/Image generation](https://platform.openai.com/docs/api-reference)
@@ -25,6 +29,8 @@ After this workshop, students will be able to:
 [Assistants](https://platform.openai.com/docs/assistants/overview)
 
 [Free embodied carbon database ICE](https://circularecology.com/embodied-carbon-footprint-database.html)
+
+
 
 
 ## Preparatory Steps
@@ -50,7 +56,11 @@ In advance of this workshop, students should complete the following steps:
 * Make sure you have administrator privileges on your computer.
 
 
+
+
 ## Walkthrough
+
+
 
 ### Part 1: ChatGPT and DALL·E in Grasshopper
 
@@ -69,7 +79,6 @@ In advance of this workshop, students should complete the following steps:
       
     <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/5.png?raw=true" width="30%">
 
-    
 #### 3. ChatGPT in Grasshopper
 
 * Attach panels, sliders, and toggles to the component for text generation
@@ -119,6 +128,21 @@ if run == True:
 ```
 * Click "run" (the green button), and close the script window
 * Type your prompt in the "prompt" panel and turn the toggle to "True". Enjoy!
+
+
+#### Explainer
+
+The code here consists of four parts. 
+
+First is importing the OpenAI library. Usually, we install the library in the terminal by 
+```
+pip install openai
+```
+But in Grasshopper, as we don't have the terminal to install libraries, we can input this code at the beginning to import OpenAI (This only works in Rhino 8):
+```
+#requirements: openai==0.28.0
+```
+Next is inserting your API key. Then, we defined the generate_text function, in which we can modify messages and settings sending to ChatGPT. Finally, we run the function when the toggle is "True" and the API key is provided.
 
 
 #### 4. DALLE in Grasshopper
@@ -178,8 +202,17 @@ if run == True:
         response = "no key"
 ```
 
-#### Part 2: Interact with a local assistant to solve design problems
+#### Explainer
+DALLE responds with a URL of the generated image, so our main purpose is to get the URL and transform it into a format that Grasshopper can read. Thus, we imported a bunch of libraries that are available in Grasshopper, then turned the image in the URL to bitmap format and visualized it through the plugin BitmapPlus. 
+
+
+
+
+
+### Part 2: Interact with a local assistant to solve design problems
 **Mo**
+
+
 
 
 
