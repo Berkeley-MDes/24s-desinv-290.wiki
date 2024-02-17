@@ -19,7 +19,6 @@ After this workshop, students will be able to:
 * Interact with the custom agent directly from Grasshopper 
 
 
-
 ## Resources
 
 [Text/Image generation](https://platform.openai.com/docs/api-reference)
@@ -33,39 +32,194 @@ After this workshop, students will be able to:
 
 ## Preparatory Steps
 In advance of this workshop, students should complete the following steps:
-* Install[** Rhino 8**](https://www.rhino3d.com/download/) (Download a 90-day trial Version for free, **Rhino 7 does not work for this workshop**)
+* Install [Rhino 8](https://www.rhino3d.com/download/) (Download a 90-day trial Version for free, **Rhino 7 does not work for this workshop**)
   * Recommend: Install Bitmap Plus in PackageManager
-  * Search “PackageManager” in Rhino Command line 
-  * Search “BitmapPlus” and install
 
-  * Restart Rhino
+    * Search “PackageManager” in Rhino Command line 
+
+        <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/1.png?raw=true" width="20%">
+
+    * Search “BitmapPlus” and install
+      
+        <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/2.png?raw=true" width="20%">
+    * Restart Rhino
 
 * Buy some [OpenAI credits](https://platform.openai.com/account/billing/overview) (5$ is enough). 
-  *This is not the same as a ChatGPT subscription. Please buy the credits at least one day before the workshop, they take some time to show up in your account.
-* Make sure you have administrator privileges on your computer
+  * This is not the same as a ChatGPT subscription. Please buy the credits at least one day before the workshop, they take some time to show up in your account.
 
+     <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/3.png?raw=true" width="40%">
+
+
+* Make sure you have administrator privileges on your computer.
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+
+### Part 1: ChatGPT and DALL·E in Grasshopper
+
+#### 1. Open Rhino 8 and Grasshopper
+
+* Remember to right-click -> run as administrator
+
+#### 2. Create Python 3 components in Grasshopper
+
+* Drag the Maths -> Python 3 Script Component
+* Zoom in the component and add the number of inputs and outputs by clicking on the black “+” (We need 3 inputs and 2 outputs)
+      
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/4.png?raw=true" width="10%">
+
+* Right-click on each input/output, and change their names as follows (we need two components, one for text and one for image, do it by ctrl-c and ctrl-v):
+      
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/5.png?raw=true" width="30%">
+
+    
+#### 3. ChatGPT in Grasshopper
+
+* Attach panels, sliders, and toggles to the component for text generation
+  * Make sure the toggle is False before you start
+
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/6.png?raw=true" width="30%">
+
+* Input your API key
+  * Go to https://platform.openai.com/api-keys and get an API key
+  * Copy and paste your API key into the "api" panel
+
+* Double-click on the component to open the script window, then copy and paste the Python code:
+
+```python
+#! python3
+#requirements: openai==0.28.0
+import openai
+
+#set your key
+openai.api_key=api
+
+#for text generation
+def generate_text(prompt):
+
+    messages=[{"role": "assistant",
+      "content": "\n\nHello there, how may I assist you today?"}]
+    messages.append({"role":"user", "content": prompt})
+
+    response = openai.ChatCompletion.create(
+        model="gpt-3.5-turbo",
+        messages = messages,
+        max_tokens=1024,
+        n=1,
+        stop=None,
+        temperature=0.4
+    )
+
+    answer = response.choices[0].message.content
+    return answer, response
+
+#run script
+if run == True:
+    if openai.api_key != None:
+        text, response = generate_text(prompt)
+    else:
+        response = "no key"
+```
+* Click "run" (the green button), and close the script window
+* Type your prompt in the "prompt" panel and turn the toggle to "True". Enjoy!
+
+
+#### 4. DALLE in Grasshopper
+* Attach panels, sliders, and toggles to the component for image generation
+  * Make sure the toggle is False before you start
+
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="30%">
+
+* Other steps are the same as in the previous part except for the code:
+```python
+#! python3
+#requirements: openai==0.28.0
+import openai
+
+#Below is for getting image from url
+import System.Drawing as Drawing
+from System import Byte, Array
+from System.IO import MemoryStream
+import requests
+
+#set your key
+openai.api_key=api
+
+#for image generation
+def generate_image(prompt):
+
+    response = openai.Image.create(
+        model = "dall-e-2",
+        prompt = prompt,
+        n=1,
+        size="256x256" 
+        # Must be one of 256x256, 512x512, or 1024x1024 for dall-e-2. 
+        # Must be one of 1024x1024, 1792x1024, or 1024x1792 for dall-e-3 models.
+    )
+
+    url = response.data[0].url
+
+    #get data from url
+    url_get = requests.get(url)
+    url_get.raise_for_status()
+
+    #convert the response's byte content into a .NET Byte array
+    bytes = Array[Byte](url_get.content)
+
+    #create an image from a Byte array using MemoryStream
+    stream = MemoryStream(bytes)
+    bitmap = Drawing.Bitmap(stream)
+    image = bitmap
+
+    return image, response
+
+#run script
+if run == True:
+    if openai.api_key != None:
+        image, response = generate_image(prompt)
+    else:
+        response = "no key"
+```
+
+#### Part 2: Interact with a local assistant to solve design problems
+**Mo**
 
 
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+In this problem set, students demonstrate that they can call on OpenAI in Grasshopper and calculate the carbon footprint of a building by interacting with the assistant.
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+### Part 1: ChatGPT and DALL·E in Grasshopper
+* Creating a Python component that can call on OpenAI API
+* Generating text and images from prompts in Grasshopper
+### Part 2: Interact with an AI Agent to solve design problems
+* Interact with the carbonEstimator Agent to test your setup.
+* Set up your own useful assistant that has access to a database.
+* Show how you can send and receive messages to/from the client in Grasshopper.
+
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+Post a screenshot of the grasshopper canvas including:
+*  Successfully running prompt-to-text component (show both the prompt and the answer)
+*  Successfully running prompt-to-image component (show both the prompt and the image)
+*  Carbon footprint calculation result.  **[Mo]**
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+1. Set OpenAI (here, ChatGPT and DALLE) in Grasshopper by following part 1
+2. Record a GIF of the text and image generation process (as shown in the "splash image" of this assignment)
+3. Interact with the carbonFootprint AI Agent to test the interaction in your Grasshopper.
+4. Set up your own Agent and interact with it from within your script.
+
+
+
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+* 0 pts - No attempt.
+* 6 pts - Deliverables are incomplete or submitted after the deadline.
+* 9 pts - A complete set of deliverables submitted on time.
+* 10 pts - All steps completed on time, and also made some changes to the model (e.g., using DALLE 3 rather than 2. In this case, students should show the changes in the gif that they submit).
 
 
 
