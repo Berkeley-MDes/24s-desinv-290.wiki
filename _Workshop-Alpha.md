@@ -208,6 +208,7 @@ _this is the "main" body of the problem set - articulate the steps to complete t
 
 
 ## Rubric
+(Deliverables should be submitted by Feb 29 11:59 pm)
 * 0 pts - No attempt.
 * 6 pts - Deliverables are incomplete or submitted after the deadline.
 * 9 pts - A complete set of deliverables submitted on time.
