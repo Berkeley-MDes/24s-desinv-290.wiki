@@ -1,10 +1,7 @@
 by RIETSCHEL Moritz & WANG Shaoyi
 # Open AI in Grasshopper
 
-_[include a "splash image" here]_
-<img src="https://drive.google.com/drive/u/1/folders/1oNphvN_qw8fvD2sCXfI3u8VXgUrvEGal" width="75%">
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
+<img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/9.gif?raw=true" width="75%">
 
 ## Rationale & Intended Outcomes
 
@@ -78,7 +75,7 @@ In advance of this workshop, students should complete the following steps:
 * Attach panels, sliders, and toggles to the component for text generation
   * Make sure the toggle is False before you start
 
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/6.png?raw=true" width="30%">
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/6.png?raw=true" width="50%">
 
 * Input your API key
   * Go to https://platform.openai.com/api-keys and get an API key
@@ -128,7 +125,7 @@ if run == True:
 * Attach panels, sliders, and toggles to the component for image generation
   * Make sure the toggle is False before you start
 
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="30%">
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="50%">
 
 * Other steps are the same as in the previous part except for the code:
 ```python
@@ -202,24 +199,19 @@ In this problem set, students demonstrate that they can call on OpenAI in Grassh
 
 ## Deliverables
 Post a screenshot of the grasshopper canvas including:
-*  Successfully running prompt-to-text component (show both the prompt and the answer)
+*  Successfully running prompt-to-text component (show both the prompt and the text answer)
 *  Successfully running prompt-to-image component (show both the prompt and the image)
 *  Carbon footprint calculation result.  **[Mo]**
 
-## Guidelines
-1. Set OpenAI (here, ChatGPT and DALLE) in Grasshopper by following part 1
-2. Record a GIF of the text and image generation process (as shown in the "splash image" of this assignment)
-3. Interact with the carbonFootprint AI Agent to test the interaction in your Grasshopper.
-4. Set up your own Agent and interact with it from within your script.
-
-
+## Guidelines **[Mo]**
+_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
 
 
 ## Rubric
 * 0 pts - No attempt.
 * 6 pts - Deliverables are incomplete or submitted after the deadline.
 * 9 pts - A complete set of deliverables submitted on time.
-* 10 pts - All steps completed on time, and also made some changes to the model (e.g., using DALLE 3 rather than 2. In this case, students should show the changes in the gif that they submit).
+* 10 pts - All steps completed on time, and also made some changes to the model (e.g., using DALLE 3 rather than 2. In this case, students should show the changes and record a gif for submission).
 
 
 
