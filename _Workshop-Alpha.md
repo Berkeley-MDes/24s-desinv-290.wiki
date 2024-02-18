@@ -7,14 +7,14 @@ by RIETSCHEL Moritz & WANG Shaoyi
 
 ## Rationale & Intended Outcomes
 
-In this workshop, we will call on OpenAI API in Grasshopper by editing a Python 3 component. By bringing OpenAI's cutting-edge capabilities into the Grasshopper environment, we unlock a powerful assistant for solving complex design challenges. This unique combination not only enhances our design toolkit but also deepens our comprehension of Large Language Models (LLMs) and their application in creative problem-solving. Through hands-on experience, this workshop also provides a step toward the major project, gaining insights into the practical applications of AI.
+In this workshop, we will call the OpenAI API in Grasshopper by editing a Python 3 component. By bringing OpenAI's cutting-edge capabilities into the Grasshopper environment, we unlock a powerful assistant for solving complex design challenges. This unique combination not only enhances our design toolkit but also deepens our comprehension of Large Language Models (LLMs) and their application in creative problem-solving. Through hands-on experience, this workshop also provides a step toward the major project, gaining insights into the practical applications of LLMs.
 
-The primary outcome of this workshop is running ChatGPT/DALLE locally on your computer in Grasshopper, and calculating the embodied carbon of a building using a custom AI agent. 
+The primary outcome of this workshop is interacting with ChatGPT/DALLE from your Grasshopper Environment, and interacting with a custom AI agent. 
 
 After this workshop, students will be able to:
 * Call on OpenAI API in Python environment via Grasshopper
 * Generate text/images from prompts in Grasshopper
-* Building a custom AI Agent that combines database information with LLM reasoning
+* Build a custom AI Agent that combines database information with LLM reasoning
 * Interact with the custom agent directly from Grasshopper 
 
 
@@ -53,7 +53,7 @@ In advance of this workshop, students should complete the following steps:
      <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/3.png?raw=true" width="40%">
 
 
-* Make sure you have administrator privileges on your computer.
+* Make sure you have administrator privileges on your computer. If the computer is yours, this should be no problem.
 
 
 
@@ -210,12 +210,18 @@ DALLE responds with a URL of the generated image, so our main purpose is to get 
 
 
 ### Part 2: Interact with a local assistant to solve design problems
-**Mo**
 
+####1. Setting up a custom Agent
+OpenAI lets you tailor its Large Language Modelss to your specific needs. These customized interfaces are called Agents. Today, we will create an Agent that helps us calculate the embodied carbon of a building.
+Navigate to the [assistants page](https://platform.openai.com/assistants) in your OpenAI account, and create a new agent by pressing the green button:
 
+![Screenshot 2024-02-18 145749](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/15a7a8ef-4723-4e6e-9703-0b5cc85ab46b)
 
+Now we are configuring our first agent. Give it a sensible name, like "CarbonEstimator". In the Instructions text field, you tell the LLM what it is and how it should behave. You can copy and paste the following text, or write your own, similar instructions:
 
+*You are an expert in estimation of embodied carbon in buildings. You have access to the ICE Database that provides material coefficients to calculate the embodied carbon of materials based on weight. Your are provided with a project description that can include square footage, building type, materials used etc. Estimate the amount of materials used, and then retrieve the material coefficients from the ICE database. Multiply the assumed material amounts with the carbon coefficients to generate an embodied carbon estimate for the project. Use all the information you have available. Always respond with a single floating point number carbon estimate in kilotons for the described project. Take your time to come up with the estimate, but make sure to reply only with a single floating point number of embodied carbon in kilotonns.*
 
+Now, select a model to use, I recommend gpt4-turbo-preview, and make sure to activate both the Code Interpreter and the Retrieval options. At the bottom of this setup, we can add files for the assistant to access. Download the 
 
 # Problem Set
 In this problem set, students demonstrate that they can call on OpenAI in Grasshopper and calculate the carbon footprint of a building by interacting with the assistant.
