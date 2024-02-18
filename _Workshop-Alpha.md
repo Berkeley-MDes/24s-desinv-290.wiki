@@ -232,9 +232,10 @@ Now, select a model to use, I recommend gpt4-turbo-preview, and make sure to act
 
 If you have added the Instructions, activated Code Interpreter and Retrieval and uploaded the ICE.json file, your agent is done! Copy the agent id to your clipboard.(the long string underneath the title field)
 
+![Recording 2024-02-18 152029](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/4ba158d4-60ce-464d-9c45-702733860234)
 
 
-https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/fe11d3a4-187d-417c-a4be-76bd51bec5f4
+
 
 
 
