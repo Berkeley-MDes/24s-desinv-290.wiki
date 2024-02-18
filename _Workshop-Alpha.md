@@ -229,6 +229,13 @@ Take your time to come up with the estimate, but make sure to reply only with a 
 
 Now, select a model to use, I recommend gpt4-turbo-preview, and make sure to activate both the Code Interpreter and the Retrieval options. At the bottom of this setup, we can add files for the assistant to access. Download this [ICE DATABASE](https://github.com/Berkeley-MDes/24s-desinv-290/files/14324809/ice.json) and upload it to your agent. I used a .csv to .json [converter](https://csvjson.com/csv2json) for this.
 
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/0938a19e-3d45-472a-bdc6-d10153a8bd2f)
+
+If you have added the Instructions, activated Code Interpreter and Retrieval and uploaded the ICE.json file, your agent is done! Copy the agent id to your clipboard.(the long string underneath the title field)
+
+
+https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/f6251169-2609-4253-a9ee-a262471a1ffc
+
 
 
 # Problem Set
