@@ -1417,7 +1417,7 @@ Post a screenshot of the grasshopper canvas including:
 *  Successfully running prompt-to-image component (show both the prompt and the image)
 *  A second screenshot that shows some successful Agent Interaction
 
-## Guidelines **[Mo]**
+## Guidelines
 The problem set consists of completing the rest of the workshop by following the instructions above. By the end, you should be able to interact with your own custom agent from the Grasshopper environment.
 
 
