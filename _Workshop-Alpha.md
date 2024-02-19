@@ -290,10 +290,10 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
             <chunk name="Projection">
               <items count="2">
                 <item name="Target" type_name="gh_drawing_point" type_code="30">
-                  <X>-71</X>
-                  <Y>-3203</Y>
+                  <X>433</X>
+                  <Y>80</Y>
                 </item>
-                <item name="Zoom" type_name="gh_single" type_code="5">0.9031251</item>
+                <item name="Zoom" type_name="gh_single" type_code="5">0.109192885</item>
               </items>
             </chunk>
             <chunk name="Views">
@@ -352,8 +352,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>873</X>
-                          <Y>3687</Y>
+                          <X>644</X>
+                          <Y>197</Y>
                           <W>163</W>
                           <H>35</H>
                         </item>
@@ -361,8 +361,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>873.4061</X>
-                          <Y>3687.156</Y>
+                          <X>644.45355</X>
+                          <Y>197.91772</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -406,8 +406,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>873</X>
-                          <Y>3775</Y>
+                          <X>644</X>
+                          <Y>285</Y>
                           <W>168</W>
                           <H>34</H>
                         </item>
@@ -415,8 +415,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>873.27655</X>
-                          <Y>3775.024</Y>
+                          <X>644.324</X>
+                          <Y>285.78564</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -456,14 +456,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="3">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>770</X>
-                          <Y>3672</Y>
+                          <X>541</X>
+                          <Y>182</Y>
                           <W>80</W>
                           <H>64</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>820</X>
-                          <Y>3704</Y>
+                          <X>591</X>
+                          <Y>214</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -493,14 +493,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3674</Y>
+                                  <X>543</X>
+                                  <Y>184</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3684</Y>
+                                  <X>569</X>
+                                  <Y>194</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -521,14 +521,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3694</Y>
+                                  <X>543</X>
+                                  <Y>204</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3704</Y>
+                                  <X>569</X>
+                                  <Y>214</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -568,14 +568,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3714</Y>
+                                  <X>543</X>
+                                  <Y>224</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3724</Y>
+                                  <X>569</X>
+                                  <Y>234</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -616,14 +616,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>835</X>
-                                  <Y>3674</Y>
+                                  <X>606</X>
+                                  <Y>184</Y>
                                   <W>13</W>
                                   <H>60</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>841.5</X>
-                                  <Y>3704</Y>
+                                  <X>612.5</X>
+                                  <Y>214</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -664,14 +664,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="3">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>578</X>
-                          <Y>3763</Y>
+                          <X>349</X>
+                          <Y>273</Y>
                           <W>124</W>
                           <H>84</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>631</X>
-                          <Y>3805</Y>
+                          <X>402</X>
+                          <Y>315</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -710,14 +710,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>580</X>
-                                  <Y>3765</Y>
+                                  <X>351</X>
+                                  <Y>275</Y>
                                   <W>36</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>599.5</X>
-                                  <Y>3775</Y>
+                                  <X>370.5</X>
+                                  <Y>285</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -746,14 +746,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>580</X>
-                                  <Y>3785</Y>
+                                  <X>351</X>
+                                  <Y>295</Y>
                                   <W>36</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>599.5</X>
-                                  <Y>3795</Y>
+                                  <X>370.5</X>
+                                  <Y>305</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -782,14 +782,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>580</X>
-                                  <Y>3805</Y>
+                                  <X>351</X>
+                                  <Y>315</Y>
                                   <W>36</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>599.5</X>
-                                  <Y>3815</Y>
+                                  <X>370.5</X>
+                                  <Y>325</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -818,14 +818,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>580</X>
-                                  <Y>3825</Y>
+                                  <X>351</X>
+                                  <Y>335</Y>
                                   <W>36</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>599.5</X>
-                                  <Y>3835</Y>
+                                  <X>370.5</X>
+                                  <Y>345</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -853,14 +853,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>646</X>
-                                  <Y>3765</Y>
+                                  <X>417</X>
+                                  <Y>275</Y>
                                   <W>54</W>
                                   <H>40</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>673</X>
-                                  <Y>3785</Y>
+                                  <X>444</X>
+                                  <Y>295</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -888,14 +888,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>646</X>
-                                  <Y>3805</Y>
+                                  <X>417</X>
+                                  <Y>315</Y>
                                   <W>54</W>
                                   <H>40</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>673</X>
-                                  <Y>3825</Y>
+                                  <X>444</X>
+                                  <Y>335</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -937,14 +937,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                     <item name="ScrollRatio" type_name="gh_double" type_code="6">0</item>
                     <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                    <item name="UserText" type_name="gh_string" type_code="10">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</item>
+                    <item name="UserText" type_name="gh_string" type_code="10">enter your api key here</item>
                   </items>
                   <chunks count="2">
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>324</X>
-                          <Y>3712</Y>
+                          <X>95</X>
+                          <Y>223</Y>
                           <W>202</W>
                           <H>49</H>
                         </item>
@@ -952,8 +952,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>324.39542</X>
-                          <Y>3712.3613</Y>
+                          <X>95.44284</X>
+                          <Y>223.12305</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -989,14 +989,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <item name="NickName" type_name="gh_string" type_code="10">Toggle</item>
                     <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                     <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                    <item name="ToggleValue" type_name="gh_bool" type_code="1">true</item>
+                    <item name="ToggleValue" type_name="gh_bool" type_code="1">false</item>
                   </items>
                   <chunks count="1">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>354</X>
-                          <Y>3823</Y>
+                          <X>125</X>
+                          <Y>333</Y>
                           <W>104</W>
                           <H>22</H>
                         </item>
@@ -1028,8 +1028,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>331</X>
-                          <Y>3852</Y>
+                          <X>102</X>
+                          <Y>363</Y>
                           <W>193</W>
                           <H>121</H>
                         </item>
@@ -1037,8 +1037,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>331.89474</X>
-                          <Y>3852.667</Y>
+                          <X>102.94217</X>
+                          <Y>363.4287</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -1075,14 +1075,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <item name="Optional" type_name="gh_bool" type_code="1">false</item>
                     <item name="ScrollRatio" type_name="gh_double" type_code="6">0</item>
                     <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
-                    <item name="UserText" type_name="gh_string" type_code="10">asst_uqiSKVGXHpjws50vbFfegKcI</item>
+                    <item name="UserText" type_name="gh_string" type_code="10">enter your assistant ID here</item>
                   </items>
                   <chunks count="2">
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>338</X>
-                          <Y>3779</Y>
+                          <X>109</X>
+                          <Y>289</Y>
                           <W>152</W>
                           <H>32</H>
                         </item>
@@ -1090,8 +1090,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>338.49976</X>
-                          <Y>3779.2012</Y>
+                          <X>109.54718</X>
+                          <Y>289.9629</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -1131,14 +1131,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="3">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>770</X>
-                          <Y>3760</Y>
+                          <X>541</X>
+                          <Y>270</Y>
                           <W>80</W>
                           <H>64</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>820</X>
-                          <Y>3792</Y>
+                          <X>591</X>
+                          <Y>302</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
@@ -1168,14 +1168,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3762</Y>
+                                  <X>543</X>
+                                  <Y>272</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3772</Y>
+                                  <X>569</X>
+                                  <Y>282</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -1196,14 +1196,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3782</Y>
+                                  <X>543</X>
+                                  <Y>292</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3792</Y>
+                                  <X>569</X>
+                                  <Y>302</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -1243,14 +1243,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>772</X>
-                                  <Y>3802</Y>
+                                  <X>543</X>
+                                  <Y>312</Y>
                                   <W>33</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>798</X>
-                                  <Y>3812</Y>
+                                  <X>569</X>
+                                  <Y>322</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -1291,14 +1291,14 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                             <chunk name="Attributes">
                               <items count="3">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>835</X>
-                                  <Y>3762</Y>
+                                  <X>606</X>
+                                  <Y>272</Y>
                                   <W>13</W>
                                   <H>60</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>841.5</X>
-                                  <Y>3792</Y>
+                                  <X>612.5</X>
+                                  <Y>302</Y>
                                 </item>
                                 <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                               </items>
@@ -1333,8 +1333,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                     <chunk name="Attributes">
                       <items count="6">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>871</X>
-                          <Y>3840</Y>
+                          <X>642</X>
+                          <Y>351</Y>
                           <W>258</W>
                           <H>289</H>
                         </item>
@@ -1342,8 +1342,8 @@ Your Grasshopper Canvas can be the same as in part 1 of this workshop.
                         <item name="MarginRight" type_name="gh_int32" type_code="3">0</item>
                         <item name="MarginTop" type_name="gh_int32" type_code="3">0</item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                          <X>871.62006</X>
-                          <Y>3840.4556</Y>
+                          <X>642.6675</X>
+                          <Y>351.2173</Y>
                         </item>
                         <item name="Selected" type_name="gh_bool" type_code="1">true</item>
                       </items>
