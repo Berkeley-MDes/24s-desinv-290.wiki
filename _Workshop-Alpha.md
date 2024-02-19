@@ -1394,7 +1394,7 @@ If you've made it this far, congratulations! You have successfully completed thi
 ## Common Errors:
 If your python component has an error installing the newer version of the openAI library, navigate to your folder:
 ```
-C:\Users\"Your User Name"\.rhinocode\py39-rh8\site-envs\default-X6MnTTmQ
+C:\Users\%USERNAME%\.rhinocode\py39-rh8\site-envs\default-X6MnTTmQ
 ```
 And delete the two openai folders there. Then, try again.
 
