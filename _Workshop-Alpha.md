@@ -236,6 +236,7 @@ If you have added the Instructions, activated Code Interpreter and Retrieval and
 
 #### 2. Grasshopper Python
 Now, go back to your Rhino8 Grasshopper (Rhino8 is run as administrator!). Your Grasshopper Canvas can be the same as in part 1 of this workshop. We are now copy and pasting the entire xml code block from below directly into your Grasshopper Canvas. You can use the copy-to-clipboard button at the top right corner of the codeblock below. You mustexpand the menu first.
+
 <details>
 
 <summary>The Grasshopper Code</summary>
@@ -1375,6 +1376,11 @@ Now, go back to your Rhino8 Grasshopper (Rhino8 is run as administrator!). Your 
 </Archive>
 ```
 </details>
+
+Here is a GIF that shows you what pasting the code in the Grasshopper Canvas should look like:
+
+![Recording 2024-02-18 173611](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/9c6079e1-cf49-44b1-a97e-c5ccdb569ad6)
+
 
 
 # Problem Set
