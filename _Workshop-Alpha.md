@@ -234,9 +234,8 @@ If you have added the Instructions, activated Code Interpreter and Retrieval and
 
 ![Recording 2024-02-18 152029](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/4ba158d4-60ce-464d-9c45-702733860234)
 
-####2. Grasshopper Python
-Now, go back to your Rhino8 Grasshopper (Rhino8 is run as administrator!).
-Your Grasshopper Canvas can be the same as in part 1 of this workshop. 
+#### 2. Grasshopper Python
+Now, go back to your Rhino8 Grasshopper (Rhino8 is run as administrator!). Your Grasshopper Canvas can be the same as in part 1 of this workshop. We are now copy and pasting the entire xml code block from below directly into your Grasshopper Canvas. You can use the copy-to-clipboard button at the top right corner of the codeblock below. You mustexpand the menu first.
 <details>
 
 <summary>The Grasshopper Code</summary>
