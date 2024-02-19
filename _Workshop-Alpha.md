@@ -238,8 +238,10 @@ If you have added the Instructions, activated Code Interpreter and Retrieval and
 Now, go back to your Rhino8 Grasshopper (Rhino8 is run as administrator!).
 Your Grasshopper Canvas can be the same as in part 1 of this workshop. 
 <details>
+
 <summary>The Grasshopper Code</summary>
-```
+
+```xml
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <Archive name="Root">
   <!--Grasshopper archive-->
