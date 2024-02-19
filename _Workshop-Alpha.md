@@ -230,7 +230,7 @@ Take your time to come up with the estimate, but make sure to reply only with a 
 Now, select a model to use, I recommend gpt4-turbo-preview, and make sure to activate both the Code Interpreter and the Retrieval options. At the bottom of this setup, we can add files for the assistant to access. Download this [ICE DATABASE](https://github.com/Berkeley-MDes/24s-desinv-290/files/14324809/ice.json) and upload it to your agent. I used a .csv to .json [converter](https://csvjson.com/csv2json) for this.
 
 
-If you have added the Instructions, activated Code Interpreter and Retrieval and uploaded the ICE.json file, your agent is done! Copy the agent id to your clipboard.(the long string underneath the title field). Let's move on to Grasshopper!
+If you have added the Instructions, activated Code Interpreter and Retrieval and uploaded the ICE.json file, your agent is done! You will need to come back to get the assistant ID later!(the long string underneath the title). Let's move on to Grasshopper!
 
 ![Recording 2024-02-18 152029](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/4ba158d4-60ce-464d-9c45-702733860234)
 
@@ -1382,6 +1382,21 @@ Here is a GIF that shows you what pasting the code in the Grasshopper Canvas sho
 ![Recording 2024-02-18 173611](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/9c6079e1-cf49-44b1-a97e-c5ccdb569ad6)
 
 
+#### 3. Assistant Grasshopper Interaction
+
+Paste your API code and Assistant ID's in the specific text fields. One you double click the trigger 'go', your Grasshopper will freeze for 1 minute and talk to your OpenAI agent. Make sure you have your API Key, Assistant ID and the input text field updated before enabling it! You should see the responses of your Agent pop up after the one minute timeout:
+
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/309ad66d-c899-41e5-90cf-f456a8b4c6f7)
+
+If you've made it this far, congratulations! You have successfully completed this ambitious workshop!
+
+
+## Common Errors:
+If your python component has an error installing the newer version of the openAI library, navigate to your folder:
+```
+C:\Users\"Your User Name"\.rhinocode\py39-rh8\site-envs\default-X6MnTTmQ
+```
+And delete the two openai folders there. Then, try again.
 
 # Problem Set
 
@@ -1392,20 +1407,18 @@ In this problem set, students demonstrate that they can call on OpenAI in Grassh
 ### Part 1: ChatGPT and DALL·E in Grasshopper
 * Creating a Python component that can call on OpenAI API
 * Generating text and images from prompts in Grasshopper
-### Part 2: Interact with an AI Agent to solve design problems
-* Interact with the carbonEstimator Agent to test your setup.
-* Set up your own useful assistant that has access to a database.
-* Show how you can send and receive messages to/from the client in Grasshopper.
-
+### Part 2: Interact with an AI Agent
+* Setting up a custom OpenAI Agent with a database
+* Calling your own Agent from within Grasshopper
 
 ## Deliverables
 Post a screenshot of the grasshopper canvas including:
 *  Successfully running prompt-to-text component (show both the prompt and the text answer)
 *  Successfully running prompt-to-image component (show both the prompt and the image)
-*  Carbon footprint calculation result.  **[Mo]**
+*  A second screenshot that shows some successful Agent Interaction
 
 ## Guidelines **[Mo]**
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+The problem set consists of completing the rest of the workshop by following the instructions above. By the end, you should be able to interact with your own custom agent from the Grasshopper environment.
 
 
 ## Rubric
