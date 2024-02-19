@@ -1386,7 +1386,9 @@ Here is a GIF that shows you what pasting the code in the Grasshopper Canvas sho
 
 Paste your API code and Assistant ID's in the specific text fields. One you double click the trigger 'go', your Grasshopper will freeze for 1 minute and talk to your OpenAI agent. Make sure you have your API Key, Assistant ID and the input text field updated before enabling it! You should see the responses of your Agent pop up after the one minute timeout:
 
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/309ad66d-c899-41e5-90cf-f456a8b4c6f7)
+![305765839-309ad66d-c899-41e5-90cf-f456a8b4c6f7](https://github.com/Berkeley-MDes/24s-desinv-290/assets/42514380/5c82a5e3-7369-4678-83f4-85897749820e)
+
+
 
 If you've made it this far, congratulations! You have successfully completed this ambitious workshop!
 
