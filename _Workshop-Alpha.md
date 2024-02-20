@@ -1428,7 +1428,7 @@ In this problem set, students demonstrate that they can call on OpenAI in Grassh
 * Calling your own Agent from within Grasshopper
 
 ## Deliverables
-Post two screenshots of the grasshopper canvas including:
+Post two screenshots (or one screenshot with all the contents) of the grasshopper canvas including:
 *  A first screenshot of:
 *  * Successfully running prompt-to-text component (show both the prompt and the text answer)
 *  * Successfully running prompt-to-image component (show both the prompt and the image)
