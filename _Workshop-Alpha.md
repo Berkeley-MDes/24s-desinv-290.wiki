@@ -94,7 +94,7 @@ In advance of this workshop, students should complete the following steps:
 
 <details>
 
-<summary> **Expand to view code** </summary>
+<summary> Expand to view code </summary>
 
 ```python
 #! python3
@@ -162,7 +162,7 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 
 <details>
 
-<summary> **Expand to view code** </summary> 
+<summary> Expand to view code </summary> 
 
 ```python
 #! python3
