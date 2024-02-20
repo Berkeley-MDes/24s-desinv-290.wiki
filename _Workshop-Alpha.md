@@ -92,6 +92,10 @@ In advance of this workshop, students should complete the following steps:
 
 * Double-click on the component to open the script window, then copy and paste the Python code:
 
+<details>
+
+<summary> **Expand to view code** </summary>
+
 ```python
 #! python3
 #requirements: openai==0.28.0
@@ -126,6 +130,9 @@ if run == True:
     else:
         response = "no key"
 ```
+
+</details>
+
 * Click "run" (the green button), and close the script window
 * Type your prompt in the "prompt" panel and turn the toggle to "True". Enjoy!
 
@@ -152,6 +159,11 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
     <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="50%">
 
 * Other steps are the same as in the previous part except for the code:
+
+<details>
+
+<summary> **Expand to view code** </summary> 
+
 ```python
 #! python3
 #requirements: openai==0.28.0
@@ -202,6 +214,8 @@ if run == True:
         response = "no key"
 ```
 
+</details>
+
 #### Explainer
 DALLE responds with a URL of the generated image, so our main purpose is to get the URL and transform it into a format that Grasshopper can read. Thus, we imported a bunch of libraries that are available in Grasshopper, then turned the image in the URL to bitmap format and visualized it through the plugin BitmapPlus. 
 
@@ -211,7 +225,7 @@ DALLE responds with a URL of the generated image, so our main purpose is to get 
 
 ### Part 2: Interact with a local assistant to solve design problems
 
-####1. Setting up a custom Agent
+#### 1. Setting up a custom Agent
 OpenAI lets you tailor its Large Language Modelss to your specific needs. These customized interfaces are called Agents. Today, we will create an Agent that helps us calculate the embodied carbon of a building.
 Navigate to the [assistants page](https://platform.openai.com/assistants) in your OpenAI account, and create a new agent by pressing the green button:
 
@@ -1414,9 +1428,10 @@ In this problem set, students demonstrate that they can call on OpenAI in Grassh
 * Calling your own Agent from within Grasshopper
 
 ## Deliverables
-Post a screenshot of the grasshopper canvas including:
-*  Successfully running prompt-to-text component (show both the prompt and the text answer)
-*  Successfully running prompt-to-image component (show both the prompt and the image)
+Post two screenshots of the grasshopper canvas including:
+*  A first screenshot of:
+*  * Successfully running prompt-to-text component (show both the prompt and the text answer)
+*  * Successfully running prompt-to-image component (show both the prompt and the image)
 *  A second screenshot that shows some successful Agent Interaction
 
 ## Guidelines
