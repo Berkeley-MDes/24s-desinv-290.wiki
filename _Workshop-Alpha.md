@@ -1436,6 +1436,11 @@ Post two screenshots of the grasshopper canvas including:
 
 ## Guidelines
 The problem set consists of completing the rest of the workshop by following the instructions above. By the end, you should be able to interact with your own custom agent from the Grasshopper environment.
+* Follow part 1 and generate text/images from prompts in Grasshopper. After finishing this part, you should have two Python components (one for text and one for image) on your canvas.
+* Take a screenshot of the two components with the inputs and outputs on the same canvas.
+* Follow part 2 and interact with the agent.
+* Take a second screenshot that shows a successful Agent Interaction on your Grasshopper canvas.
+* You can either put everything in one screenshot or take two screenshots and merge them into a single PDF/jpg/PNG document for submission.
 
 
 ## Rubric
