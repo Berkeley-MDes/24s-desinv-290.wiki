@@ -133,6 +133,7 @@ if run == True:
 
 </details>
 
+New code:
 
 <summary> New Code OpenAI 1.12 </summary>
 
@@ -175,6 +176,7 @@ if run == True:
 ```
 
 </details>
+
 * Click "run" (the green button), and close the script window
 * Type your prompt in the "prompt" panel and turn the toggle to "True". Enjoy!
 
