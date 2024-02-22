@@ -133,6 +133,48 @@ if run == True:
 
 </details>
 
+
+<summary> New Code OpenAI 1.12 </summary>
+
+```python
+#! python3
+#requirements: openai==1.12.0
+
+
+import time
+import openai
+
+# gets API Key from environment variable OPENAI_API_KEY
+openai.api_key = api
+
+# For text generation
+def generate_text(prompt):
+
+    messages = [
+        {"role": "system", "content": "You are an assistant skilled in providing detailed explanations and creative responses."},
+        {"role": "user", "content": prompt}
+    ]
+    
+    response = openai.chat.completions.create(
+        model="gpt-3.5-turbo",
+        messages=messages,
+        max_tokens=1024,
+        temperature=0.4
+    )
+
+    # Adjust how the answer is accessed based on the new method's response structure
+    answer = response.choices[0].message.content
+    return answer, response
+
+# Run script
+if run == True:
+    if openai.api_key is not None:
+        text, response = generate_text(prompt)
+    else:
+        response = "no key"
+```
+
+</details>
 * Click "run" (the green button), and close the script window
 * Type your prompt in the "prompt" panel and turn the toggle to "True". Enjoy!
 
