@@ -1412,6 +1412,10 @@ If your python component has an error installing the newer version of the openAI
 ```
 C:\Users\%USERNAME%\.rhinocode\py39-rh8\site-envs\default-X6MnTTmQ
 ```
+or for MACOSX
+```
+~/.rhinocode/py39-rh8/site-envs/default-hS_CjduT
+```
 And delete the two openai folders there. Then, try again.
 
 # Problem Set
