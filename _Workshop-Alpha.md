@@ -132,7 +132,7 @@ if run == True:
 ```
 
 </details>
-
+<details>
 New code:
 
 <summary> New Code OpenAI 1.12 </summary>
@@ -152,7 +152,7 @@ openai.api_key = api
 def generate_text(prompt):
 
     messages = [
-        {"role": "system", "content": "You are an assistant skilled in providing detailed explanations and creative responses."},
+        {"role": "system", "content": "You are an assistant skilled in providing detailed explanations."},
         {"role": "user", "content": prompt}
     ]
     
@@ -163,7 +163,6 @@ def generate_text(prompt):
         temperature=0.4
     )
 
-    # Adjust how the answer is accessed based on the new method's response structure
     answer = response.choices[0].message.content
     return answer, response
 
