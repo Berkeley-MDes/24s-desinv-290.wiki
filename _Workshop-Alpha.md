@@ -259,6 +259,61 @@ if run == True:
 
 </details>
 
+<details>
+<summary> New OpenAI 1.12 code </summary> 
+
+#! python3
+#requirements: openai==1.12.0
+#requirements: requests
+#requirements: charset_normalizer 
+import openai
+
+#Below is for getting image from url
+import requests
+import System.Drawing as Drawing
+from System import Byte, Array
+from System.IO import MemoryStream
+
+
+#set your key
+openai.api_key=api
+
+#for image generation
+def generate_image(prompt):
+
+    response = openai.images.generate(
+        model = "dall-e-2",
+        prompt = prompt,
+        n=1,
+        size="256x256" 
+        # Must be one of 256x256, 512x512, or 1024x1024 for dall-e-2. 
+        # Must be one of 1024x1024, 1792x1024, or 1024x1792 for dall-e-3 models.
+    )
+
+    url = response.data[0].url
+
+    #get data from url
+    url_get = requests.get(url)
+    url_get.raise_for_status()
+
+    #convert the response's byte content into a .NET Byte array
+    bytes = Array[Byte](url_get.content)
+
+    #create an image from a Byte array using MemoryStream
+    stream = MemoryStream(bytes)
+    bitmap = Drawing.Bitmap(stream)
+    image = bitmap
+
+    return image, response
+
+#run script
+if run == True:
+    if openai.api_key != None:
+        image, response = generate_image(prompt)
+    else:
+        response = "no key"
+
+</details>
 #### Explainer
 DALLE responds with a URL of the generated image, so our main purpose is to get the URL and transform it into a format that Grasshopper can read. Thus, we imported a bunch of libraries that are available in Grasshopper, then turned the image in the URL to bitmap format and visualized it through the plugin BitmapPlus. 
 
