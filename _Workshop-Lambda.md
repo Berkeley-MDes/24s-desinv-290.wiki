@@ -1,7 +1,7 @@
 by ZHANG Lingxiu
 # Creating and Accessing Knowledge Graphs with AI
 
-_[include a "splash image" here]_
+<img src="lambda-pictures/title.png" width="75%">
 
 ## Rationale & Intended Outcomes
 I believe the impact of designers goes far beyond CAD, wireframing, or prototyping. What ties all of these activities together is the ability to use visual mediums to communicate and negotiate meaning, to clarify ideas, and to align teams. I believe this is a core role of design in any organization.
@@ -22,27 +22,99 @@ https://neo4j.com/cloud/platform/aura-graph-database/
 ## Preparatory Steps
 Create an account on all of the sites above and save the API keys for each!
 
-
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+Open the Colab notebook: https://colab.research.google.com/drive/1re524rQnYl3lkIcxNUhcHMjWk3QVCHt6?usp=sharing
 
+### Step 1: Install LangChain and OpenAI integration
+Run code block.
 
+### Step 2: Set up an environment variable with your OpenAI API key:
+
+1. Go to https://platform.openai.com/api-keys
+2. Create a new API key called "LangChain Workshop"
+<img src="lambda-pictures/openai1.png" width="75%">
+3. Click the key on the left sidebar to edit the "Secrets" for this notebook.
+<img src="lambda-pictures/openai2.png" width="75%">
+4. Add a new secret and paste the API key into "value"
+5. Name the key "OPENAI_API_KEY"
+6. Turn on Notebook access
+<img src="lambda-pictures/openai3.png" width="75%">
+
+Run the code block.
+
+### Step 3: Set up Diffbot. 
+This is the tool that extracts entities, relationships, and semantic context from unstructured text.
+
+You'll need to get an API key and add it to Colab in the same way as the OpenAI API key.
+1. Go here and sign up: https://www.diffbot.com
+<img src="lambda-pictures/diff1.png" width="75%">
+2. Find your API token on the upper right corner.
+<img src="lambda-pictures/diff2.png" width="75%">
+3. Same as step 2, except name is "DIFFBOT_API_KEY"
+<img src="lambda-pictures/diff3.png" width="75%">
+
+### Step 4: Set up a Neo4j instance using their free cloud service. 
+This is the graph database we'll be using.
+
+You'll need to get an API key if you haven't already..
+https://neo4j.com/cloud/platform/aura-graph-database/
+
+Create an account,
+<img src="lambda-pictures/neo0.png" width="75%">
+
+and make sure you download or save the API key "NEO4J_API_KEY" Add the API key to colab. 
+ 
+ <img src="lambda-pictures/neo3.png" width="75%">
+ 
+ Then paste the URI of your new instance into the "url" field in the code block below this text in Colab.
+ 
+ Spin up a new instance by clicking the instance button
+ <img src="lambda-pictures/neo1.png" width="75%">
+
+Open the graph explorer by clicking "open":
+<img src="lambda-pictures/neo2.png" width="75%">
+
+Run the code block.
+
+### Step 5: Now you're ready to take some text and transform it into a graph database! Start with the example text, or use a short paragraph describing some people and their relationships - diffbot works best with people.
+
+If you're using long pages of text, note that diffbot's API has a maximum of 100,000 characters per document / text. That's about 15,000 words.
+
+You can also uncomment the wikipedia code to directly fetch a wikipedia page!
+
+Run the code block. The output should like this, with nodes = [x] array not empty. If is is, something went wrong with either your test or Diffbot.
+<img src="lambda-pictures/diff4.png" width="75%">
+
+### Step 5.1: Load the graph documents into the knowledge graph.
+Run the code block.
+
+### Step 6: Run a LangChain chain to query the database!
+Run the code block, edit the prompt, but make sure to be precise with your words, the model isn's good at alternative spellings.
+
+You should see the cypher create a logic for the response, and the context should include the relevant entities/relationships you're looking for.
+
+<img src="lambda-pictures/chain1.png" width="75%">
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+The goal here is to get text-to-graphs working, test its limits and think about its use cases in design.
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+Learn how to put together text-to-graph using APIs, and explore their current limits.
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+(Due by Friday 3/1 2024 11:59PM)
+1. A screenshot of a successful graph database query using text you provided, and a screenshot of the Neo4j workspace showing some visual relationship between nodes in the database.
+2. Test at least **two** different genres of text in the database and comment on how well Diffbot handles each one. You want to test the limits here!
+3. In up to a paragraph, speculate if a future version of this technology might be useful in design contexts, and discuss the limitations of the current technology as implemented in Diffbot.
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+Get the code working and then test out two of your own texts in different genres, if you have bugs feel free to slack me! 
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+1. 10/10 - Both screenshots present. 5/10 - One missing. 0/10 - Not present.
+2. 10/10 - Selection of texts and queries exposes interesting limitations of the Diffbot NLP system. 8/10 - Selection of two genres of texts present but does not reveal any limitations of the NLP system. 5/10 - One text missing. 0/10 - Not present.
+3. 10/10 - Insightful speculations, clear discussion of limitations. 7/10 - Reiterating exactly what was said in class. 0/10 - Not present.
 
 
 
