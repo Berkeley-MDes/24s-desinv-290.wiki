@@ -100,8 +100,6 @@ In advance of this workshop, students should complete the following steps:
 #! python3
 #requirements: openai==1.12.0
 
-
-import time
 import openai
 
 # gets API Key from environment variable OPENAI_API_KEY
