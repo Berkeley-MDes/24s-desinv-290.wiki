@@ -32,12 +32,17 @@ Run code block.
 
 1. Go to https://platform.openai.com/api-keys
 2. Create a new API key called "LangChain Workshop"
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/openai1.png" width="75%">
+
 3. Click the key on the left sidebar to edit the "Secrets" for this notebook.
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/openai2.png" width="75%">
+
 4. Add a new secret and paste the API key into "value"
 5. Name the key "OPENAI_API_KEY"
 6. Turn on Notebook access
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/openai3.png" width="75%">
 
 Run the code block.
@@ -47,10 +52,15 @@ This is the tool that extracts entities, relationships, and semantic context fro
 
 You'll need to get an API key and add it to Colab in the same way as the OpenAI API key.
 1. Go here and sign up: https://www.diffbot.com
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/diff1.png" width="75%">
+
 2. Find your API token on the upper right corner.
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/diff2.png" width="75%">
+
 3. Same as step 2, except name is "DIFFBOT_API_KEY"
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/diff3.png" width="75%">
 
 ### Step 4: Set up a Neo4j instance using their free cloud service. 
@@ -70,9 +80,11 @@ and make sure you download or save the API key "NEO4J_API_KEY" Add the API key t
  Then paste the URI of your new instance into the "url" field in the code block below this text in Colab.
  
  Spin up a new instance by clicking the instance button
+
  <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/neo1.png" width="75%">
 
 Open the graph explorer by clicking "open":
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/neo2.png" width="75%">
 
 Run the code block.
