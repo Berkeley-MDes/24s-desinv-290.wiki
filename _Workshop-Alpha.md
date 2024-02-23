@@ -163,61 +163,6 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 
 * Other steps are the same as in the previous part except for the code:
 
-<details>
-
-<summary> Expand to view code </summary> 
-
-```python
-#! python3
-#requirements: openai==0.28.0
-import openai
-
-#Below is for getting image from url
-import System.Drawing as Drawing
-from System import Byte, Array
-from System.IO import MemoryStream
-import requests
-
-#set your key
-openai.api_key=api
-
-#for image generation
-def generate_image(prompt):
-
-    response = openai.Image.create(
-        model = "dall-e-2",
-        prompt = prompt,
-        n=1,
-        size="256x256" 
-        # Must be one of 256x256, 512x512, or 1024x1024 for dall-e-2. 
-        # Must be one of 1024x1024, 1792x1024, or 1024x1792 for dall-e-3 models.
-    )
-
-    url = response.data[0].url
-
-    #get data from url
-    url_get = requests.get(url)
-    url_get.raise_for_status()
-
-    #convert the response's byte content into a .NET Byte array
-    bytes = Array[Byte](url_get.content)
-
-    #create an image from a Byte array using MemoryStream
-    stream = MemoryStream(bytes)
-    bitmap = Drawing.Bitmap(stream)
-    image = bitmap
-
-    return image, response
-
-#run script
-if run == True:
-    if openai.api_key != None:
-        image, response = generate_image(prompt)
-    else:
-        response = "no key"
-```
-
-</details>
 
 <details>
 
