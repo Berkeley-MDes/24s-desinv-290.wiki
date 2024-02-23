@@ -60,6 +60,7 @@ You'll need to get an API key if you haven't already..
 https://neo4j.com/cloud/platform/aura-graph-database/
 
 Create an account,
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/neo0.png" width="75%">
 
 and make sure you download or save the API key "NEO4J_API_KEY" Add the API key to colab. 
@@ -83,6 +84,7 @@ If you're using long pages of text, note that diffbot's API has a maximum of 100
 You can also uncomment the wikipedia code to directly fetch a wikipedia page!
 
 Run the code block. The output should like this, with nodes = [x] array not empty. If is is, something went wrong with either your test or Diffbot.
+
 <img src="https://raw.githubusercontent.com/Berkeley-MDes/24s-desinv-290/main/lambda-pictures/diff4.png" width="75%">
 
 ### Step 5.1: Load the graph documents into the knowledge graph.
