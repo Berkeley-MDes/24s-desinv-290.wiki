@@ -170,7 +170,7 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 
 <details>
 
-<summary> For PC users that installed bitmap+ </summary> 
+<summary> Code for PC users that installed bitmap+ </summary> 
 
 ```
 #! python3
@@ -231,7 +231,7 @@ if run == True:
 
 <details>
 
-<summary> For Mac users that did not installed Bitmap+ </summary> 
+<summary> Code for Mac users that did not installed Bitmap+ </summary> 
 
 ```
 #! python3
