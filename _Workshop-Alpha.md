@@ -166,7 +166,7 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 
 <details>
 
-<summary> New OpenAI 1.12 code </summary> 
+<summary> For PC users that installed bitmap+ </summary> 
 
 ```
 #! python3
@@ -220,6 +220,47 @@ if run == True:
     else:
         response = "no key"
 
+```
+
+</details>
+
+
+<details>
+
+<summary> For Mac users that did not installed Bitmap+ </summary> 
+
+```
+#! python3
+#requirements: openai==1.12.0
+#requirements: requests
+#requirements: charset_normalizer 
+import openai
+
+#set your key
+openai.api_key=api
+
+#for image generation
+def generate_image(prompt):
+
+    response = openai.images.generate(
+        model = "dall-e-2",
+        prompt = prompt,
+        n=1,
+        size="256x256" 
+        # Must be one of 256x256, 512x512, or 1024x1024 for dall-e-2. 
+        # Must be one of 1024x1024, 1792x1024, or 1024x1792 for dall-e-3 models.
+    )
+
+    url = response.data[0].url
+
+    return url, response
+
+#run script
+if run == True:
+    if openai.api_key != None:
+        image, response = generate_image(prompt)
+    else:
+        response = "no key"
 ```
 
 </details>
@@ -1416,11 +1457,11 @@ If you've made it this far, congratulations! You have successfully completed thi
 
 
 ## Common Errors:
-If your python component has an error installing the newer version of the openAI library, navigate to your folder:
+If your python component has an error installing the newer version of the openAI library, navigate to your folder (the name of the last folder may be a bit different from yours):
 ```
 C:\Users\%USERNAME%\.rhinocode\py39-rh8\site-envs\default-X6MnTTmQ
 ```
-or for MACOSX
+or for MACOSX (the name of the last folder may be a bit different from yours)
 ```
 ~/.rhinocode/py39-rh8/site-envs/default-hS_CjduT
 ```
