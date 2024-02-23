@@ -1,23 +1,24 @@
 by ZHANG Lingxiu
-# Placeholder Workshop Title
+# Creating and Accessing Knowledge Graphs with AI
 
 _[include a "splash image" here]_
 
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
-
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+I believe the impact of designers goes far beyond CAD, wireframing, or prototyping. What ties all of these activities together is the ability to use visual mediums to communicate and negotiate meaning, to clarify ideas, and to align teams. I believe this is a core role of design in any organization.
+
+Therefore, I am fascinated by the possibility to leverage AI/ML technologies to facilitate the visual communication, meaning negotiation and alignment process. As we’ve read and discussed in our Design Frameworks course, concept maps, alignment diagrams, and various frameworks are powerful tools for exactly this.
+
+In this workshop, you'll learn how to hook up a bunch of technologies in order to create graph databases natural text and query them.
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+https://platform.openai.com/api-keys
+https://www.diffbot.com/
+https://neo4j.com/cloud/platform/aura-graph-database/
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
-
+Create an account on all of the sites above and save the API keys for each!
 
 
 ## Walkthrough
