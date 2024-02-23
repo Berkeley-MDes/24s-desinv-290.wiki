@@ -13,7 +13,9 @@ In this workshop, you'll learn how to hook up a bunch of technologies in order t
 
 ## Resources
 https://platform.openai.com/api-keys
+
 https://www.diffbot.com/
+
 https://neo4j.com/cloud/platform/aura-graph-database/
 
 
