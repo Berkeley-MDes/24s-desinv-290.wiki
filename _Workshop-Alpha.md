@@ -93,7 +93,6 @@ In advance of this workshop, students should complete the following steps:
 * Double-click on the component to open the script window, then copy and paste the Python code:
 
 <details>
-New code:
 
 <summary> Click to expand the code </summary>
 
@@ -158,8 +157,13 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 #### 4. DALLE in Grasshopper
 * Attach panels, sliders, and toggles to the component for image generation
   * Make sure the toggle is False before you start
+  * For PC users, set up the components with Bitmap+, this helps you visualize the image in Grasshopper
 
     <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="50%">
+
+  * For Mac users, attach a panel to "image", here will return a URL, and you can copy the URL to your browser
+
+    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/8.png?raw=true" width="50%">
 
 * Other steps are the same as in the previous part except for the code:
 
