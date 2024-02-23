@@ -1,7 +1,7 @@
 by ZHANG Lingxiu
 # Creating and Accessing Knowledge Graphs with AI
 
-<img src="lambda-pictures/title.png" width="75%">
+<img src="/lambda-pictures/title.png" width="75%">
 
 ## Rationale & Intended Outcomes
 I believe the impact of designers goes far beyond CAD, wireframing, or prototyping. What ties all of these activities together is the ability to use visual mediums to communicate and negotiate meaning, to clarify ideas, and to align teams. I believe this is a core role of design in any organization.
