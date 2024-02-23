@@ -93,49 +93,9 @@ In advance of this workshop, students should complete the following steps:
 * Double-click on the component to open the script window, then copy and paste the Python code:
 
 <details>
-
-<summary> Expand to view code </summary>
-
-```python
-#! python3
-#requirements: openai==0.28.0
-import openai
-
-#set your key
-openai.api_key=api
-
-#for text generation
-def generate_text(prompt):
-
-    messages=[{"role": "assistant",
-      "content": "\n\nHello there, how may I assist you today?"}]
-    messages.append({"role":"user", "content": prompt})
-
-    response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",
-        messages = messages,
-        max_tokens=1024,
-        n=1,
-        stop=None,
-        temperature=0.4
-    )
-
-    answer = response.choices[0].message.content
-    return answer, response
-
-#run script
-if run == True:
-    if openai.api_key != None:
-        text, response = generate_text(prompt)
-    else:
-        response = "no key"
-```
-
-</details>
-<details>
 New code:
 
-<summary> New Code OpenAI 1.12 </summary>
+<summary> Click to expand the code </summary>
 
 ```python
 #! python3
@@ -260,6 +220,7 @@ if run == True:
 </details>
 
 <details>
+
 <summary> New OpenAI 1.12 code </summary> 
 
 #! python3
@@ -314,6 +275,7 @@ if run == True:
         response = "no key"
 
 </details>
+
 #### Explainer
 DALLE responds with a URL of the generated image, so our main purpose is to get the URL and transform it into a format that Grasshopper can read. Thus, we imported a bunch of libraries that are available in Grasshopper, then turned the image in the URL to bitmap format and visualized it through the plugin BitmapPlus. 
 
