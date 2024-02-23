@@ -168,6 +168,7 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
 
 <summary> New OpenAI 1.12 code </summary> 
 
+```
 #! python3
 #requirements: openai==1.12.0
 #requirements: requests
@@ -218,6 +219,8 @@ if run == True:
         image, response = generate_image(prompt)
     else:
         response = "no key"
+
+```
 
 </details>
 
