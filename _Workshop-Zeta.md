@@ -1,45 +1,34 @@
 by GU Mingzhou (Ming) & LIN Yibo
-# Placeholder Workshop Title
-
-_[include a "splash image" here]_
-
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
-
-## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+# Resources
+Files to be uploaded. 
 
 
-## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+# Prerequisite
+## ComfyUI
+Make sure you know the CPU and GPU and your operating system before proceeding to install ComfyUI. 
 
+Detailed instructions are here: [GitHub-ComfyUI](https://github.com/comfyanonymous/ComfyUI#installing)
 
-## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
+## Python
+Install [Python 3.10.9](https://www.python.org/downloads/release/python-3109/)
 
+## Git
+Follow the [Git Installing Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to install. 
 
+## Visual Studio
+Download and install from [Visual Studio Code download page](https://code.visualstudio.com/Download)
 
-## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+## Kohya's GUI
+[Windows installation guide](https://github.com/bmaltais/kohya_ss?tab=readme-ov-file#windows)
+> For easy navigation, simply go to the folder you desire, clear the file path in the file explorer, type `cmd`, and press "enter."
 
+[macOS and Linux installation guide](https://github.com/bmaltais/kohya_ss?tab=readme-ov-file#linux-and-macos)
 
-
-
-# Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
-
-## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
-
-## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
-
-## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
-
-## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
-
-
-
+You will encounter some Q&A after installing some packages; user these highlighted options if you don't know the answer, choose these: 
+1. In which compute environment are you running: **This machine**
+2. Which type of machine are you using: **No distributed training**
+3. Do you want to run your training on CPU only: **NO**
+4. Do you wish to optimize your script with torch dynamo: **NO**
+5. Do you want to use DeepSee: **NO**
+6. What GPU(s) should be used for training on this machine as a comma-seperated list? [all]: **Press "Enter"**
+7. Do you wish to use FP16 or BF16?: Type `fp16` and press "enter" 
