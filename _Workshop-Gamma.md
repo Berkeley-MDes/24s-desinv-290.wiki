@@ -1,5 +1,5 @@
 by ZHANG Yuechao & LU Cing
-# Placeholder Workshop Title
+# Real-Time Rendering in ComfyUI
 
 _[include a "splash image" here]_
 
