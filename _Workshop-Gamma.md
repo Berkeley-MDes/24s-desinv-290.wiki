@@ -39,8 +39,17 @@ Step 4: Drop ”实时投频工作流.json” to ComfyUI interface
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+Part 1. Nodes settings:
+1. Open the ComfyUI, create a new workflow and rename it.
+2. Drag the “Real time screen projection workflow”json file from “AI generative_render engine” file folder to ComfyUI workspace.
+3. Choose the models (checkpoint, controlnet, lora) you like.
 
+Part 2. Real-time rendering
+1. Open your 3D or 2D work you want to make a rendering. 
+2. Share screen and set area.
+3. Write a prompt.
+4. Live run and queue prompt.
+5. render your work quickly and happily.
 
 # Problem Set
 * Complete ComfyUI Installation.
