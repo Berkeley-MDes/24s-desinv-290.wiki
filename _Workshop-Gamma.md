@@ -48,8 +48,8 @@ Part 2. Real-time rendering
 1. Open your 3D or 2D work you want to make a rendering. 
 2. Share screen and set area.
 3. Write a prompt.
-4. Live run and queue prompt.
-5. render your work quickly and happily.
+4. Live run and queue prompts.
+5. Render your work quickly and happily.
 
 # Problem Set
 * Complete ComfyUI Installation.
