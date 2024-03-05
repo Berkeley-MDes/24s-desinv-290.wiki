@@ -19,11 +19,11 @@ Techniques and Technologies
 * Nodes download: https://civitai.com/
 
 ## Preparatory Steps
-1. Installation guidelines steps by steps:
+1. Installation guidelines steps by steps
 * General guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
 * Local installation on Mac: https://www.youtube.com/watch?v=R4OjXE6LKXY&t=727s
 
-2. Download essential nodes:
+2. Download essential nodes
 Main resources: https://civitai.com/
 Please make sure you have installed the components below:
 * ControlNet
@@ -39,7 +39,7 @@ Step 4: Drop ”实时投频工作流.json” to ComfyUI interface
 
 
 ## Walkthrough
-Part 1. Nodes settings:
+Part 1. Nodes settings
 1. Open the ComfyUI, create a new workflow and rename it.
 2. Drag the “Real time screen projection workflow”json file from “AI generative_render engine” file folder to ComfyUI workspace.
 3. Choose the models (checkpoint, controlnet, lora) you like.
