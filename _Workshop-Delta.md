@@ -1,11 +1,10 @@
 by SITA John & CHEN Jeremy
-# Placeholder Workshop Title
+# Web Maps Basics
 
-_[include a "splash image" here]_
+<img width="400" alt="240227_Map01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/3e10732a-2458-4c80-a01d-f08386fed49f">
+&nbsp;&nbsp;
+<img width="340" alt="Monochrome-1706668548667_crop" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4515aee8-2a32-4f3f-8e43-1fcfb0101613">
 
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
 This workshop empowers participants with foundational skills in creating interactive web maps using Mapbox Studio and Mapbox GL JS. Through hands-on experience in custom map design and integration into web pages, students gain a deeper understanding of map interactivity and data visualization. Motivated by the increasing demand for web mapping across industries, the workshop equips participants with essential tools to leverage geo-spatial data in their projects. 
@@ -18,10 +17,21 @@ For architects and designers, the integration of machine learning with geo-spati
 
 
 ## Resources
+1. [Node.js](https://nodejs.org/en)
+2. [Visual Studio Code](https://code.visualstudio.com/)
+3. [Mapbox](https://www.mapbox.com/)
+4. [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/example/)
+
+
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
 
 
 ## Preparatory Steps
+1. Node.js installed 
+2. Visual Studio Code installed
+3. Create a Mapbox account
+
+
 _this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
 
@@ -36,6 +46,13 @@ _this in the "main" body of your workshop, and should articulate any background 
 _write a brief (1-2 sentence) overview of your problem set here._
 
 ## Learning Objectives & Outcomes
+1. Mapbox Studio Exploration <br>
+   a. Navigate through the interface and understand features and tools  <br>
+2. Map Style Creation  <br>
+   a. Create a simple map style that includes at least three layers - utilize different colors and icons to distinguish between layers  <br>
+3. Embedding Map in a Web Page  <br>
+   a. Embed the map you created in a simple HTML web page  <br>
+   b. Add at least one interactive features to the map
 _enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
 
 ## Deliverables
