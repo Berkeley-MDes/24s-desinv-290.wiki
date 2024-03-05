@@ -15,24 +15,23 @@ Techniques and Technologies
 * Online searching for mounts of images(for training in LoRa).
 
 ## Resources
-Installation guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
-Nodes download: https://civitai.com/
+* Installation guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
+* Nodes download: https://civitai.com/
 
 ## Preparatory Steps
-A. Installation guidelines steps by steps:
+1. Installation guidelines steps by steps:
 General guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
 Local installation on Mac: https://www.youtube.com/watch?v=R4OjXE6LKXY&t=727s
 
-B. Download essential nodes:
+2. Download essential nodes:
 Main resources: https://civitai.com/
 Please make sure you have installed the components below:
-1. ControlNet
-2. CheckPoint: ​​https://civitai.com/models/84958/architecturerealmix
-3. LCM-LoRA
+* ControlNet
+* CheckPoint: ​​https://civitai.com/models/84958/architecturerealmix
+* LCM-LoRA
 
-C. Plug-ins Setup
+3. Plug-ins Setup
 Plug-ins (rendering engine) download: https://drive.google.com/drive/folders/1ndH0BTxkEmlqjgrROVjfV3uEApUYk5nf?usp=share_link
-
 Step 1: Zip to custom note
 Step 2: Relocate the nodes file(ControlNet, CheckPoint and LCM-LoRa from google drive) to the local folders of the same names. For example, move LCM-LoRa to ComfyUI/models/lora
 Step 3: Restart ComfyUI
