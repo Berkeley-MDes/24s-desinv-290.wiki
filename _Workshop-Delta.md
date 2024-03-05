@@ -8,7 +8,13 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+This workshop empowers participants with foundational skills in creating interactive web maps using Mapbox Studio and Mapbox GL JS. Through hands-on experience in custom map design and integration into web pages, students gain a deeper understanding of map interactivity and data visualization. Motivated by the increasing demand for web mapping across industries, the workshop equips participants with essential tools to leverage geo-spatial data in their projects. 
+
+The rationale behind this workshop extends beyond mere skill acquisition; it is about understanding the transformative role of geo-spatial data in the digital age. As we delve into the realms of machine learning and artificial intelligence, the ability to visualize and manipulate geo-spatial information becomes crucial.
+
+For architects and designers, the integration of machine learning with geo-spatial data opens up new areas for exploration. It allows for the creation of intelligent systems that can analyze spatial patterns, predict urban development trends, and even simulate the impact of design decisions on the environment and human behavior. After this workshop, students would be taking the first step towards building such applications, which can significantly enhance their workflow and designs, and contribute to unique views of urban planning.
+
+
 
 
 ## Resources
