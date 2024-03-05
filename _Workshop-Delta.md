@@ -52,10 +52,15 @@ _write a brief (1-2 sentence) overview of your problem set here._
    a. Create a simple map style that includes at least three layers - utilize different colors and icons to distinguish between layers  <br>
 3. Embedding Map in a Web Page  <br>
    a. Embed the map you created in a simple HTML web page  <br>
-   b. Add at least one interactive features to the map
+   b. Add at least one interactive features to the map <br>
+<br>
+
+<img width="800" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4f8664e6-d139-4de9-9b67-bebc41b423a9">
+
 _enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
 
 ## Deliverables
+
 _enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
 
 ## Guidelines
