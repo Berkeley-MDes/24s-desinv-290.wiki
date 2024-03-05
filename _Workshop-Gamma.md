@@ -8,27 +8,43 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_ The aim for this workshop is to create customized rendering styles with flexibility for design adjustment in real-time display, thereby optimizing the whole design process and minimizing time consuming on initial design refinements or presentations. And, with the future image training in LoRaA which will be conducted by another team. After gaining the basic concept of ComfyUI and image training in LoRa, this will give the major projects directions with this lightweight image to image generative AI and large pre-trained database. The most important is the modular nature of ComfyUI which has the flexibility to adapt a range of plug-ins to initiate further imagination and optimization, like the real-time rendering that we introduce.
+The aim for this workshop is to create customized rendering styles with flexibility for design adjustment in real-time display, thereby optimizing the whole design process and minimizing time consuming on initial design refinements or presentations. And, with the future image training in LoRaA which will be conducted by another team. After gaining the basic concept of ComfyUI and image training in LoRa, this will give the major projects directions with this lightweight image to image generative AI and large pre-trained database. The most important is the modular nature of ComfyUI which has the flexibility to adapt a range of plug-ins to initiate further imagination and optimization, like the real-time rendering that we introduce.
 
 Learning objectives
-Getting to know how to complete local installation on laptops.
-Gaining basic knowledge of ComfyUI intersurface.
-Gaining change the node settings and connection to achieve certain rendering styles.
-Achieving the real-time rendering between Rhino and ComfyUI. 
+・Getting to know how to complete local installation on laptops.
+・Gaining basic knowledge of ComfyUI intersurface.
+・Gaining change the node settings and connection to achieve certain rendering styles.
+・Achieving the real-time rendering between Rhino and ComfyUI. 
 
 Techniques and Technologies
-Basic knowledge of 3D modeling softwares, like Rhino and SketchUp. Prepare a 3D model for further operation in ComfyUI.
-Online searching for mounts of images(for training in LoRa).
-_
+・Basic knowledge of 3D modeling softwares, like Rhino and SketchUp. Prepare a 3D model for further operation in ComfyUI.
+・Online searching for mounts of images(for training in LoRa).
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
-
+Installation guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
+Nodes download: https://civitai.com/
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
+A. Installation guidelines steps by steps:
+General guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
+Local installation on Mac: https://www.youtube.com/watch?v=R4OjXE6LKXY&t=727s
+
+B. Download essential nodes:
+Main resources: https://civitai.com/
+Please make sure you have installed the components below:
+> 1. ControlNet
+> 2. CheckPoint: ​​https://civitai.com/models/84958/architecturerealmix
+> 3. LCM-LoRA
+
+C. Plug-ins Setup
+Plug-ins (rendering engine) download: https://drive.google.com/drive/folders/1ndH0BTxkEmlqjgrROVjfV3uEApUYk5nf?usp=share_link
+
+Step 1: Zip to custom note
+Step 2: Relocate the nodes file(ControlNet, CheckPoint and LCM-LoRa from google drive) to the local folders of the same names. For example, move LCM-LoRa to ComfyUI/models/lora
+Step 3: Restart ComfyUI
+Step 4: Drop ”实时投频工作流.json” to ComfyUI interface
 
 
 ## Walkthrough
