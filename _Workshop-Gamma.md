@@ -20,8 +20,8 @@ Techniques and Technologies
 
 ## Preparatory Steps
 1. Installation guidelines steps by steps:
-General guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
-Local installation on Mac: https://www.youtube.com/watch?v=R4OjXE6LKXY&t=727s
+* General guidelines: https://stable-diffusion-art.com/how-to-install-comfyui/
+* Local installation on Mac: https://www.youtube.com/watch?v=R4OjXE6LKXY&t=727s
 
 2. Download essential nodes:
 Main resources: https://civitai.com/
@@ -43,23 +43,23 @@ _this in the "main" body of your workshop, and should articulate any background 
 
 
 # Problem Set
-> Complete ComfyUI Installation.
-> Complete plug-ins Installation.
-> Complete models (checkpoint, controlnet, lora …) Installation.
-> Capable of changing the node settings to have customized renderings from 3D modeling softwares.
-> Real-time image(Photoshops, 3D modeling) to image(customized rendering).
+* Complete ComfyUI Installation.
+* Complete plug-ins Installation.
+* Complete models (checkpoint, controlnet, lora …) Installation.
+* Capable of changing the node settings to have customized renderings from 3D modeling softwares.
+* Real-time image(Photoshops, 3D modeling) to image(customized rendering).
 
 
 ## Learning Objectives & Outcomes
-> Getting to know how to complete local installation on laptops.
-> Gaining basic knowledge of ComfyUI intersurface.
-> Gaining change the node settings and connection to achieve certain rendering styles.
-> Achieving the real-time rendering between Rhino and ComfyUI. 
+* Getting to know how to complete local installation on laptops.
+* Gaining basic knowledge of ComfyUI intersurface.
+* Gaining change the node settings and connection to achieve certain rendering styles.
+* Achieving the real-time rendering between Rhino and ComfyUI. 
 
 
 ## Deliverables
-> A customized rendering image
-> GIF to show  the real-time rendering by turning the 3D models around in different perspectives.
+* A customized rendering image
+* GIF to show  the real-time rendering by turning the 3D models around in different perspectives.
 
 
 ## Guidelines
@@ -67,10 +67,10 @@ _this is the "main" body of the problem set - articulate the steps to complete t
 
 
 ## Rubric
-0 pts - No attempt.
-6 pts - Deliverables are incomplete or submitted after the deadline.
-9 pts - A complete set of deliverables submitted on time.
-10 pts - All steps completed on time, and also made some adjustment of nodes or images training.
+* 0 pts - No attempt.
+* 6 pts - Deliverables are incomplete or submitted after the deadline.
+* 9 pts - A complete set of deliverables submitted on time.
+* 10 pts - All steps completed on time, and also made some adjustment of nodes or images training.
 
 
 
