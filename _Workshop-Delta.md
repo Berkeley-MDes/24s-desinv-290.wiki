@@ -113,8 +113,8 @@ body { margin: 0; padding: 0; }
         container: 'map',
         // Choose from Mapbox's core styles, or make your own style with Mapbox Studio
         style: <YOUR_STYLE_URL>,
-        center: [-96, 37.8],
-        zoom: 3
+        center: [-120, 36], // starting position [lng, lat]
+        zoom: 6 // starting zoom
     });
 
     map.on('load', () => {
