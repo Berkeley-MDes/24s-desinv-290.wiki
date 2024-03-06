@@ -38,7 +38,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 ## Walkthrough
 ### I. Map Style Creation
-1. Mapbox Dashboard -> Studio
+1. [Mapbox](https://www.mapbox.com/) Dashboard -> Studio
 <br>
 <img width="800" alt="01_dashboard_annotation" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/fce5ca35-7a82-4143-8b1a-b0f29d942e18">
 
@@ -65,7 +65,7 @@ left click on objects that you want to change the visibility -> click on the pop
 <img width="500" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
 <img width="500" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df">
 
-### II. Interactive Web Map
+### II. Interactive Web Maps
 
 
 
