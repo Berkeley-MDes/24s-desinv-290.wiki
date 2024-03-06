@@ -307,13 +307,10 @@ body { margin: 0; padding: 0; }
 
 
 
+<b>Example2: Add an icon to the map [(source)](https://docs.mapbox.com/mapbox-gl-js/example/add-image/) </b><br>
+This example uses an image from an external URL to visualize a point feature on the map. <br>
 
-
-
-
-
-
-
+Upon loading, the map uses [loadImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#loadimage) to load the image from an external domain, [addImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addimage) to add the image to the style as an icon, [addSource](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addsource) to add a data source containing one point feature, and [addLayer](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addlayer) to create a new [symbol layer](https://docs.mapbox.com/style-spec/reference/layers/#symbol) that uses the icon to represent the point data and instructs the client to draw the image for each point in the data source. <br>
 
 ```javascript
 <!DOCTYPE html>
