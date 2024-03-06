@@ -69,9 +69,9 @@ left click on objects that you want to change the visibility -> click on the pop
 
 ### II. Interactive Web Maps
 <br>
-1. Retrieve _**Style URL**_ and _**Access token**_ from your map <br>
-<img width="500" alt="06_Publish_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/c8759227-1973-48b0-9d4e-458b44aec66b">
-<img width="500" alt="07_Style_URL_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/e8036391-c658-4d33-9013-b666fe075420">
+1. Retrieve "Style URL" and "Access token" from your map <br>
+<img width="800" alt="06_Publish_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/c8759227-1973-48b0-9d4e-458b44aec66b">
+<img width="800" alt="07_Style_URL_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/e8036391-c658-4d33-9013-b666fe075420">
 <br>
 
 ```javascript
