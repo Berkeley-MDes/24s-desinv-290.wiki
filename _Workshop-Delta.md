@@ -69,6 +69,78 @@ left click on objects that you want to change the visibility -> click on the pop
 
 ### II. Interactive Web Maps
 
+```javascript
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Display a map on a webpage</title>
+<meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.css" rel="stylesheet">
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.js"></script>
+<style>
+body { margin: 0; padding: 0; }
+#map { position: absolute; top: 0; bottom: 0; width: 100%; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script>
+	mapboxgl.accessToken = <YOUR_TOKEN>;
+
+  // console.log('Before creating the map');
+
+  const map = new mapboxgl.Map({
+    container: 'map',
+    style: <YOUR_STYLE_URL>,
+    center: [-122, 37.7], // starting position [lng, lat]
+    zoom: 10 // starting zoom
+  })
+
+  map.on('load', () => {
+    // Load an image from an external URL.
+    map.loadImage(
+        'https://upload.wikimedia.org/wikipedia/commons/0/03/Cal_logo.png',
+        (error, image) => {
+            if (error) throw error;
+
+            // Add the image to the map style.
+            map.addImage('Cal', image);
+
+            // Add a data source containing one point feature.
+            map.addSource('point', {
+                'type': 'geojson',
+                'data': {
+                    'type': 'FeatureCollection',
+                    'features': [
+                        {
+                            'type': 'Feature',
+                            'geometry': {
+                                'type': 'Point',
+                                'coordinates': [-122.25, 37.87]
+                            }
+                        }
+                    ]
+                }
+            });
+
+            // Add a layer to use the image to represent the data.
+            map.addLayer({
+                'id': 'points',
+                'type': 'symbol',
+                'source': 'point', // reference the data source
+                'layout': {
+                    'icon-image': 'Cal', // reference the image
+                    'icon-size': 0.25
+                }
+            });
+        }
+    );
+  
+});
+
+```
+
 
 
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
