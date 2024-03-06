@@ -30,7 +30,13 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+# **Part 1: About Spline**
+Create a new file
+Draw a cube
+Give it a state
+Make some changes to the cube in the new state including moving, displacement, new material, light condition, etc. You should see the difference when you switch between the states.
+Create a new event and choose transition. The event acts like a bridge connects each different states.You also can choose different command to trigger the event. Set the transaction from basic state to state.
+
 
 
 
