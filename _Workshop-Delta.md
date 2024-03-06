@@ -60,7 +60,7 @@ left click on objects that you want to change the visibility -> click on the pop
 <img width="500" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
 <img width="500" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df"><br><br>
 
-<b>(3) Publish the style for future use</b> <br><br>
+<b>(3) Publish the "style" for future use</b> <br><br>
 
 ### II. Interactive Web Maps
 <br>
