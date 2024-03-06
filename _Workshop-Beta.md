@@ -31,11 +31,12 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 
 ## Walkthrough
 ### **Part 1: About Spline**
-Create a new file
-Draw a cube
-Give it a state
-Make some changes to the cube in the new state including moving, displacement, new material, light condition, etc. You should see the difference when you switch between the states.
-Create a new event and choose transition. The event acts like a bridge connects each different states.You also can choose different command to trigger the event. Set the transaction from basic state to state.
+1. Create a new file
+![](https://app.gemoo.com/share/image-annotation/624123041538387968?codeId=PajpKmm924EGg)
+2. Draw a cube
+3. Give it a state
+4. Make some changes to the cube in the new state including moving, displacement, new material, light condition, etc. You should see the difference when you switch between the states.
+5. Create a new event and choose transition. The event acts like a bridge connects each different states.You also can choose different command to trigger the event. Set the transaction from basic state to state.
 
 
 
