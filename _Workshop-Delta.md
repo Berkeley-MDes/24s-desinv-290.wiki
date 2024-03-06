@@ -68,6 +68,11 @@ left click on objects that you want to change the visibility -> click on the pop
 (3) Publish the style for future use <br><br>
 
 ### II. Interactive Web Maps
+<br>
+1. Retrieve _**Style URL**_ and _**Access token**_ from your map <br>
+<img width="500" alt="06_Publish_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/c8759227-1973-48b0-9d4e-458b44aec66b">
+<img width="500" alt="07_Style_URL_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/e8036391-c658-4d33-9013-b666fe075420">
+<br>
 
 ```javascript
 <!DOCTYPE html>
@@ -143,6 +148,10 @@ body { margin: 0; padding: 0; }
 
 
 
+<br>
+<br>
+<img width="800" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4f8664e6-d139-4de9-9b67-bebc41b423a9">
+
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
 
@@ -161,7 +170,7 @@ _write a brief (1-2 sentence) overview of your problem set here._
    b. Add at least one interactive features to the map <br>
 <br>
 
-<img width="800" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4f8664e6-d139-4de9-9b67-bebc41b423a9">
+
 
 _enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
 
