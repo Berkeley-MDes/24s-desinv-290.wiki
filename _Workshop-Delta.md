@@ -20,7 +20,7 @@ For architects and designers, the integration of machine learning with geo-spati
 1. [Node.js](https://nodejs.org/en)
 2. [Visual Studio Code](https://code.visualstudio.com/)
 3. [Mapbox](https://www.mapbox.com/)
-4. [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/example/)
+4. [Mapbox GL JS examples](https://docs.mapbox.com/mapbox-gl-js/example/)
 5. [What is a web map?](https://www.mapbox.com/insights/web-maps)
 
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
