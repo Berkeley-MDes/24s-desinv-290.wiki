@@ -33,6 +33,7 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 ### **Part 1: About Spline**
 1. Open https://spline.design/ and create a new file.
 <img src="https://github.com/Wenteng812/pic/blob/main/01.png" width="75%">
+
 2. Draw a cube.
 3. Give it a state.
 4. Make some changes to the cube in the new state including moving, displacement, new material, light condition, etc. You should see the difference when you switch between the states.
