@@ -50,6 +50,7 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 <img src="https://github.com/Wenteng812/pic/blob/main/06.gif" width="100%">
 
 7. Open the url provided below and make some changes (if u want), this is an animation we made with those basic functions in Spline. We gonna use it to build our own website. https://app.spline.design/file/73bcd617-94bd-41b5-ae6b-6c92404f2d61
+<img src="https://github.com/Wenteng812/pic/blob/main/07.gif" width="100%">
 
 
 
