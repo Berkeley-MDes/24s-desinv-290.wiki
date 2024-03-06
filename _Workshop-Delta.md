@@ -54,25 +54,37 @@ _this section should list any steps that your peers should take in advance of yo
 
 4. Design your own map <br>
 
-(1) Customize objects' colors on different layers <br><br>
+<b>(1) Customize objects' colors on different layers</b> <br><br>
 <img width="500" alt="05_customization01_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/ebc1b4e9-1ded-4eb6-b0b1-de5ebf23c1f0"> <br>
 <img width="500" alt="05_customization02_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/bbb59e13-5b82-439f-b250-ebe6006790cc">
 <img width="500" alt="05_customization03_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/f31223e9-c2d5-426e-972d-38497d5e6d92"> <br>
 
-(2) Customize the visibility of layers <br><br>
+<b>(2) Customize the visibility of layers</b> <br><br>
 left click on objects that you want to change the visibility -> click on the pop-up menu <br>
 -> the layer the objects belong to will be highlighted -> change the visibility <br><br>
 <img width="500" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
 <img width="500" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df"><br><br>
 
-(3) Publish the style for future use <br><br>
+<b>(3) Publish the style for future use</b> <br><br>
 
 ### II. Interactive Web Maps
 <br>
-1. Retrieve "Style URL" and "Access token" from your map <br>
+1. Retrieve <code>Style URL</code> and <code>Access token</code> from your map <br>
 <img width="800" alt="06_Publish_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/c8759227-1973-48b0-9d4e-458b44aec66b">
 <img width="800" alt="07_Style_URL_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/e8036391-c658-4d33-9013-b666fe075420">
-<br>
+<br><br><br>
+
+2. [Mapbox GL JS examples](https://docs.mapbox.com/mapbox-gl-js/example/) <br>
+
+For the two examples below, <br>
+> create a new folder <br>
+> Visual Studio Code -> File -> Open Folder -> create a <code>index.html</code> file <br>
+
+
+<b>(1) Add markers to a web map with a symbol layer [(source)](https://docs.mapbox.com/mapbox-gl-js/example/geojson-markers)</b><br>
+This example draws points from a GeoJSON collection to a map. <br>
+
+Upon loading, the map uses [loadImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#loadimage) to add an image to the application, [addSource](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addsource) to add a collection of points to the application, and then [addLayer](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addlayer) to draw the image on the map at each point location.
 
 ```javascript
 <!DOCTYPE html>
