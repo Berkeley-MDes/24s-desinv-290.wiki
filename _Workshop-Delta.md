@@ -21,7 +21,7 @@ For architects and designers, the integration of machine learning with geo-spati
 2. [Visual Studio Code](https://code.visualstudio.com/)
 3. [Mapbox](https://www.mapbox.com/)
 4. [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/example/)
-
+5. [What is a web map?](https://www.mapbox.com/insights/web-maps)
 
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
 
@@ -55,15 +55,17 @@ _this section should list any steps that your peers should take in advance of yo
 4. Design your own map <br>
 
 (1) Customize objects' colors on different layers <br><br>
-<img width="600" alt="05_customization01_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/ebc1b4e9-1ded-4eb6-b0b1-de5ebf23c1f0"> <br>
-<img width="600" alt="05_customization02_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/bbb59e13-5b82-439f-b250-ebe6006790cc">
-<img width="600" alt="05_customization03_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/f31223e9-c2d5-426e-972d-38497d5e6d92"> <br>
+<img width="500" alt="05_customization01_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/ebc1b4e9-1ded-4eb6-b0b1-de5ebf23c1f0"> <br>
+<img width="500" alt="05_customization02_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/bbb59e13-5b82-439f-b250-ebe6006790cc">
+<img width="500" alt="05_customization03_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/f31223e9-c2d5-426e-972d-38497d5e6d92"> <br>
 
 (2) Customize the visibility of layers <br><br>
 left click on objects that you want to change the visibility -> click on the pop-up menu <br>
 -> the layer the objects belong to will be highlighted -> change the visibility <br><br>
-<img width="600" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
-<img width="600" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df">
+<img width="500" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
+<img width="500" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df">
+
+### II. Interactive Web Map
 
 
 
