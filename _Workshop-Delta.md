@@ -23,16 +23,11 @@ For architects and designers, the integration of machine learning with geo-spati
 4. [Mapbox GL JS examples](https://docs.mapbox.com/mapbox-gl-js/example/)
 5. [What is a web map?](https://www.mapbox.com/insights/web-maps)
 
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
-
 
 ## Preparatory Steps
 1. Node.js installed 
 2. Visual Studio Code installed
 3. Create a Mapbox account
-
-
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
 
 
@@ -76,12 +71,11 @@ left click on objects that you want to change the visibility -> click on the pop
 
 2. [Mapbox GL JS examples](https://docs.mapbox.com/mapbox-gl-js/example/) <br>
 
-For the example below, <br>
+For the examples below, <br>
 > (1) Create a new folder <br>
-> (2) Visual Studio Code -> File -> Open Folder(the folder you created) -> create a <code>index.html</code> file <br>
+> (2) Open Visual Studio Code -> File -> Open Folder(the folder you created) -> create a <code>index.html</code> file in the folder<br>
 > (3.1) Implement the code in the <code>code box</code> in your <code>index.html</code> file <br>
 > (3.2) Use your own <code>Style URL</code> for <YOUR_STYLE_URL> and <code>Access token</code> for <YOUR_TOKEN>
-<br>
 <br>
 
 <b>Example1: Add markers to a web map with a symbol layer [(source)](https://docs.mapbox.com/mapbox-gl-js/example/geojson-markers)</b><br>
@@ -89,7 +83,7 @@ This example draws points from a GeoJSON collection to a map. <br>
 
 Upon loading, the map uses [loadImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#loadimage) to add an image to the application, [addSource](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addsource) to add a collection of points to the application, and then [addLayer](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addlayer) to draw the image on the map at each point location. <br>
 
-In this example, we will visualize the locations of 10 UC campuses using a GeoJSON data generated with ChatGPT.<br>
+_In this example, we will visualize the locations of 10 UC campuses using a GeoJSON data generated with ChatGPT._<br>
 
 ```javascript
 <!DOCTYPE html>
@@ -299,18 +293,19 @@ body { margin: 0; padding: 0; }
 </html>
 
 ```
-
-
-<img width="800" alt="Ex01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/2f21f07c-1eea-437f-b696-24076fe9bde7">
+<img width="800" alt="Ex01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/a82178bf-e40f-4147-8b3e-c305a38e873a">
 <img width="800" alt="Ex02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/749e33a5-c9a3-4a84-bbc6-191a5834c930">
 <img width="800" alt="Ex03" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/787abe60-e935-4cfb-a588-4a44b01b565d">
 
+<br>
+<br>
 
-
-<b>Example2: Add an icon to the map [(source)](https://docs.mapbox.com/mapbox-gl-js/example/add-image/) </b><br>
+<b>Example2: Add an icon to the map [(source)](https://docs.mapbox.com/mapbox-gl-js/example/add-image/)</b><br>
 This example uses an image from an external URL to visualize a point feature on the map. <br>
 
 Upon loading, the map uses [loadImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#loadimage) to load the image from an external domain, [addImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addimage) to add the image to the style as an icon, [addSource](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addsource) to add a data source containing one point feature, and [addLayer](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addlayer) to create a new [symbol layer](https://docs.mapbox.com/style-spec/reference/layers/#symbol) that uses the icon to represent the point data and instructs the client to draw the image for each point in the data source. <br>
+
+In this example, we will visualize the location of UC Berkeley Campus with "Cal". <br>
 
 ```javascript
 <!DOCTYPE html>
@@ -384,43 +379,40 @@ body { margin: 0; padding: 0; }
 
 ```
 
-
-
 <br>
 <br>
-<img width="800" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4f8664e6-d139-4de9-9b67-bebc41b423a9">
-
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
-
-
+<img width="1000" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/4f8664e6-d139-4de9-9b67-bebc41b423a9">
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+This problem set will guide you through the process of designing a custom map style using Mapbox Studio, embedding this map into a webpage, and adding interactive features using Mapbox GL JS. The goal is to apply the concepts learned in the workshop to create a web map that not only visually appeals but also provides interactive user engagement.
+
 
 ## Learning Objectives & Outcomes
-1. Mapbox Studio Exploration <br>
-   a. Navigate through the interface and understand features and tools  <br>
-2. Map Style Creation  <br>
-   a. Create a simple map style that includes at least three layers - utilize different colors and icons to distinguish between layers  <br>
-3. Embedding Map in a Web Page  <br>
-   a. Embed the map you created in a simple HTML web page  <br>
-   b. Add at least one interactive features to the map <br>
-<br>
-
-
-
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+<b>1. Mapbox Studio Exploration:</b> Familiarize yourself with the Mapbox Studio interface, understanding its features and tools to create a visually appealing map. <br>
+<b>2. Map Style Creation:</b> Develop a custom map style that incorporates at least three distinct layers. You will demonstrate your ability to manipulate colors and icons to differentiate these layers, enhancing the map's readability and aesthetic appeal. <br>
+<b>3. Embedding Map in a Web Page:</b> Learn how to integrate your custom map into a simple HTML web page, ensuring the map is displayed correctly and interacts seamlessly with web technologies.<br>
+<b>4. Interactive Feature Implementation:</b> Enhance your map with at least one interactive feature, such as zoom controls, map rotation, or layer toggling. This will provide hands-on experience with Mapbox GL JS, improving your skills in creating dynamic and interactive web maps.<br>
 
 ## Deliverables
 
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+1. A screenshot of your custom map style from Mapbox Studio, showcasing the use of multiple layers, colors, and icons.<br>
+2. Screenshots of your web page embedding the custom map, complete with code snippets and a demonstration of the interactive feature(s) implemented.<br>
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+> The problem set consists of completing the rest of the workshop by following the instructions above. By the end, you should be able to design and interact with your own custom web map style using Mapbox.
+> Follow part 1 to design, customize, and publish your own web map using Mapbox. After finishing this part, you should have a custom map that uses a template, variation, objects, and layers.
+> Take a screenshot of the map you publish in this part.
+> Follow part 2 to create an interactive web map with custom inputs.
+> Take a second screenshot that shows the implementation of interactive markers and symbols that were inputted into your custom map.
+> You can either put everything in one screenshot or take two screenshots and merge them into a single PDF/jpg/PNG document for submission.
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+Projects will be evaluated based on completeness, creativity, design, and technical implementation. A score of 6/10 represents work that meets the minimum requirements on time, while a score of 10/10 is reserved for exceptional work that exceeds expectations in creativity and technical prowess.<br><br>
+<b>Evaluation Criteria:<b>
+1. Completeness: All deliverables are included and adequately documented. (0-10)<br>
+2. Creativity and Design: The originality of the custom map style. (0-10)<br>
+3. Technical Skill: Effective use of Mapbox Studio and Mapbox GL JS to create and integrate the map. (0-10)<br>
 
 
 
