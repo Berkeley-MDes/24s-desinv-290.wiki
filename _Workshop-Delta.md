@@ -102,7 +102,7 @@ body { margin: 0; padding: 0; }
 <body>
 <div id="map"></div>
 <script>
-	mapboxgl.accessToken = <YOUR_TOKEN>;
+  mapboxgl.accessToken = <YOUR_TOKEN>;
     const map = new mapboxgl.Map({
         container: 'map',
         // Choose from Mapbox's core styles, or make your own style with Mapbox Studio
@@ -324,7 +324,7 @@ body { margin: 0; padding: 0; }
 <body>
 <div id="map"></div>
 <script>
-	mapboxgl.accessToken = <YOUR_TOKEN>;
+  mapboxgl.accessToken = <YOUR_TOKEN>;
 
   // console.log('Before creating the map');
 
