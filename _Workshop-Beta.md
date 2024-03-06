@@ -20,7 +20,12 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
+* Sign up a spline account. Subscribe $12/month.(Optional, only if you want to use special materials and AI prompt)
+* Install Spline for Windows. You can also use their website design page.
+* Export your Rhino model to .stl file if you want to use your own model as the base.
+* Download and install Visual Studio Code
+* Download and install Node.js and NPM
+* Install Live-server in VS Code extension
 
 
 
@@ -31,19 +36,34 @@ _this in the "main" body of your workshop, and should articulate any background 
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+Students should share their animation url in Spline and build their own interactive webpage.
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+* By studying, one can understand the underlying logic of web animations, including the basic relationships between state, event, and scene.
+* Learn how to make fundamental transformation of shapes and the addition of material functions.
+* Successfully import Rhino files into Spline.
+* Learn how to convert the URL from Spline into animations displayed on a webpage.
+* Adding interactive buttons on the webpage increases the means of interaction.
+* Learning how to customize the webpage by using CSS, HTML, Javascript.
+
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+* Share your own spline model url.
+* Submit an interactive webpage animation gif.
+
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+* Implement a spline scene and export its URL.
+* Using export button to download code zip file and then open it using VScode.
+* Copy and paste the sample code in your local environment(VScode).
+* Make a gif to demonstrate the interactive webpage.
+
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+* 0 pts - No attempt.
+* 6 pts - Deliverables are incomplete or submitted after the deadline.
+* 9 pts - A complete set of deliverables submitted on time.
+* 10 pts - All steps completed on time, with full run interactive webpage using your own models and logics
 
 
 
