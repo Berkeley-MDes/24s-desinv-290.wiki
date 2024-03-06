@@ -32,12 +32,19 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 ## Walkthrough
 ### **Part 1: About Spline**
 1. Open https://spline.design/ and create a new file.
-<img src="https://github.com/Wenteng812/pic/blob/main/01.png" width="75%">
+<img src="https://github.com/Wenteng812/pic/blob/main/01.png" width="100%">
 
 2. Draw a cube.
+<img src="https://github.com/Wenteng812/pic/blob/main/02.png" width="100%">
+
 3. Give it a state.
+<img src="https://github.com/Wenteng812/pic/blob/main/03.png" width="100%">
+
 4. Make some changes to the cube in the new state including moving, displacement, new material, light condition, etc. You should see the difference when you switch between the states.
+<img src="https://github.com/Wenteng812/pic/blob/main/04.png" width="100%">
+
 5. Create a new event and choose transition. The event acts like a bridge connects each different states. You also can choose different command to trigger the event. Set the transaction from basic state to state.
+<img src="https://github.com/Wenteng812/pic/blob/main/05.png" width="100%">
 
 
 
