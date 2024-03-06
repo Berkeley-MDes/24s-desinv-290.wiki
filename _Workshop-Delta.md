@@ -76,15 +76,242 @@ left click on objects that you want to change the visibility -> click on the pop
 
 2. [Mapbox GL JS examples](https://docs.mapbox.com/mapbox-gl-js/example/) <br>
 
-For the two examples below, <br>
-> create a new folder <br>
-> Visual Studio Code -> File -> Open Folder -> create a <code>index.html</code> file <br>
+For the example below, <br>
+> (1) Create a new folder <br>
+> (2) Visual Studio Code -> File -> Open Folder(the folder you created) -> create a <code>index.html</code> file <br>
+> (3.1) Implement the code in the <code>code box</code> in your <code>index.html</code> file <br>
+> (3.2) Use your own <code>Style URL</code> for <YOUR_STYLE_URL> and <code>Access token</code> for <YOUR_TOKEN>
+<br>
+<br>
 
-
-<b>(1) Add markers to a web map with a symbol layer [(source)](https://docs.mapbox.com/mapbox-gl-js/example/geojson-markers)</b><br>
+<b>Example1: Add markers to a web map with a symbol layer [(source)](https://docs.mapbox.com/mapbox-gl-js/example/geojson-markers)</b><br>
 This example draws points from a GeoJSON collection to a map. <br>
 
 Upon loading, the map uses [loadImage](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#loadimage) to add an image to the application, [addSource](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addsource) to add a collection of points to the application, and then [addLayer](https://docs.mapbox.com/mapbox-gl-js/api/map/#map#addlayer) to draw the image on the map at each point location.
+
+```javascript
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Add markers to a web map with a symbol layer</title>
+<meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.2.0/mapbox-gl.css" rel="stylesheet">
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.2.0/mapbox-gl.js"></script>
+<style>
+body { margin: 0; padding: 0; }
+#map { position: absolute; top: 0; bottom: 0; width: 100%; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script>
+	mapboxgl.accessToken = 'pk.eyJ1IjoiamNtY2hlbiIsImEiOiJjbGxmeXg3NWYwdXo2M2RsNmsxOG80dHdlIn0.g9Fww5tyuKEfym9tY3itzQ';
+    const map = new mapboxgl.Map({
+        container: 'map',
+        // Choose from Mapbox's core styles, or make your own style with Mapbox Studio
+        style: 'mapbox://styles/jcmchen/cls15ry9s00bo01r67lmi842x',
+        center: [-96, 37.8],
+        zoom: 3
+    });
+
+    map.on('load', () => {
+        // Add an image to use as a custom marker
+        map.loadImage(
+            'https://docs.mapbox.com/mapbox-gl-js/assets/custom_marker.png',
+            (error, image) => {
+                if (error) throw error;
+                map.addImage('custom-marker', image);
+                // Add a GeoJSON source with 2 points
+                // map.addSource('points', {
+                //     'type': 'geojson',
+                //     'data': {
+                //         'type': 'FeatureCollection',
+                //         'features': [
+                //             {
+                //                 // feature for Mapbox DC
+                //                 'type': 'Feature',
+                //                 'geometry': {
+                //                     'type': 'Point',
+                //                     'coordinates': [
+                //                         -77.03238901390978, 38.913188059745586
+                //                     ]
+                //                 },
+                //                 'properties': {
+                //                     'title': 'Mapbox DC'
+                //                 }
+                //             },
+                //             {
+                //                 // feature for Mapbox SF
+                //                 'type': 'Feature',
+                //                 'geometry': {
+                //                     'type': 'Point',
+                //                     'coordinates': [-122.414, 37.776]
+                //                 },
+                //                 'properties': {
+                //                     'title': 'Mapbox SF'
+                //                 }
+                //             }
+                //         ]
+                //     }
+                // });
+
+                // Add a GeoJSON source with 10 points (10 UC Sites generated with ChatGPT)
+                map.addSource('points', {
+                    'type': 'geojson',
+                    'data': {
+                        'type': 'FeatureCollection',
+                        'features': [
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-122.2585, 37.8719] // Berkeley
+                                },
+                                'properties': {
+                                    'title': 'UC Berkeley'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-121.7405, 38.5382] // Davis
+                                },
+                                'properties': {
+                                    'title': 'UC Davis'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-117.8248, 33.6405] // Irvine
+                                },
+                                'properties': {
+                                    'title': 'UC Irvine'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-118.4452, 34.0689] // Los Angeles
+                                },
+                                'properties': {
+                                    'title': 'UCLA'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-120.4358, 37.3665] // Merced
+                                },
+                                'properties': {
+                                    'title': 'UC Merced'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-117.3316, 33.9731] // Riverside
+                                },
+                                'properties': {
+                                    'title': 'UC Riverside'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-117.1611, 32.8801] // San Diego
+                                },
+                                'properties': {
+                                    'title': 'UC San Diego'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-122.4566, 37.7749] // San Francisco
+                                },
+                                'properties': {
+                                    'title': 'UC San Francisco'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-119.8436, 34.414] // Santa Barbara
+                                },
+                                'properties': {
+                                    'title': 'UC Santa Barbara'
+                                }
+                            },
+                            {
+                                'type': 'Feature',
+                                'geometry': {
+                                    'type': 'Point',
+                                    'coordinates': [-122.064, 36.9741] // Santa Cruz
+                                },
+                                'properties': {
+                                    'title': 'UC Santa Cruz'
+                                }
+                            }
+                        ]
+                    }
+                });
+                
+                
+                // Add a symbol layer
+                map.addLayer({
+                    'id': 'points',
+                    'type': 'symbol',
+                    'source': 'points',
+                    'layout': {
+                        'icon-image': 'custom-marker',
+                        // get the title name from the source's "title" property
+                        'text-field': ['get', 'title'],
+                        'text-font': [
+                            'Open Sans Semibold',
+                            'Arial Unicode MS Bold'
+                        ],
+                        'text-offset': [0, 1.25],
+                        'text-anchor': 'top'
+                    },
+                    'paint': {
+                        'text-color': 'magenta' //text color
+                    }
+
+                });
+            }
+        );
+    });
+</script>
+
+</body>
+</html>
+
+```
+
+
+<img width="500" alt="Ex01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/2f21f07c-1eea-437f-b696-24076fe9bde7">
+<img width="500" alt="Ex02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/749e33a5-c9a3-4a84-bbc6-191a5834c930">
+<img width="500" alt="Ex03" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/787abe60-e935-4cfb-a588-4a44b01b565d">
+
+
+
+
+
+
+
+
+
+
 
 ```javascript
 <!DOCTYPE html>
