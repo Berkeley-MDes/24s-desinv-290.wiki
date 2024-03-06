@@ -301,9 +301,9 @@ body { margin: 0; padding: 0; }
 ```
 
 
-<img width="500" alt="Ex01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/2f21f07c-1eea-437f-b696-24076fe9bde7">
-<img width="500" alt="Ex02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/749e33a5-c9a3-4a84-bbc6-191a5834c930">
-<img width="500" alt="Ex03" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/787abe60-e935-4cfb-a588-4a44b01b565d">
+<img width="800" alt="Ex01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/2f21f07c-1eea-437f-b696-24076fe9bde7">
+<img width="800" alt="Ex02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/749e33a5-c9a3-4a84-bbc6-191a5834c930">
+<img width="800" alt="Ex03" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/787abe60-e935-4cfb-a588-4a44b01b565d">
 
 
 
