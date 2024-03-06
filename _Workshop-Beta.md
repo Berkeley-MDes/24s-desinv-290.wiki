@@ -23,9 +23,9 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 * Sign up a spline account. Subscribe $12/month.(Optional, only if you want to use special materials and AI prompt)
 * Install Spline for Windows. You can also use their website design page.
 * Export your Rhino model to .stl file if you want to use your own model as the base.
-* Download and install Visual Studio Code
-* Download and install Node.js and NPM
-* Install Live-server in VS Code extension
+* Download and install Visual Studio Code.
+* Download and install Node.js and NPM.
+* Install Live-server in VS Code extension.
 
 
 
