@@ -30,7 +30,7 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 
 
 ## Walkthrough
-# **Part 1: About Spline**
+### **Part 1: About Spline**
 Create a new file
 Draw a cube
 Give it a state
