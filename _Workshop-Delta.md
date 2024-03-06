@@ -106,11 +106,11 @@ body { margin: 0; padding: 0; }
 <body>
 <div id="map"></div>
 <script>
-	mapboxgl.accessToken = 'pk.eyJ1IjoiamNtY2hlbiIsImEiOiJjbGxmeXg3NWYwdXo2M2RsNmsxOG80dHdlIn0.g9Fww5tyuKEfym9tY3itzQ';
+	mapboxgl.accessToken = <YOUR_TOKEN>;
     const map = new mapboxgl.Map({
         container: 'map',
         // Choose from Mapbox's core styles, or make your own style with Mapbox Studio
-        style: 'mapbox://styles/jcmchen/cls15ry9s00bo01r67lmi842x',
+        style: <YOUR_STYLE_URL>,
         center: [-96, 37.8],
         zoom: 3
     });
