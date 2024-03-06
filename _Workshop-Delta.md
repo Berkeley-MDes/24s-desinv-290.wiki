@@ -401,10 +401,15 @@ This problem set will guide you through the process of designing a custom map st
 
 ## Guidelines
 > The problem set consists of completing the rest of the workshop by following the instructions above. By the end, you should be able to design and interact with your own custom web map style using Mapbox.
+
 > Follow part 1 to design, customize, and publish your own web map using Mapbox. After finishing this part, you should have a custom map that uses a template, variation, objects, and layers.
+
 > Take a screenshot of the map you publish in this part.
+
 > Follow part 2 to create an interactive web map with custom inputs.
+
 > Take a second screenshot that shows the implementation of interactive markers and symbols that were inputted into your custom map.
+
 > You can either put everything in one screenshot or take two screenshots and merge them into a single PDF/jpg/PNG document for submission.
 
 ## Rubric
