@@ -1,5 +1,5 @@
 by CAI Wenzhuo (Vence) & ZHAO Wenteng
-# Placeholder Workshop Title
+# Interactive Webpage Animation
 
 _[include a "splash image" here]_
 
