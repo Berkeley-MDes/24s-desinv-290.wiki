@@ -8,13 +8,15 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_As an architecture student, having your own portfolio website undoubtedly becomes a plus on the job-hunting journey. Moreover, the connection between architecture and web animations is very close; it can help us explain our designs more intuitively and clearly, such as diagrams. Compared to 2D picture displays, web animations are undoubtedly more vivid and attractive. Therefore, our project is based on web animations to build a complete website, and we added interactive elements between the viewer and the website to let the viewer better understand our project._
+As an architecture student, having your own portfolio website undoubtedly becomes a plus on the job-hunting journey. Moreover, the connection between architecture and web animations is very close; it can help us explain our designs more intuitively and clearly, such as diagrams. Compared to 2D picture displays, web animations are undoubtedly more vivid and attractive. Therefore, our project is based on web animations to build a complete website, and we added interactive elements between the viewer and the website to let the viewer better understand our project.
 
-_In the workshop we are going to briefly illustrate the basic logic of webpage animation based on Spline.design and make a simple interactive webpage animation. Then turn the webpage animation via Visual Studio Code with more interactive choices._
+In the workshop we are going to briefly illustrate the basic logic of webpage animation based on Spline.design and make a simple interactive webpage animation. Then turn the webpage animation via Visual Studio Code with more interactive choices.
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+* See spline documentation to learn more about spline: [Spline Docs](https://docs.spline.design/)
+* Learning how to export spline scene to code: [Exporting as Code](https://docs.spline.design/77c32288501a479fa8bc5e787f1e0878)
+* Learning Spline API: [@splinetool/runtime - npm](https://www.npmjs.com/package/@splinetool/runtime)
 
 
 ## Preparatory Steps
