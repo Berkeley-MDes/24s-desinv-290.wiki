@@ -37,6 +37,36 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 ## Walkthrough
+### I. Map Style Creation
+1. Mapbox Dashboard -> Studio
+<br>
+<img width="800" alt="01_dashboard_annotation" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/fce5ca35-7a82-4143-8b1a-b0f29d942e18">
+
+2. Create new style
+<img width="1000" alt="02_studio_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/36c55c5a-d910-416b-86fd-3f3e00c699a1">
+<br>
+
+3. Choose a template <br>
+<img width="600" alt="03_create_new_style_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/fab234db-4d5a-4c05-8f63-6c70430f38a8">
+<img width="600" alt="04_choose_template_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/0af42a8d-9c96-48e8-9475-6e839d439190">
+<br>
+<br>
+
+4. Design your own map <br>
+
+(1) Customize objects' colors on different layers <br><br>
+<img width="600" alt="05_customization01_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/ebc1b4e9-1ded-4eb6-b0b1-de5ebf23c1f0"> <br>
+<img width="600" alt="05_customization02_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/bbb59e13-5b82-439f-b250-ebe6006790cc">
+<img width="600" alt="05_customization03_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/f31223e9-c2d5-426e-972d-38497d5e6d92"> <br>
+
+(2) Customize the visibility of layers <br><br>
+left click on objects that you want to change the visibility -> click on the pop-up menu <br>
+-> the layer the objects belong to will be highlighted -> change the visibility <br><br>
+<img width="600" alt="05_customization04_text_anno" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/712bf75d-1e6c-4970-add6-79156188d324">
+<img width="600" alt="05_customization04_text02" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/75f9b94d-7045-41d9-ad0a-3057419bc4df">
+
+
+
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
 
