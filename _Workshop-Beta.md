@@ -62,6 +62,7 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 * For creating a new block in animation. You could try to hide the cube in its basic state.
 * Target of the event could be other geometries.
 * Multiple events on one geometry might not work.
+* On hover in Export/Playsetting sometime works better than look at.
   
 
 
