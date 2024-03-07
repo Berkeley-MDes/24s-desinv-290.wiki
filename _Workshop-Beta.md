@@ -93,7 +93,7 @@ let eventToggled = false;
 let eventToggled2 = false;
 let eventToggled3 = false;
 
-
+// change the url to your own spline model url
 spline
 	.load('https://prod.spline.design/vAAb1dyoihj8PFb5/scene.splinecode')
 	.then(() => {
