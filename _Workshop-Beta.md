@@ -1,11 +1,7 @@
 by CAI Wenzhuo (Vence) & ZHAO Wenteng
 # Interactive Webpage Animation
 
-_[include a "splash image" here]_
-
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
+<img src="https://github.com/Wenteng812/pic/blob/main/08.png" width="100%">
 
 ## Rationale & Intended Outcomes
 As an architecture student, having your own portfolio website undoubtedly becomes a plus on the job-hunting journey. Moreover, the connection between architecture and web animations is very close; it can help us explain our designs more intuitively and clearly, such as diagrams. Compared to 2D picture displays, web animations are undoubtedly more vivid and attractive. Therefore, our project is based on web animations to build a complete website, and we added interactive elements between the viewer and the website to let the viewer better understand our project.
