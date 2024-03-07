@@ -63,9 +63,265 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 * Target of the event could be other geometries.
 * Multiple events on one geometry might not work.
 * On hover in Export/Playsetting sometime works better than look at.
-  
+
+### **Part 2: Implement in code**
+1. Duplicate spline file
+2. Export in code ZIP file
+- Select Code Export(Beta)
+- Select Vanilla js
+- Download ZIP file
+3. Unzip and Open the code folder in VS Code and then:
+- open a new terminal
+- run code:
+<pre>
+npm install @splinetool/runtime
+</pre>
+4. Change main.js
+- Open file: src/main.js
+- copy and paste the following code:
+<details>
+<summary>main.js</summary>
+
+```javascript
+import { Application } from '@splinetool/runtime';
+
+// make sure you have a canvas in the body
+const canvas = document.getElementById('canvas3d');
+
+// start the application and load the scene
+const spline = new Application(canvas);
+let eventToggled = false;
+let eventToggled2 = false;
+let eventToggled3 = false;
 
 
+spline
+	.load('https://prod.spline.design/nTUzA-m9C6a22uwY/scene.splinecode')
+	.then(() => {
+
+		//console log all objects and events
+		const allObjects = spline.getAllObjects();
+		console.log('all objects:', allObjects);
+		
+		const splineEvents = spline.getSplineEvents();
+		console.log('all events:', splineEvents);
+
+		//human perspective button
+		const perspectiveButton = document.getElementById('perspective-button');
+		perspectiveButton.addEventListener('click', function() {
+			console.log('clicked')
+  		if (eventToggled) {
+    		spline.emitEvent('mouseDown', 'Cube 3'); 
+    		eventToggled = false;
+  		} else {
+
+    		spline.emitEventReverse('mouseDown', 'Cube 3'); 
+    		eventToggled = true;
+  		}	
+		});
+		
+		//scene buttons
+  		const sceneButton1 = document.getElementById('scene1');
+  		sceneButton1.addEventListener('click', function() {
+			
+    		if (eventToggled2) {
+      			spline.emitEvent('mouseDown', 'Cube 2'); 
+      			eventToggled2 = false;
+    		}else {
+      			spline.emitEventReverse('mouseDown', 'Cube 2'); 
+      			eventToggled2 = true;
+    		} 
+
+			if (eventToggled3) {
+				spline.emitEvent('mouseDown', 'Cube'); 
+				eventToggled3 = false;
+		  	}else {
+				spline.emitEventReverse('mouseDown', 'Cube'); 
+				eventToggled3 = true;
+		  	} 
+  		});
+
+		const sceneButton2 = document.getElementById('scene2');
+  			sceneButton2.addEventListener('click', function() {
+    		if (eventToggled2) {
+      			spline.emitEvent('mouseDown', 'Cube 2'); 
+      			eventToggled2 = false;
+				eventToggled3 = true;
+    		}else {
+      			spline.emitEventReverse('mouseDown', 'Cube 2'); 
+      			eventToggled2 = true;
+				eventToggled3 = false;
+    		} 
+
+			if (eventToggled3) {
+				spline.emitEvent('mouseDown', 'Cube'); 
+		  	}else {
+				spline.emitEventReverse('mouseDown', 'Cube'); 
+		  	} 
+  		});
+
+
+	});
+
+```
+
+</details>
+
+5. Change the index.html file:
+- Go to file: index.html
+- copy and paste the following code:
+<details>
+<summary>index.html</summary>
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <style>.logo{position:absolute;bottom:16px;right:16px;width:32px;height:32px;z-index:2;background-image:url(https://app.spline.design/_assets/_icons/icon_favicon32x32.png);background-size:cover;}.logo:hover{opacity:0.8;}</style>
+  </head>
+  <body>
+    <section id="text">
+      <h1>Mission Rock Building Animation</h1>
+      <div class="scene">
+        <p id="scene1">/Scene #1</p>
+        <p id="scene2">/Scene #2</p>
+      </div>
+      <p id="paragraph">Studio Gang facilitated the collaboration among the architects of the Phase One buildings — Henning Larsen, MVRDV, and WORKac. Mission Rock will transform the industrialized area into a vibrant thoroughfare to a new waterfront park.</p>
+      <p id="copyright">Interactive Webpage - Minor Project - WenTeng Zhao & Wenzhuo(Vence) Cai</p>
+    </section>
+
+    <div class="perspective">
+      <div id="perspective-button">blue box: human perspective</div>
+    </div>
+
+    <canvas id="canvas3d"></canvas>
+    <a class="logo" href="https://spline.design"></a>
+    <!-- Import maps polyfill -->
+    <!-- Remove this when import maps will be widely supported -->
+    <script async src="https://unpkg.com/es-module-shims@1.3.6/dist/es-module-shims.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "@splinetool/runtime": "https://unpkg.com/@splinetool/runtime@1.0.54/build/runtime.js"
+        }
+      }
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
+```
+</details>
+
+6. Change the style.css file:
+- open file: src/style.css
+- copy and paste following code:
+
+<details>
+<summary>style.css</summary>
+
+```css
+body {
+  margin: 0;
+  background-color: #B1ADE5;
+}
+html,
+body {
+  height: 100%;
+	overflow: hidden;
+  font-family: "Josefin Sans", sans-serif;
+}
+canvas {
+  display: block;
+}
+
+#canvas3d{
+  position: absolute;
+  left: 20%;  
+}
+
+#text{
+  position: absolute;
+  z-index: 10;
+  max-width: 700px; 
+  left: 80px;
+  top: 40px;
+  bottom: 40px;
+  height: auto;
+}
+
+h1 {
+  font-size: 3em; 
+  text-transform: uppercase;
+  margin-bottom: 0.5em;
+  color: #383F7D;
+}
+
+p {
+  font-size: 2em; 
+  margin-bottom: 1em;
+  line-height: 1.5;
+}
+
+#paragraph {
+  color: #696CA7; 
+  position: absolute;
+  bottom: 80px;
+}
+
+#copyright {
+  font-size: 1em;
+  color: #696CA7; 
+  position: absolute;
+  bottom: 20px;
+}
+
+.scene{
+  color: #696CA7;
+
+}
+
+#scene1{
+  margin: 0;
+  padding: 0;
+}
+
+#scene1:hover{
+  color: #383F7D;
+  cursor: pointer;
+}
+
+#scene2{
+  margin: 0;
+  padding: 0;
+}
+
+#scene2:hover{
+  color: #383F7D;
+  cursor: pointer;
+}
+
+#perspective-button{
+  position: fixed;
+  right: 100px;
+  bottom: 50px;
+  z-index: 20;
+  color: #383F7D;
+  font-size: 1em;
+}
+
+#perspective-button:hover{
+  color: #383F7D;
+  cursor: pointer;
+  border-bottom: 2px solid #383F7D;
+}
+```
+</details>
 
 
 # Problem Set
