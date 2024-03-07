@@ -43,9 +43,7 @@ Part 1. Nodes settings
 1. Open the ComfyUI, create a new workflow and rename it.
 ![IMG_3562](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/c0c4ee9c-935c-487e-9288-8595069a6c32)
 2. Drag the “Real time screen projection workflow”json file from “AI generative_render engine” file folder to ComfyUI workspace.
-
 3. Choose the models (checkpoint, controlnet, lora) you like.
-![IMG_3562](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/bac1b409-bcf6-4b2e-b634-b4d2b989e0fb)
 
 Part 2. Real-time rendering
 1. Open your 3D or 2D work you want to make a rendering.
