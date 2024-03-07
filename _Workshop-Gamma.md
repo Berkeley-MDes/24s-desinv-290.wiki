@@ -41,6 +41,7 @@ Step 4: Drop ”实时投频工作流.json” to ComfyUI interface
 ## Walkthrough
 Part 1. Nodes settings
 1. Open the ComfyUI, create a new workflow and rename it.
+![](file:///Users/cinglu/Downloads/IMG_3562.PNG)
 2. Drag the “Real time screen projection workflow”json file from “AI generative_render engine” file folder to ComfyUI workspace.
 3. Choose the models (checkpoint, controlnet, lora) you like.
 
