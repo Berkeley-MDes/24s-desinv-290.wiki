@@ -47,7 +47,6 @@ Part 1. Nodes settings
 
 Part 2. Real-time rendering
 1. Open your 3D or 2D work you want to make a rendering.
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/7651720a-ba0e-444f-a79a-199851fc44a7)
 2. Share screen and set area.
 3. Write a prompt.
 4. Live run and queue prompts.
