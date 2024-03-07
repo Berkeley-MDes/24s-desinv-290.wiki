@@ -66,10 +66,14 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 
 ### **Part 2: Implement in code**
 1. Duplicate spline file
+<img width="429" alt="1709793078181" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/97841755/2c50c288-31ec-4ff1-9921-e6ae2ed1bdcd">
+
 2. Export in code ZIP file
 - Select Code Export(Beta)
 - Select Vanilla js
 - Download ZIP file
+<img width="383" alt="1709793115549" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/97841755/f2b84dee-6344-4561-8765-9d092f55c7fb">
+
 3. Unzip and Open the code folder in VS Code and then:
 - open a new terminal
 - run code:
@@ -322,6 +326,8 @@ p {
 }
 ```
 </details>
+7. Go Live
+<img width="937" alt="1709793317987" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/97841755/aaf4f688-7aff-47d4-8525-e81cf66ee1be">
 
 
 # Problem Set
