@@ -52,14 +52,14 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 7. Open the url provided below and make some changes (if u want), this is an animation we made with those basic functions in Spline. We gonna use it to build our own website. https://app.spline.design/file/73bcd617-94bd-41b5-ae6b-6c92404f2d61
 <img src="https://github.com/Wenteng812/pic/blob/main/07.gif" width="100%">
 Tips for making this animation:
-  * Export the rhino file with origin.
-  * CTRL+G could group the geometries.
-  * Group command would reset the gumball direction.
-  * The front view of look at event is the direction of the blue axis.
-  * CTRL+ALT then select the group could change its gumball. 
-  * For creating a new block in animation. You could try to hide the cube in its basic state.
-  * Target of the event could be other geometries.
-  * Mutiple
+* Export the rhino file with origin.
+* CTRL+G could group the geometries.
+* Group command would reset the gumball direction.
+* The front view of look at event is the direction of the blue axis.
+* CTRL+ALT then select the group could change its gumball. 
+* For creating a new block in animation. You could try to hide the cube in its basic state.
+* Target of the event could be other geometries.
+* Mutiple
   
 
 
