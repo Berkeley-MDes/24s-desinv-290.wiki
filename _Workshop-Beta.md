@@ -57,7 +57,7 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 * CTRL+G could group the geometries.
 * Group command would reset the gumball direction.
 * The front view of look at event is the direction of the blue axis.
-* CTRL+ALT then select the group could change its gumball. 
+* CTRL+ALT then select the group on the left layer could change its gumball. 
 * For creating a new block in animation. You could try to hide the cube in its basic state.
 * Target of the event could be other geometries.
 * Multiple events on one geometry might not work.
