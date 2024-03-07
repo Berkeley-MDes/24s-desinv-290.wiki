@@ -81,7 +81,7 @@ npm install @splinetool/runtime
 </pre>
 4. Change main.js
 - Open file: src/main.js
-- copy and paste the following code:
+- copy and paste the following code: (make sure to save file after changing)
 <details>
 <summary>main.js</summary>
 
@@ -172,7 +172,7 @@ spline
 
 5. Change the index.html file:
 - Go to file: index.html
-- copy and paste the following code:
+- copy and paste the following code: (make sure to save file after changing)
 <details>
 <summary>index.html</summary>
 
@@ -223,7 +223,7 @@ spline
 
 6. Change the style.css file:
 - open file: src/style.css
-- copy and paste following code:
+- copy and paste following code: (make sure to save file after changing)
 
 <details>
 <summary>style.css</summary>
