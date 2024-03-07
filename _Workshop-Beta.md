@@ -26,7 +26,6 @@ In the workshop we are going to briefly illustrate the basic logic of webpage an
 * Download and install Visual Studio Code.
 * Download and install Node.js and NPM.
 * Install Live-server in VS Code extension.
-* On hover in play setting sometimes works better than look at. 
 
 
 
