@@ -1,7 +1,8 @@
 by ZHANG Yuechao & LU Cing
 # Real-Time Rendering in ComfyUI
 
-_[include a "splash image" here]_
+![截圖 2024-03-07 下午5 07 24](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/53367fd1-5d86-4bc5-9648-23de2562eea2)
+
 
 _The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
 
