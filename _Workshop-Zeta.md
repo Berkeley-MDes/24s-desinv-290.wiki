@@ -4,12 +4,12 @@ Files to be uploaded.
 
 
 *Resources:*
-[GitHub-ComfyUI](https://github.com/comfyanonymous/ComfyUI) is the repository for ComfyUI. 
-[GitHub-ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples)
-[Kohya_SS](github.com/bmaltais/kohya_ss )
-ControlNet Collection: https://huggingface.co/lllyasviel/sd_control_collection
-[Medium: Good Token, Bad Token](https://medium.com/@yushantripleseven/good-token-bad-token-1d66891b0b0a)
-[Captain for Captioning](https://github.com/blib-la/captain)
+![GitHub-ComfyUI](https://github.com/comfyanonymous/ComfyUI) is the repository for ComfyUI. 
+![GitHub-ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples)
+![Kohya_SS](github.com/bmaltais/kohya_ss )
+![ControlNet Collection](https://huggingface.co/lllyasviel/sd_control_collection)
+![Medium: Good Token, Bad Token](https://medium.com/@yushantripleseven/good-token-bad-token-1d66891b0b0a)
+![Captain for Captioning](https://github.com/blib-la/captain)
 
 
 ---
