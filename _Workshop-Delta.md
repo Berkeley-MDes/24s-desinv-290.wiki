@@ -78,6 +78,8 @@ For the examples below, <br>
 > (3.2) Use your own <code>Style URL</code> for <YOUR_STYLE_URL> and <code>Access token</code> for <YOUR_TOKEN>
 <br>
 
+> reference: [Public Token vs. Secret Token in Mapbox](https://docs.mapbox.com/help/faq/what-is-the-difference-between-a-public-token-and-a-secret-token/) <br><br>
+
 <b>Example1: Add markers to a web map with a symbol layer [(source)](https://docs.mapbox.com/mapbox-gl-js/example/geojson-markers)</b><br>
 This example draws points from a GeoJSON collection to a map. <br>
 
