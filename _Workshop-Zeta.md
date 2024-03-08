@@ -100,7 +100,7 @@ It may take a while to install packages. Just wait till it's all finished. The G
 
 
 ### STEP 1: choose source model
-![[Pasted image 20240306093352.png]]
+Under `training` tab, choose the source model of `runwalml/stable-diffusion-v1-5` and select "save trained model as" `safetensors`
 
 ### STEP 2: Set folder paths
 Press the tab that says `LoRA` and do the following to set up your folder (assuming that you already have a folder with cropped images and associated .txt tags):
