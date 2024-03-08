@@ -376,7 +376,10 @@ body { margin: 0; padding: 0; }
     );
   
 });
+</script>
 
+</body>
+</html>
 ```
 
 <br>
