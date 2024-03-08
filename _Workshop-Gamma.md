@@ -10,7 +10,7 @@ _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeho
 ## Rationale & Intended Outcomes
 The aim for this workshop is to create customized rendering styles with flexibility for design adjustment in real-time display, thereby optimizing the whole design process and minimizing time consuming on initial design refinements or presentations. And, with the future image training in LoRaA which will be conducted by another team. After gaining the basic concept of ComfyUI and image training in LoRa, this will give the major projects directions with this lightweight image to image generative AI and large pre-trained database. The most important is the modular nature of ComfyUI which has the flexibility to adapt a range of plug-ins to initiate further imagination and optimization, like the real-time rendering that we introduce.
 
-Techniques and Technologies
+Techniques and Technologies:
 * Basic knowledge of 3D modeling softwares, like Rhino and SketchUp. Prepare a 3D model for further operation in ComfyUI.
 * Online searching for mounts of images(for training in LoRa).
 
