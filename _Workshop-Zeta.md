@@ -1,9 +1,5 @@
 by GU Mingzhou (Ming) & LIN Yibo
 # Resources
-Files to be uploaded. 
-
-
-*Resources*:
 - [GitHub-ComfyUI](https://github.com/comfyanonymous/ComfyUI) is the repository for ComfyUI. 
 - [GitHub-ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples)
 - [Kohya_SS](github.com/bmaltais/kohya_ss )
