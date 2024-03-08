@@ -4,10 +4,6 @@ by ZHANG Yuechao & LU Cing
 ![截圖 2024-03-07 下午5 07 24](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/53367fd1-5d86-4bc5-9648-23de2562eea2)
 
 
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
-
 ## Rationale & Intended Outcomes
 The aim for this workshop is to create customized rendering styles with flexibility for design adjustment in real-time display, thereby optimizing the whole design process and minimizing time consuming on initial design refinements or presentations. And, with the future image training in LoRaA which will be conducted by another team. After gaining the basic concept of ComfyUI and image training in LoRa, this will give the major projects directions with this lightweight image to image generative AI and large pre-trained database. The most important is the modular nature of ComfyUI which has the flexibility to adapt a range of plug-ins to initiate further imagination and optimization, like the real-time rendering that we introduce.
 
