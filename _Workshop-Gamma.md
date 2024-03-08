@@ -41,16 +41,24 @@ Step 4: Drop ”实时投频工作流.json” to ComfyUI interface
 ## Walkthrough
 Part 1. Nodes settings
 1. Open the ComfyUI, create a new workflow and rename it.
-![IMG_3562](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/c0c4ee9c-935c-487e-9288-8595069a6c32)
+![截圖 2024-03-07 下午5 06 08](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/662bfe1d-61d4-4bce-a030-c4f9bf3511a0)
 2. Drag the “Real time screen projection workflow”json file from “AI generative_render engine” file folder to ComfyUI workspace.
-3. Choose the models (checkpoint, controlnet, lora) you like.
+![截圖 2024-03-07 下午5 06 18](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/fc681b0a-f38b-4f7d-9db6-8105e97bcf04)
+3. Choose the models (Checkpoint, ControlNet, LoRA) you like.
+![截圖 2024-03-07 下午5 06 27](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/19390e95-0284-4359-a449-02caea70a3eb)
 
 Part 2. Real-time rendering
 1. Open your 3D or 2D work you want to make a rendering.
 2. Share screen and set area.
+![截圖 2024-03-07 下午5 06 36](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/96ee6fc6-53f0-49af-a245-1ff570a3e67e)
+![截圖 2024-03-07 下午5 06 44](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/1de15032-19b4-48b1-97a6-7e412a218ea3)
 3. Write a prompt.
+![截圖 2024-03-07 下午5 06 53](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/c189b821-7cf3-4774-a3d2-a5b38d01a559)
 4. Live run and queue prompts.
+![截圖 2024-03-07 下午5 07 01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/80e1504f-984a-4217-95a8-cc0e89373aae)
 5. Render your work quickly and happily.
+![截圖 2024-03-07 下午5 07 12](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/b59ef35a-3c11-4a86-ab39-d71f60183962)
+![截圖 2024-03-07 下午5 07 24](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157779639/a22adfdc-5649-411c-b788-f9c7ca53af58)
 
 # Problem Set
 * Complete ComfyUI Installation.
