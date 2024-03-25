@@ -21,14 +21,15 @@ _this section should enumerate useful resources related to your workshop. this m
 
 
 ## Preparatory Steps
-* Install Rhino 7
-* Install [PlanFinder](https://www.planfinder.xyz/) for Rhino 7 (**Other versions of Rhino does not work for this workshop**)
+* Install Rhino 7(**Other versions of Rhino does not work for this workshop**)
+* Install [PlanFinder](https://www.planfinder.xyz/) for Rhino 7 
 
 _this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
 
 
 ## Walkthrough
+**## Step 1**
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
 
