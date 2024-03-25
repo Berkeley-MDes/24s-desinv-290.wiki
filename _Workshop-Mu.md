@@ -29,7 +29,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 ## Walkthrough
-**## Step 1**
+### STEP 1: Collecting
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
 
