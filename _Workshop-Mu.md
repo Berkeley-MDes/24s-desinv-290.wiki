@@ -12,6 +12,7 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 
 
 ## Resources
+[PlanFinder](https://www.planfinder.xyz/)
 Related articles: 
 [Automated floorplan generation in architectural design: A review of methods and applications](https://www.sciencedirect.com/science/article/abs/pii/S0926580522002588#bb0050)
 
