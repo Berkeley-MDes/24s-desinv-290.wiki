@@ -23,6 +23,7 @@ _this section should enumerate useful resources related to your workshop. this m
 ## Preparatory Steps
 * Install Rhino 7(**Other versions of Rhino does not work for this workshop**)
 * Install [PlanFinder](https://www.planfinder.xyz/) for Rhino 7 
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/download%20Rhino%20planfinder.png)
 
 _this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
