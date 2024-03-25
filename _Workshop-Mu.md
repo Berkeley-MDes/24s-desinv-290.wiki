@@ -12,7 +12,7 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 
 
 ## Resources
-Related articles
+Related articles：
 [Automated floorplan generation in architectural design: A review of methods and applications](https://www.sciencedirect.com/science/article/abs/pii/S0926580522002588#bb0050)
 
 _this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
