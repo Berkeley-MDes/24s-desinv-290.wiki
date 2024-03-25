@@ -1,5 +1,5 @@
 by SUN Yuhang & LESLIE Monica
-# Placeholder Workshop Title
+# Automated floorplan generation with PlanFinder
 
 _[include a "splash image" here]_
 
