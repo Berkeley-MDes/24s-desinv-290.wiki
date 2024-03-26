@@ -24,16 +24,24 @@ _this section should enumerate useful resources related to your workshop. this m
 * Install Rhino 7(**Other versions of Rhino does not work for this workshop**)
 * Install [PlanFinder](https://www.planfinder.xyz/) for Rhino 7 
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/download%20Rhino%20planfinder.png)
+* The appearance of the following icons indicates that you have successfully installed
 
 _this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
 
 
 ## Walkthrough
-### Step 1: drawing a planar profile in Rhino 7
-* Drawing a plannar profile more than 10 square meters
+### Part 1: Generate furniture using the furnish function
+* Open your Rhino 7 and rawing a planar profile more than 10 square meters.
+* Click "Furnish" and select the internal wall and entrance
 
-### Step 2: 
+### Part 2: Using Fit to find Floor Plan
+1. 
+2. Add Floor Plan to Fit
+
+### Part 3: Generating for unusual shape
+1. Use a **polyline** to draw an irregular closed shape as a prototype
+2.
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
 
