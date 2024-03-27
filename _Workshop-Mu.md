@@ -37,7 +37,7 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 * Generate a 3D plan in rhino on Bake -> 3D
 
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnish3.png)
-* Adjusting your requirements for the room furniture layout, then click "OK" to generate the floor plan.
+* Adjusting your requirements for the room furniture floorplan, then click "OK" to generate the floor plan.
 
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnishin4.png)
 
@@ -47,7 +47,7 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan1.png)
 *  Change the "input" and "filter" to browse through the options
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan2.png)
-*  Click on the room to individually change its layout plan
+*  Click on the room to individually change its floor plan
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan3.png)
 *  Comparing different floor plan
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan4.png)
@@ -63,7 +63,7 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+In this problem set, students can use the PlanFinder's database and algorithms to generate floor plans for interior furniture and walls based on the outer boundary of existing rooms.
 
 ## Learning Objectives & Outcomes
 _enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
