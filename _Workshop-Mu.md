@@ -32,15 +32,22 @@ _this section should list any steps that your peers should take in advance of yo
 
 ## Walkthrough
 ### Part 1: Generate furniture using the furnish function
-* Open your Rhino 7 and rawing a planar profile more than 10 square meters.
-* Click "Furnish" and select the internal wall and entrance
+**Furnish uses Machine Learning to predict room functions, locations of doors, and furniture.**
+* Open your Rhino 7 and rawing a outer boundary more than 10 square meters.
+* Click "Furnish" and select the internal wall and entrance as instructed
+* change the position of the entrance in the input -> point/ change the position of facades in the input -> facade
+* Generate a 3D plan in rhino in Bake -> 3D
 
 ### Part 2: Using Fit to find Floor Plan
-1. 
-2. Add Floor Plan to Fit
+**Fit ranks a library of many apartment floor plans to the input given by the user and displays the best fits**
+*  Drawing an outer boundary and click "fit" to generate possible floor plans as instructed
+*  Change the "input" and "filter" to browse through the options
+*  Add your own Floor Plan to "Fit" with "CreateLibarary"
+
 
 ### Part 3: Generating for unusual shape
-1. Use a **polyline** to draw an irregular closed shape as a prototype
+****
+1. Use a **polyline** to draw an irregular closed shape as a outer boundary
 2.
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
