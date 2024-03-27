@@ -17,8 +17,6 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 * Related articles: 
 [Automated floorplan generation in architectural design: A review of methods and applications](https://www.sciencedirect.com/science/article/abs/pii/S0926580522002588#bb0050)
 
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
-
 
 ## Preparatory Steps
 * Install Rhino 7(**Other versions of Rhino does not work for this workshop**)
@@ -26,8 +24,6 @@ _this section should enumerate useful resources related to your workshop. this m
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/download%20Rhino%20planfinder.png)
 * The appearance of the following icons indicates that you have successfully installed
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Planfunction.png)
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
-
 
 
 ## Walkthrough
@@ -63,8 +59,6 @@ _this section should list any steps that your peers should take in advance of yo
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/generate1.png)
 *  Use the "Generate" function to create irregular room floor plans, and change pick your options similar to the previous steps
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/generate2.png)
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
-
 
 
 
