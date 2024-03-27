@@ -41,7 +41,13 @@ _this section should list any steps that your peers should take in advance of yo
 ### Part 2: Using Fit to find Floor Plan
 **Fit ranks a library of many apartment floor plans to the input given by the user and displays the best fits**
 *  Drawing an outer boundary and click "fit" to generate possible floor plans as instructed
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan1.png)
 *  Change the "input" and "filter" to browse through the options
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan2.png)
+*  Click on the room to individually change its layout plan
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan3.png)
+*  Comparing different floor plan
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan4.png)
 
 
 ### Part 3: Generating for unusual shape
