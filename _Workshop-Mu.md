@@ -63,7 +63,11 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 In this problem set, students can use the PlanFinder's database and algorithms to generate floor plans for interior furniture and walls based on the outer boundary of existing rooms.
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+* Practice using an automated floor plan generation tool
+* Learn about the lineage of automating floor plans in architecture
+* Understand how floor plan automation can be used in the design process
+* Learn about the machine learning methods used to create these tools
+
 
 ## Deliverables
 _enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
