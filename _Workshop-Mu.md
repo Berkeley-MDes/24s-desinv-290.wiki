@@ -46,7 +46,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 ### Part 3: Generating for unusual shape
-**With an outer boundary and desired room counts,"Generate" use an algorithm generates one or multiple floor plan options,**
+**With an outer boundary and desired room counts,"Generate" use an algorithm generates one or multiple floor plan options**
 *  Use a **polyline** to draw an irregular closed shape as a outer boundary
 *  Use the "Generate" function to create irregular room floor plans, and change pick your options similar to the previous steps
 
