@@ -1,8 +1,6 @@
 by SUN Yuhang & LESLIE Monica
 # Automated floorplan generation with PlanFinder
 
-_[include a "splash image" here]_
-
 _The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
 
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
