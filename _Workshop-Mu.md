@@ -35,12 +35,19 @@ _this section should list any steps that your peers should take in advance of yo
 **Furnish uses Machine Learning to predict room functions, locations of doors, and furniture.**
 * Open your Rhino 7 and rawing a outer boundary more than 10 square meters.
 * Click "Furnish" and select the internal wall and entrance as instructed
-* change the position of the entrance in the input -> point/ change the position of facades in the input -> facade
-* Generate a 3D plan in rhino in Bake -> 3D
+
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnish1.png)
+* change the position of the entrance on the input -> point/ change the position of facades in the input -> facade
+* Generate a 3D plan in rhino on Bake -> 3D
+
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnish3.png)
+* Adjusting your requirements for the room furniture layout, then click "OK" to generate the floor plan.
+
+![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnishin4.png)
 
 ### Part 2: Using Fit to find Floor Plan
 **Fit ranks a library of many apartment floor plans to the input given by the user and displays the best fits**
-*  Drawing an outer boundary and click "fit" to generate possible floor plans as instructed
+*  Drawing an outer boundary and click "Fit" to generate possible floor plans as instructed
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan1.png)
 *  Change the "input" and "filter" to browse through the options
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/FitPlan2.png)
