@@ -27,7 +27,6 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 
 
 ## Walkthrough
-**
 ### Part 1: Generate furniture using the furnish function
 **Furnish uses Machine Learning to predict room functions, locations of doors, and furniture.**
 * Open your Rhino 7 and rawing a outer boundary more than 10 square meters.
@@ -60,7 +59,6 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/generate1.png)
 *  Use the "Generate" function to create irregular room floor plans, and change pick your options similar to the previous steps
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/generate2.png)
-
 
 
 # Problem Set
