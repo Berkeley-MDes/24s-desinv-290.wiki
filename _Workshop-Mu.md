@@ -42,7 +42,6 @@ _this section should list any steps that your peers should take in advance of yo
 **Fit ranks a library of many apartment floor plans to the input given by the user and displays the best fits**
 *  Drawing an outer boundary and click "fit" to generate possible floor plans as instructed
 *  Change the "input" and "filter" to browse through the options
-*  Add your own Floor Plan to "Fit" with "CreateLibarary"，so that you can reuse previous floor designs in future generations
 
 
 ### Part 3: Generating for unusual shape
