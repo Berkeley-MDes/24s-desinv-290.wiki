@@ -3,7 +3,7 @@ by SUN Yuhang & LESLIE Monica
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/24.03.22.gif)
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+The aim goal of implementing PlanFinder within this workshop is to streamline the floor planning workflow and enhance design efficiency. Participants will gain hands-on experience with state-of-the-art technology, enabling them to create floor plans with unprecedented speed and accuracy. 
 
 
 ## Resources
