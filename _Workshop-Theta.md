@@ -1,5 +1,5 @@
 by GUO Fang & MACMURRAY Hannah
-# Placeholder Workshop Title
+# Workshop Title
 
 _[include a "splash image" here]_
 
