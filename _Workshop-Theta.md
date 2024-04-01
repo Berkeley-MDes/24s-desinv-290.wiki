@@ -8,7 +8,7 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+_hello_
 
 
 ## Resources
