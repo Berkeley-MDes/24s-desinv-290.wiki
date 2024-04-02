@@ -78,7 +78,9 @@ In this problem set, students can use the PlanFinder's database and algorithms t
 * Creating a gif to demonstrate your actions in Rhino.
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
-
+0 pts - No attempt.
+6 pts - Deliverables are incomplete or submitted after the deadline.
+9 pts - A complete set of deliverables submitted on time.
+10 pts - All steps completed on time, with a great floor plan.
 
 
