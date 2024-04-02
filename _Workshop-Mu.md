@@ -79,7 +79,10 @@ In this problem set, students can use the PlanFinder's database and algorithms t
 
 ## Rubric
 0 pts - No attempt.
+
 6 pts - Deliverables are incomplete or submitted after the deadline.
+
 9 pts - A complete set of deliverables submitted on time. 
+
 10 pts - All steps completed on time, with a great floor plan.
 
