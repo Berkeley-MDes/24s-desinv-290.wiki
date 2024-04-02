@@ -3,8 +3,8 @@ by SUN Yuhang & LESLIE Monica
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/24.03.22.gif)
 
 ## Rationale & Intended Outcomes
-The aim goal of implementing PlanFinder within this workshop is to streamline the floor planning workflow and enhance design efficiency. Participants will gain hands-on experience with state-of-the-art technology, enabling them to create floor plans with unprecedented speed and accuracy. 
-
+In this workshop, we will explore the application of PlanFinder, which is based on principles of diffusion, to generate floor plans automatic. By utilizing PlanFinder in Rhino 7, you'll not only learn how to gain a reference for developing your own floor plans but also deepen your understanding of floor plan generation methods and applications
+The main aim for this workshop is to streamline the floor planning workflow and improve design efficiency. Everyone will gain practical experience with new ML technology, allowing you to create floor plans with unparalleled speed and precision.
 
 ## Resources
 * [PlanFinder](https://www.planfinder.xyz/)
