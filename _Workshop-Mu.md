@@ -69,7 +69,6 @@ In this problem set, students can use the PlanFinder's database and algorithms t
 
 ## Deliverables
 1. Generate the interior floor plan of the house based on the outline in Rhino7 and make modifications with PlanFinder
-
 2. Using PlanFinder to generate editable 3D floor plans 
 
 ## Guidelines
