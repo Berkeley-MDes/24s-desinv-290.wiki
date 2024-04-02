@@ -25,7 +25,7 @@ The main aim for this workshop is to streamline the floor planning workflow and 
 ## Walkthrough
 ### Part 1: Generate furniture using the furnish function
 **Furnish uses Machine Learning to predict room functions, locations of doors, and furniture.**
-* Open your Rhino 7 and rawing a outer boundary more than 10 square meters.
+* Open your Rhino 7 and drawing a outer boundary more than 10 square meters.
 * Click "Furnish" and select the internal wall and entrance as instructed
 
 ![](https://github.com/yhsunhelen/minor-project-PIcture/blob/main/Furnish1.png)
