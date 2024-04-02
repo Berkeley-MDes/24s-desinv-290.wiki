@@ -72,7 +72,10 @@ In this problem set, students can use the PlanFinder's database and algorithms t
 2. Using PlanFinder to generate editable 3D floor plans 
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+* Drawing an outline for the floor in Rhino.
+* Generating a floor plan using PlanFinder.
+* Adjusting the floor plan to your preferences and applying it in the Rhino
+* Creating a gif to demonstrate your actions in Rhino.
 
 ## Rubric
 _describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
