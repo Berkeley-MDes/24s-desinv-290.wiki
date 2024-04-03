@@ -12,7 +12,11 @@ _hello_
 
 
 ## Resources
-1. For more information on the original papers of PIX2PIX and CycleGAN please click [HERE](https://github.com/phillipi/pix2pix*)
+1. For more information on the original papers of PIX2PIX and CycleGAN please go to https://github.com/phillipi/pix2pix*
+2. If you want to learn more about TensorFlow, here is the official introductory documentation for TensorFlow : https://github.com/tensorflow/tensorflowe
+3. To try more facade training set used in this workshop please look here : http://efrosgans.eecs.berkeley.edu/pix2pix/datasets/s
+4. How to create TFRecord format files, please refer to this guide.-
+https://keras.io/examples/keras_recipes/creating_tfrecords/+
 
 
 ## Preparatory Steps
