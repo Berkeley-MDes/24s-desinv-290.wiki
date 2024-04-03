@@ -1,7 +1,7 @@
 by GUO Fang & MACMURRAY Hannah
 # Workshop Title
 
-_![h](https://github.com/H3M4C/Team-Theta/blob/bdcce6eb92e0f23395204e02f7c2421a2a58c7a9/PHOTO-2024-04-02-18-43-51.jpg)_
+_![Splash Image](https://github.com/H3M4C/Team-Theta/blob/54797cebcb0c1e049e476ac680f0c111e3645b41/PHOTO-2024-04-02-22-05-36.jpg)_
 
 _The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
 
