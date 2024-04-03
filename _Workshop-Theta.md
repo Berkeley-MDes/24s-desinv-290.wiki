@@ -73,7 +73,11 @@ _enumerate the concrete deliverables for the problem set here. by reading this, 
 _this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+Deliverables should be submitted by April 13th by 11:59 pm
+Projects will be evaluated based on completeness, creativity, design, and technical implementation and graded as follows: 
 
-
+- 0/10 what? you forgot? no way!
+- 6/10 represents work that meets the minimum requirements on time
+- 8/10 shows good work that goes beyond minimum requirements and is delivered on time, but know you can do more...
+- 10/10 is reserved for exceptional work that exceeds expectations in creativity and technical prowess and we know you are clearly showing off!
 
