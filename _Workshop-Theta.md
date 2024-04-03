@@ -55,35 +55,19 @@ Create the required folders in Google Drive, first create a folder called
 
 4 - Download the Grasshopper and Rhino files that will be used in the class : 
 
-
-
-
-
-
-
 <img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
-1 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
-
-
-
-<img src="https://github.com/H3M4C/Team-Theta/blob/1ef683ff011598671900553c2605a81163f3688d/pythonlogo-512.png" width="5%">
-
-4. Download GH CPython : https://www.food4rhino.com/en/app/ghcpython
-
-5. Download Pro GH :  
-
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/bitmappluslogo.png" width="5%">
-
-6. Download and install Bitmap : https://www.food4rhino.com/en/app/bitmap
-
-<img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="20%">
-
-7. You will also need Rhino 7 with Grasshopper
-
+5 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+
+A - Train your CycleGAN model in Colab:  
+   1 - open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
+   2 - Select the runtime mode as GPU as shown in the image. Please place the provided label.tfrec file into Google Drive--workshop--train_input, and put the provided facade.tfrec file into Google Drive--workshop--train_output. Then, run each line sequentially, 
+allow Colab to link to your Google Drive.
+3 - Continue running until the code line shown in the image below. The model will start training, and you can observe the 
+results of each epoch.
+4 - Save the model to Google Drive. Please click on the following modules in sequence.
 
 
 
