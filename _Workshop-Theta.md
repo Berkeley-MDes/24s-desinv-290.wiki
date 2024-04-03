@@ -31,7 +31,7 @@ In order to follow our workshop you will need the following :
 
 2 - Install and sign up for **Anaconda**, please download it here : https://www.anaconda.com/download
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/57bd2375c732f0330c44dcb2ef5c66c3ab353d54/google-drive-icon-2048x2048-j5sa1hcp.png" width="10%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/57bd2375c732f0330c44dcb2ef5c66c3ab353d54/google-drive-icon-2048x2048-j5sa1hcp.png" width="5%">
 
 3 - Make sure you have your **Google Drive** ready
 4. Download GH CPython : https://www.food4rhino.com/en/app/ghcpython
