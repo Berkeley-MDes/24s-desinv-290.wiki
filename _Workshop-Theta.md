@@ -61,12 +61,16 @@ Create the required folders in Google Drive, first create a folder called
 
 ## Walkthrough
 
-A - Train your CycleGAN model in Colab:  
-   1 - open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
-   2 - Select the runtime mode as GPU as shown in the image. Please place the provided label.tfrec file into Google Drive--workshop--train_input, and put the provided facade.tfrec file into Google Drive--workshop--train_output. Then, run each line sequentially, 
+**Train your CycleGAN model in Colab**:
+
+1 - open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
+
+2 - Select the runtime mode as GPU as shown in the image. Please place the provided label.tfrec file into Google Drive--workshop--train_input, and put the provided facade.tfrec file into Google Drive--workshop--train_output. Then, run each line sequentially, 
 allow Colab to link to your Google Drive.
+
 3 - Continue running until the code line shown in the image below. The model will start training, and you can observe the 
 results of each epoch.
+
 4 - Save the model to Google Drive. Please click on the following modules in sequence.
 
 
