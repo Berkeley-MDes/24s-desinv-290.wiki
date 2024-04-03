@@ -66,7 +66,7 @@ Create the required folders in Google Drive, first create a folder called
 1 - Open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
 
 2 - Select the runtime mode as GPU as shown in the image. 
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-5.png" width="100%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-5.png" width="50%">
 
 3 - Please place the provided label.tfrec file into Google Drive--workshop--train_input, and put the provided facade.tfrec file into Google Drive--workshop--train_output. Then, run each line sequentially, allow Colab to link to your Google Drive.
 
@@ -99,13 +99,24 @@ Now, you can use Python inside Grasshopper without restrictions from Rhino, and 
 
 ### Invoke our trained model and adjust the relevant paths :
 First, download our final model saved in Google Drive. You can also use the pre-trained model provided by the course. Create the following three folders in your preferred location and place the entire folder of the trained model into the model folder.
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="10%">
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-7.png" width="10%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="30%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-7.png" width="80%">
 Please enter the path of the screenshot folder you just created in the 
 panel shown in the figure below.
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-8.png" width="100%">
+Please double-click on GH_CPython and change the three paths to point to the three folders you just created. Please keep the trailing slash in the paths.
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-9.png" width="100%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-10.png" width="100%">
 
+### Generate image :
+We can finally invoke our trained model. Please first click on the button located above, then click the button in front of GH_CPython. This will take a few seconds. If successful, you will see the generated image in the Result window. You can also move elements in the top view window and repeat the above process to get different facades.
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-11.png" width="100%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-12.png" width="100%">
+
+### Potential subsequent workflows based on this model :
+What can we do with it? Based on this image, we can generate a reference model. The workshop demonstrates only a simple usage, but you can explore more possibilities. Right-click on the part circled in red in the image, click on "image", select the image generated in your folder, and you can create a simple mesh based on this image.
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-13.png" width="100%">
 
 
 # Problem Set
