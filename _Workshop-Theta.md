@@ -104,11 +104,13 @@ First, download our final model saved in Google Drive. You can also use the pre-
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="50%">
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-7.png" width="80%">
-Please enter the path of the screenshot folder you just created in the 
-panel shown in the figure below.
+
+Please enter the path of the screenshot folder you just created in the panel shown in the figure below.
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-8.png" width="100%">
+
 Please double-click on GH_CPython and change the three paths to point to the three folders you just created. Please keep the trailing slash in the paths.
+
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-9.png" width="100%">
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-10.png" width="100%">
 
