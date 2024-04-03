@@ -12,7 +12,7 @@ _hello_
 
 
 ## Resources
-1. For more information on the original papers of PIX2PIX and CycleGAN please click HERE
+1. For more information on the original papers of PIX2PIX and CycleGAN please click [HERE](https://github.com/phillipi/pix2pix*)
 
 
 ## Preparatory Steps
