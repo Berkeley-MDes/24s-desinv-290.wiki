@@ -29,10 +29,12 @@ In order to follow our workshop you will need to do the following :
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/57bd2375c732f0330c44dcb2ef5c66c3ab353d54/google-drive-icon-2048x2048-j5sa1hcp.png" width="5%">
 
+
 1 - Make sure you have your **Google Drive** ready. Create the required folders in Google Drive.
 Create the required folders in Google Drive, first create a folder called 
 "workshop", then create six folders under "workshop", then create six folders within "workshop".
 <img src="https://github.com/H3M4C/Team-Theta/blob/c7a297ff5fd0fed004889d18f39b8d2275240002/5.png" width="100%">
+
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
