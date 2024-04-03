@@ -17,6 +17,7 @@ _hello_
 3. To try more facade training set used in this workshop please look here : http://efrosgans.eecs.berkeley.edu/pix2pix/datasets/
 4. How to create TFRecord format files, please refer to this guide.-
 https://keras.io/examples/keras_recipes/creating_tfrecords/
+5. If you're interested in deep learning for style transfer and looking to explore updated models for style transfer, here are some possible options : https://github.com/dunbar12138/pix2pix3D or https://github.com/NVIDIA/pix2pixHD
 
 
 ## Preparatory Steps
