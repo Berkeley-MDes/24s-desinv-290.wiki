@@ -116,8 +116,8 @@ Please double-click on GH_CPython and change the three paths to point to the thr
 
 ### Generate image :
 We can finally invoke our trained model. Please first click on the button located above, then click the button in front of GH_CPython. This will take a few seconds. If successful, you will see the generated image in the Result window. You can also move elements in the top view window and repeat the above process to get different facades.
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-11.png" width="100%">
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-12.png" width="100%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-11.png" width="80%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-12.png" width="80%">
 
 ### Potential subsequent workflows based on this model :
 What can we do with it? Based on this image, we can generate a reference model. The workshop demonstrates only a simple usage, but you can explore more possibilities. Right-click on the part circled in red in the image, click on "image", select the image generated in your folder, and you can create a simple mesh based on this image.
