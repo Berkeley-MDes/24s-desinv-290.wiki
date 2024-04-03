@@ -72,11 +72,9 @@ _enumerate the concrete deliverables for the problem set here. by reading this, 
 ## Guidelines
 This problem set consists of replicating the steps covered in the workshop by following the instructions above in the Walkthrough. Ultimately you should be able to generate images and 3d mapping models in Rhino by using the Grasshopper files provided.
 
-Follow part 1 and generate text/images from prompts in Grasshopper. After finishing this part, you should have two Python components (one for text and one for image) on your canvas.
+Generate images from prompts in Grasshopper.
 Take a screenshot of the two components with the inputs and outputs on the same canvas.
-Follow part 2 and interact with the agent.
-Take a second screenshot that shows a successful Agent Interaction on your Grasshopper canvas.
-You can either put everything in one screenshot or take two screenshots and merge them into a single PDF/jpg/PNG document for submission.
+
 ## Rubric
 Deliverables should be submitted by April 13th by 11:59 pm
 Projects will be evaluated based on completeness, creativity, design, and technical implementation and graded as follows: 
