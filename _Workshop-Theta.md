@@ -34,12 +34,18 @@ In order to follow our workshop you will need the following :
 <img src="https://github.com/H3M4C/Team-Theta/blob/57bd2375c732f0330c44dcb2ef5c66c3ab353d54/google-drive-icon-2048x2048-j5sa1hcp.png" width="5%">
 
 3 - Make sure you have your **Google Drive** ready
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/1ef683ff011598671900553c2605a81163f3688d/pythonlogo-512.png" width="5%">
+
 4. Download GH CPython : https://www.food4rhino.com/en/app/ghcpython
-5. Download Pro GH : 
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/bitmappluslogo.png" width="10%">
+5. Download Pro GH :  
 
-6. Download Bitmap : https://www.food4rhino.com/en/app/bitmap
+<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/bitmappluslogo.png" width="8%">
+
+6. Download and install Bitmap : https://www.food4rhino.com/en/app/bitmap
+
+
 7. You will also need Rhino 7 with Grasshopper
 
 
