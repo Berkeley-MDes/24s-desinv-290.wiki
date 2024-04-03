@@ -61,7 +61,7 @@ Create the required folders in Google Drive, first create a folder called
 
 ## Walkthrough
 
-**Train your CycleGAN model in Colab**:
+# Train your CycleGAN model in Colab :
 
 1 - open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
 
@@ -73,7 +73,9 @@ results of each epoch.
 
 4 - Save the model to Google Drive. Please click on the following modules in sequence.
 
-
+# Create our first virtual environment :
+a)   Find the Anaconda Prompt.Enter the following command: conda
+create -n workshop python==3.10.12
 
 
 # Problem Set
