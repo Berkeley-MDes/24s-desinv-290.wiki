@@ -99,7 +99,10 @@ Now, you can use Python inside Grasshopper without restrictions from Rhino, and 
 
 ### Invoke our trained model and adjust the relevant paths :
 First, download our final model saved in Google Drive. You can also use the pre-trained model provided by the course. Create the following three folders in your preferred location and place the entire folder of the trained model into the model folder.
-<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="100%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="10%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-7.png" width="10%">
+Please enter the path of the screenshot folder you just created in the 
+panel shown in the figure below.
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-8.png" width="100%">
 
