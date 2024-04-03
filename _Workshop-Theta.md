@@ -74,8 +74,30 @@ results of each epoch.
 4 - Save the model to Google Drive. Please click on the following modules in sequence.
 
 ### Create our first virtual environment :
-a)   Find the Anaconda Prompt.Enter the following command: conda
-create -n workshop python==3.10.12
+
+1 - Find the Anaconda Prompt.Enter the following command: conda create -n workshop python==3.10.12
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/2.png" width="100%">
+"workshop" is the name of your environment, you can choose any name you like, but please keep it consistent in the following commands.
+2 - Activate the environment we just created. Enter the following command: conda activate workshop 
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/3.png" width="100%">
+3 - Download the requirement.txt and place it where you can easily find it. Enter the following command: cd path("path" is the folder where you just placed the requirement.txt file)
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/4.png" width="100%">
+4 - We install the libraries required for calling models in Grasshopper on our environment. Enter the following command: pip install -r requirements.txt
+
+### Invoke a virtual environment in Grasshopper :
+
+1 - Open the shared Rhino and Grasshopper files, left-click on the blue part at the bottom left of GH_CPython, click "Browse".
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-3.png" width="100%">
+2 - Select the Anaconda folder, open the "envs" folder, select "python", and click "apply". If the Anaconda folder cannot be found, right-click on Anaconda and select "Open file location".
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-4.png" width="100%">
+Now, you can use Python inside Grasshopper without restrictions from Rhino, and call external libraries such as numpy.
+
+### Invoke our trained model and adjust the relevant paths :
+First, download our final model saved in Google Drive. You can also use the pre-trained model provided by the course. Create the following three folders in your preferred location and place the entire folder of the trained model into the model folder.
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-6.png" width="100%">
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-8.png" width="100%">
+
 
 
 # Problem Set
