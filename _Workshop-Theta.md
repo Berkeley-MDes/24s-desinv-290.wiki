@@ -3,10 +3,6 @@ by GUO Fang & MACMURRAY Hannah
 
 _![Splash Image](https://github.com/H3M4C/Team-Theta/blob/54797cebcb0c1e049e476ac680f0c111e3645b41/PHOTO-2024-04-02-22-05-36.jpg)_
 
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
-
 ## Rationale & Intended Outcomes
 In this workshop we will explore one of the oldest GANs(Generative Adversarial Networks), CycleGAN, and show how its application today may be more relevant than ever. The concept of Generative Adversarial Networks (GANs) was first introduced by Ian Goodfellow and his colleagues in 2014. The original GAN is the foundational model in the GAN family. The original GAN framework consists of two neural networks: a generator and a discriminator. The generator's role is to produce synthetic data that mimics some true distribution of data, while the discriminator's role is to differentiate between the real data and the fake data produced by the generator. Through their adversarial process, both networks improve iteratively, with the generator aiming to produce data so convincing that the discriminator cannot differentiate it from real data.
 
