@@ -65,7 +65,8 @@ Create the required folders in Google Drive, first create a folder called
 
 1 - Open the Colab link : https://colab.research.google.com/drive/1O_Cpp-2jLgBR7qhfDIJITkpU2604UHi7?usp=drive_link
 
-2 - Select the runtime mode as GPU as shown in the image. 
+2 - Select the runtime mode as GPU as shown in the image.
+ 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-5.png" width="50%">
 
 3 - Please place the provided label.tfrec file into Google Drive--workshop--train_input, and put the provided facade.tfrec file into Google Drive--workshop--train_output. Then, run each line sequentially, allow Colab to link to your Google Drive.
@@ -92,6 +93,7 @@ results of each iteration.
 ### Invoke a virtual environment in Grasshopper :
 
 1 - Open the shared Rhino and Grasshopper files, left-click on the blue part at the bottom left of GH_CPython, click "Browse".
+
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-3.png" width="100%">
 2 - Select the Anaconda folder, open the "envs" folder, select "python", and click "apply". If the Anaconda folder cannot be found, right-click on Anaconda and select "Open file location".
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-4.png" width="100%">
