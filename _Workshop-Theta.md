@@ -27,7 +27,7 @@ In order to follow our workshop you will need the following :
 
 1 - Co.Lab - we should all have it but if you don't please go here : https://colab.research.google.com
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/785e1dd807765f207c9124db9df4220d8259bcf3/Anaconda-Horizontal-Full-Color-2x.jpg" width="10%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/785e1dd807765f207c9124db9df4220d8259bcf3/Anaconda-Horizontal-Full-Color-2x.jpg" width="20%">
 
 2. Install and sign up for Anaconda, please download it here : https://www.anaconda.com/download
 3. Make sure you have your Google Drive ready
