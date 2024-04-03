@@ -45,7 +45,7 @@ In order to follow our workshop you will need the following :
 
 6. Download and install Bitmap : https://www.food4rhino.com/en/app/bitmap
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="5%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="20%">
 
 7. You will also need Rhino 7 with Grasshopper
 
