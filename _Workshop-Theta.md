@@ -12,7 +12,7 @@ CycleGAN has been widely used for various applications, such as photo enhancemen
 
 In our workshop we propose to take this process and introduce it into the world of architects through Rhino 7 and Grasshopper. By importing these trained data into Rhino the user can iterate facade (or any other trained set) layouts or arrangements and create images in a defined (trained) style. This way the designer can see what kind of facade design might prevail over others. Furthermore, one could take this image and create a 3D map of that facade for further exploration.
 
-Unlike the volatility and sometimes ad hoc result from other image generating engines, such as Mid Journey or DALL-E, the integration of Cycle GAN onto one's own environment and the bespoke training process results in very stable and controllable outputs. This method can tailor results to a client's requests, a style exploration, and much more.
+Unlike the volatility, and sometimes ad hoc, results from image generating engines, such as Mid Journey or DALL-E, the integration of Cycle GAN onto one's own environment and the bespoke training process results in very stable and controllable outputs. This method can tailor results to a client's requests, a style exploration, and much more.
 
 
 ## Resources
