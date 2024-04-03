@@ -23,7 +23,7 @@ https://keras.io/examples/keras_recipes/creating_tfrecords/
 ## Preparatory Steps
 In order to follow our workshop you will need the following :
 
-<img src="(https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png)"width="5%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="5%">
 
 Co.Lab - we should all have it but if you don't please go here : https://colab.research.google.com
 2. Install and sign up for Anaconda, please download it here : https://www.anaconda.com/download
