@@ -35,16 +35,23 @@ Create the required folders in Google Drive, first create a folder called
 "workshop", then create six folders under "workshop", then create six folders within "workshop".
 <img src="https://github.com/H3M4C/Team-Theta/blob/c7a297ff5fd0fed004889d18f39b8d2275240002/5.png" width="100%">
 
-
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
-
-1 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
-
 <img src="https://github.com/H3M4C/Team-Theta/blob/785e1dd807765f207c9124db9df4220d8259bcf3/Anaconda-Horizontal-Full-Color-2x.jpg" width="20%">
 
 2 - Install and sign up for **Anaconda**, please download it here : https://www.anaconda.com/download
 
+3. Download the necessary Grasshopper plugins
+Just need to download the latest version, and drop all files (do not copy the 
+folders) into the Grasshopper's components folder (open Grasshopper -- 
+File -- Special Folders -- Components Folder), then restart Rhino.
 
+
+
+
+
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
+
+1 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
 
 
 
