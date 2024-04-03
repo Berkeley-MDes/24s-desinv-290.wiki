@@ -21,8 +21,15 @@ https://keras.io/examples/keras_recipes/creating_tfrecords/
 
 
 ## Preparatory Steps
-1. Step one is to install Anaconda, please download it here : https://www.anaconda.com/download
-2. The next step is to create our first virtual environment. Find the Anaconda Prompt.
+In order to follow our workshop you will need the following :
+1. Co.Lab - we should all have it but if you don't please go here : https://colab.research.google.com
+2. Install and sign up for Anaconda, please download it here : https://www.anaconda.com/download
+3. Make sure you have your Google Drive ready
+4. Download GH CPython : https://www.food4rhino.com/en/app/ghcpython
+5. Download Pro GH : 
+6. Download Bitmap : https://www.food4rhino.com/en/app/bitmap
+7. You will also need Rhino 7 with Grasshopper
+
 
 ## Walkthrough
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
