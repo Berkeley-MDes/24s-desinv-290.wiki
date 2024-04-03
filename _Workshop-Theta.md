@@ -12,7 +12,7 @@ _hello_
 
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+_1. For more information on the original papers of PIX2PIX and CycleGAN please click HERE_
 
 
 ## Preparatory Steps
