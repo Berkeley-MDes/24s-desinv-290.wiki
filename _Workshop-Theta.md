@@ -41,7 +41,7 @@ In order to follow our workshop you will need the following :
 
 5. Download Pro GH :  
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/bitmappluslogo.png" width="8%">
+<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/bitmappluslogo.png" width="5%">
 
 6. Download and install Bitmap : https://www.food4rhino.com/en/app/bitmap
 
