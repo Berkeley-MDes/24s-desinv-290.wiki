@@ -120,18 +120,23 @@ We can finally invoke our trained model. Please first click on the button locate
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-12.png" width="80%">
 
 ### Potential subsequent workflows based on this model :
-What can we do with it? Based on this image, we can generate a reference model. The workshop demonstrates only a simple usage, but you can explore more possibilities. Right-click on the part circled in red in the image, click on "image", select the image generated in your folder, and you can create a simple mesh based on this image.
+What can we do with it? 
+Based on this image, we can generate a reference model. The workshop demonstrates only a simple usage, but you can explore more possibilities. Right-click on the part circled in red in the image, click on "image", select the image generated in your folder, and you can create a simple mesh based on this image.
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-13.png" width="100%">
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
-
+Students will learn by doing here. Replicating the process above allows the student to read and absorb the steps to get from CycleGAN training to a tailored and stable image creation space in Rhino.
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+How to use Cycle GAN to style translation and how to put the model after training into grasshopper. This Workshop highlights the importance of stable and predictable outcomes and the power of customisation, specially in architecture.
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+
+Due by April 13th 2024 11:59PM
+
+1. A screenshot of a successful generated image.
+2. Test at least **one** reference model from the image above.
+3. Write a paragraph explaining the process and pros and cons of what you have been through.
 
 ## Guidelines
 This problem set consists of replicating the steps covered in the workshop by following the instructions above in the Walkthrough. Ultimately you should be able to generate images and 3d mapping models in Rhino by using the Grasshopper files provided.
@@ -140,7 +145,7 @@ Generate images from prompts in Grasshopper.
 Take a screenshot of the two components with the inputs and outputs on the same canvas.
 
 ## Rubric
-Deliverables should be submitted by April 13th by 11:59 pm
+Deliverables should be submitted by April 13th 2024 by 11:59 pm
 Projects will be evaluated based on completeness, creativity, design, and technical implementation and graded as follows: 
 
 - 0/10 what? you forgot? no way!
