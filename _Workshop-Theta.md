@@ -25,12 +25,15 @@ In order to follow our workshop you will need the following :
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
-1 - Co.Lab - we should all have it but if you don't please go here : https://colab.research.google.com
+1 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/785e1dd807765f207c9124db9df4220d8259bcf3/Anaconda-Horizontal-Full-Color-2x.jpg" width="20%">
 
 2 - Install and sign up for **Anaconda**, please download it here : https://www.anaconda.com/download
-3. Make sure you have your Google Drive ready
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/57bd2375c732f0330c44dcb2ef5c66c3ab353d54/google-drive-icon-2048x2048-j5sa1hcp.png" width="10%">
+
+3 - Make sure you have your **Google Drive** ready
 4. Download GH CPython : https://www.food4rhino.com/en/app/ghcpython
 5. Download Pro GH : 
 
