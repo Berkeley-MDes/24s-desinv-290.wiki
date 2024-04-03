@@ -39,10 +39,22 @@ Create the required folders in Google Drive, first create a folder called
 
 2 - Install and sign up for **Anaconda**, please download it here : https://www.anaconda.com/download
 
-3. Download the necessary Grasshopper plugins
-Just need to download the latest version, and drop all files (do not copy the 
-folders) into the Grasshopper's components folder (open Grasshopper -- 
-File -- Special Folders -- Components Folder), then restart Rhino.
+<img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="20%">
+
+3 - You will need Rhino 7 and Grasshopper. Download the necessary Grasshopper plugins. Just download the latest version, and drop all files (DO NOT COPY THE FOLDERS) into the Grasshopper's components folder (open Grasshopper > File > Special Folders > Components Folder), then restart Rhino. You will need : 
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/1ef683ff011598671900553c2605a81163f3688d/pythonlogo-512.png" width="5%">
+
+- GH CPython : https://www.food4rhino.com/en/app/ghcpython
+
+- Bitmap : https://www.food4rhino.com/en/app/bitmap
+
+- Numericai Image Utility : https://www.food4rhino.com/en/app/numerical-image-utility#downloads_list
+
+- Frogh : https://www.food4rhino.com/en/app/frogh
+
+4 - Download the Grasshopper and Rhino files that will be used in the class : 
+
 
 
 
