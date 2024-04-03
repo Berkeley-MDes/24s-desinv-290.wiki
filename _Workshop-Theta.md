@@ -1,5 +1,5 @@
 by GUO Fang & MACMURRAY Hannah
-# Workshop Title
+# Stable Journey
 
 _![Splash Image](https://github.com/H3M4C/Team-Theta/blob/54797cebcb0c1e049e476ac680f0c111e3645b41/PHOTO-2024-04-02-22-05-36.jpg)_
 
@@ -21,9 +21,8 @@ https://keras.io/examples/keras_recipes/creating_tfrecords/
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if [amazon.com](amazon.com) are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
-
-
+1. Step one is to install Anaconda, please download it here : https://www.anaconda.com/download
+2. The next step is to create our first virtual environment. Find the Anaconda Prompt.
 
 ## Walkthrough
 _this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
