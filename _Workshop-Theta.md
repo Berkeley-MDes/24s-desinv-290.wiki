@@ -83,11 +83,14 @@ results of each iteration.
 
 1 - Find the Anaconda Prompt.Enter the following command: conda create -n workshop python==3.10.12
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/2.png" width="100%">
+
 "workshop" is the name of your environment, you can choose any name you like, but please keep it consistent in the following commands.
 2 - Activate the environment we just created. Enter the following command: conda activate workshop 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/3.png" width="100%">
+
 3 - Download the requirement.txt and place it where you can easily find it. Enter the following command: cd path("path" is the folder where you just placed the requirement.txt file)
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/4.png" width="100%">
+
 4 - We install the libraries required for calling models in Grasshopper on our environment. Enter the following command: pip install -r requirements.txt
 
 ### Invoke a virtual environment in Grasshopper :
@@ -95,6 +98,7 @@ results of each iteration.
 1 - Open the shared Rhino and Grasshopper files, left-click on the blue part at the bottom left of GH_CPython, click "Browse".
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-3.png" width="100%">
+
 2 - Select the Anaconda folder, open the "envs" folder, select "python", and click "apply". If the Anaconda folder cannot be found, right-click on Anaconda and select "Open file location".
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-4.png" width="100%">
 Now, you can use Python inside Grasshopper without restrictions from Rhino, and call external libraries such as numpy.
@@ -115,17 +119,21 @@ Please double-click on GH_CPython and change the three paths to point to the thr
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-10.png" width="100%">
 
 ### Generate image :
+
 We can finally invoke our trained model. Please first click on the button located above, then click the button in front of GH_CPython. This will take a few seconds. If successful, you will see the generated image in the Result window. You can also move elements in the top view window and repeat the above process to get different facades.
+
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-11.png" width="80%">
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-12.png" width="80%">
 
 ### Potential subsequent workflows based on this model :
+
 What can we do with it? 
 Based on this image, we can generate a reference model. The workshop demonstrates only a simple usage, but you can explore more possibilities. Right-click on the part circled in red in the image, click on "image", select the image generated in your folder, and you can create a simple mesh based on this image.
+
 <img src="https://github.com/H3M4C/Team-Theta/blob/cf06afc2c9e70bbd7f5ba6ce481d45e14aec694e/Walkthrough-13.png" width="100%">
 
 
-# Problem Set
+## Problem Set
 Students will learn by doing here. Replicating the process above allows the student to read and absorb the steps to get from CycleGAN training to a tailored and stable image creation space in Rhino.
 ## Learning Objectives & Outcomes
 How to use Cycle GAN to style translation and how to put the model after training into grasshopper. This Workshop highlights the importance of stable and predictable outcomes and the power of customisation, specially in architecture.
