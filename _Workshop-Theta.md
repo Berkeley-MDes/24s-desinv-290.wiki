@@ -39,21 +39,17 @@ Create the required folders in Google Drive, first create a folder called
 
 2 - You will need Rhino 7 and Grasshopper. Download the necessary Grasshopper plugins. Just download the latest version, and drop all files (DO NOT COPY THE FOLDERS) into the Grasshopper's components folder (open Grasshopper > File > Special Folders > Components Folder), then restart Rhino. 
 
-3 - Download the Grasshopper and Rhino files that will be used in the class : 
-
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
+3 - Download the Grasshopper and Rhino files that will be used in the class from [HERE](https://drive.google.com/drive/folders/1mNqESkNGkFrL9tFgwVP1hurHyIhhT__7?usp=share_link)
 
 In addition you will need : 
 
 - Install and sign up for **[Anaconda](https://www.anaconda.com/download)**
 - Download **[GH CPython](https://www.food4rhino.com/en/app/ghcpython)**
-- Download [Bitmap](https://www.food4rhino.com/en/app/bitmap)
-- Download [Numericai Image Utility](https://www.food4rhino.com/en/app/numerical-image-utility#downloads_list)
-- Download [Frogh](https://www.food4rhino.com/en/app/frogh)
+- Download **[Bitmap](https://www.food4rhino.com/en/app/bitmap)**
+- Download **[Numericai Image Utility](https://www.food4rhino.com/en/app/numerical-image-utility#downloads_list)**
+- Download **[Frogh](https://www.food4rhino.com/en/app/frogh)**
 - You should already have [Co.Lab](https://colab.research.google.com) but if you don't please subscribe.
-- Download the Grasshopper and Rhino files that will be used in the class : 
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
 ## Walkthrough
 
