@@ -35,9 +35,7 @@ Create the required folders in Google Drive, first create a folder called
 "workshop", then create six folders under "workshop", then create six folders within "workshop".
 <img src="https://github.com/H3M4C/Team-Theta/blob/c7a297ff5fd0fed004889d18f39b8d2275240002/5.png" width="100%">
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/785e1dd807765f207c9124db9df4220d8259bcf3/Anaconda-Horizontal-Full-Color-2x.jpg" width="20%">
-
-2 - Install and sign up for **Anaconda**, please download it here : https://www.anaconda.com/download
+2 - Install and sign up for **[Anaconda](https://www.anaconda.com/download)**
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="20%">
 
