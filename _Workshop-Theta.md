@@ -35,27 +35,25 @@ Create the required folders in Google Drive, first create a folder called
 "workshop", then create six folders under "workshop", then create six folders within "workshop".
 <img src="https://github.com/H3M4C/Team-Theta/blob/c7a297ff5fd0fed004889d18f39b8d2275240002/5.png" width="100%">
 
-2 - Install and sign up for **[Anaconda](https://www.anaconda.com/download)**
-
 <img src="https://github.com/H3M4C/Team-Theta/blob/f6d2acfa2324147acd155e23e9e2392f86a17f4c/Rhino-Workshop-Graphic.png" width="20%">
 
-3 - You will need Rhino 7 and Grasshopper. Download the necessary Grasshopper plugins. Just download the latest version, and drop all files (DO NOT COPY THE FOLDERS) into the Grasshopper's components folder (open Grasshopper > File > Special Folders > Components Folder), then restart Rhino. You will need : 
+2 - You will need Rhino 7 and Grasshopper. Download the necessary Grasshopper plugins. Just download the latest version, and drop all files (DO NOT COPY THE FOLDERS) into the Grasshopper's components folder (open Grasshopper > File > Special Folders > Components Folder), then restart Rhino. 
 
-<img src="https://github.com/H3M4C/Team-Theta/blob/1ef683ff011598671900553c2605a81163f3688d/pythonlogo-512.png" width="5%">
-
-- GH CPython : https://www.food4rhino.com/en/app/ghcpython
-
-- Bitmap : https://www.food4rhino.com/en/app/bitmap
-
-- Numericai Image Utility : https://www.food4rhino.com/en/app/numerical-image-utility#downloads_list
-
-- Frogh : https://www.food4rhino.com/en/app/frogh
-
-4 - Download the Grasshopper and Rhino files that will be used in the class : 
+3 - Download the Grasshopper and Rhino files that will be used in the class : 
 
 <img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
-5 - **Co.Lab** - we should all have it but if you don't please go here : https://colab.research.google.com
+In addition you will need : 
+
+- Install and sign up for **[Anaconda](https://www.anaconda.com/download)**
+- Download **[GH CPython](https://www.food4rhino.com/en/app/ghcpython)**
+- Download [Bitmap](https://www.food4rhino.com/en/app/bitmap)
+- Download [Numericai Image Utility](https://www.food4rhino.com/en/app/numerical-image-utility#downloads_list)
+- Download [Frogh](https://www.food4rhino.com/en/app/frogh)
+- You should already have [Co.Lab](https://colab.research.google.com) but if you don't please subscribe.
+- Download the Grasshopper and Rhino files that will be used in the class : 
+
+<img src="https://github.com/H3M4C/Team-Theta/blob/bff20cc5d5e324703d438680ccdd33ff77a23dc4/images.png" width="10%">
 
 ## Walkthrough
 
