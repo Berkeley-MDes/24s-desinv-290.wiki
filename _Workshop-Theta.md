@@ -1,6 +1,5 @@
 by GUO Fang & MACMURRAY Hannah
-# Stable Journey
-### controlled and bespoke CycleGAN and GH implementation_
+# Stable Journey ### controlled and bespoke CycleGAN and GH implementation
 
 _![Splash Image](https://github.com/H3M4C/Team-Theta/blob/54797cebcb0c1e049e476ac680f0c111e3645b41/PHOTO-2024-04-02-22-05-36.jpg)_
 
