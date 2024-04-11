@@ -70,7 +70,14 @@ _enumerate the concrete deliverables for the problem set here. by reading this, 
 _this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+
+* 10pt : final deliverable is made by own collected data and made a new version of LoRA
+
+* 9pt : All steps completed on time using their own input images
+
+* 7pt : The Deliverable is uncomplete and submitted over deadline
+
+* 0pt : No attempt
 
 
 
