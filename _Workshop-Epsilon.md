@@ -22,7 +22,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 ## Walkthrough
 
-[Phase 01 _ Training LoRA]
+### [Phase 01 _ Training LoRA]
 
 1. Open colab
 [Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
@@ -36,7 +36,7 @@ _this section should list any steps that your peers should take in advance of yo
 5. When it’s done, download the LoRA Model to your local computer
 
 
-[Phase 02 _ Applying LoRA Model in Stable diffusion]
+### [Phase 02 _ Applying LoRA Model in Stable diffusion]
 
 6. Run Fooocus
 
