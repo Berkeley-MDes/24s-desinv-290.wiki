@@ -8,7 +8,7 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+We started thinking about how great it would be if there was an AI that could learn to create designs in any style we want. This kind of AI could take over the boring parts of designing, like making lots of similar drawings. This approach may allow designers to concentrate more on generating innovative ideas and pushing the boundaries of creativity, significantly reducing the burden of repetitive and labor-intensive tasks.
 
 
 ## Resources
