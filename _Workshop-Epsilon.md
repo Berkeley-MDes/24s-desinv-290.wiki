@@ -23,10 +23,11 @@ _this section should list any steps that your peers should take in advance of yo
 ## Walkthrough
 
 [Phase 01 _ Training LoRA]
+
 1. Open colab
 [Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
 
-2. Get tokens from Huggingface and Ngrok and the then copy tokens
+2. Get tokens from Huggingface and Ngrok and then copy tokens
 
 3. Run code with tokens to make your LoRA model
 
@@ -36,6 +37,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 [Phase 02 _ Applying LoRA Model in Stable diffusion]
+
 6. Run Fooocus
 
 7. Put LoRA you created, and click url
