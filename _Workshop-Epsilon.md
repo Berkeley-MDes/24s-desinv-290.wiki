@@ -12,10 +12,13 @@ _add a brief statement of your motivation for the workshop here, as well as a sh
 
 
 ## Resources
-[colab](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
-[Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
-[huggingface](https://huggingface.co/settings/tokens)
-[ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
+* [colab](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+
+* [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
+
+* [huggingface](https://huggingface.co/settings/tokens)
+
+* [ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
 
 ## Preparatory Steps
 _this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
