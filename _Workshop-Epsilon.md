@@ -21,7 +21,31 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+
+[Phase 01 _ Training LoRA]
+1. Open colab
+[Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+
+2. Get tokens from Huggingface and Ngrok and the then copy tokens
+
+3. Run code with tokens to make your LoRA model
+
+4. Enter your specific prompt to trigger LoRA  model in stable diffusion and upload training files
+
+5. When it’s done, download the LoRA Model to your local computer
+
+
+[Phase 02 _ Applying LoRA Model in Stable diffusion]
+6. Run Fooocus
+
+7. Put LoRA you created, and click url
+
+8. Change model into LoRA you made
+
+9. Type ‘trigger prompt’ with other words you want to generate
+
+10. Generate images with text/image
+
 
 
 
