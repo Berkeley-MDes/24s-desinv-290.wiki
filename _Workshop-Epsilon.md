@@ -1,5 +1,5 @@
 by LEEM Yoojin & KIM Rayoung (Ray)
-# Placeholder Workshop Title
+# Create your LoRA model without coding
 
 _[include a "splash image" here]_
 
