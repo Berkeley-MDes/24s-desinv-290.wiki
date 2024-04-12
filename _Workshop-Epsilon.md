@@ -22,9 +22,9 @@ After this workshop, we will be able to:
 
 * [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
 
-* [huggingface](https://huggingface.co/settings/tokens)
+* [Huggingface](https://huggingface.co/settings/tokens)
 
-* [ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
+* [Ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
 
 
 ## Preparatory Steps
