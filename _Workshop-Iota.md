@@ -4,38 +4,60 @@ by FU Zhongyuan & CHIGHITASHVILI Ana
 ![Screenshot 2024-04-11 224120](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157787184/0d6e1dcf-89c9-4ddc-97f0-43a20f7e573d)
 
 ## Rationale & Intended Outcomes
-The workshop is designed to help the architectural design process by using AI to make facade design from 2d image. The primary goal is to decrease the time needed to do the modeling of the difficult facade elements in Rhino. This proces will enable architects to focus more on creativity and generating their ideas using AI. Transforming AI image to 3D object is easier with this workflow, especialy when designing complex facade elements.
+The workshop is designed to help the architectural design process by using AI to make facade designs from 2d images. The primary goal is to decrease the time needed to do the modeling of the difficult facade elements in Rhino. This process will enable architects to focus more on creativity and generating their ideas using AI. Transforming AI images to 3D objects is easier with this workflow, especially when designing complex facade elements.
 
 ## Resources
 
-https://www.midjourney.com/home
+https://www.midjourney.com
 
+https://www.rhino3d.com/7/
+
+https://www.adobe.com/products/photoshop/free-trial-download.html
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
 
+Install Rhino 7 (or newer version)
+
+Download and install the latest version of Photoshop cc
+
+Download "Texture v3" file for Rhino
+
+Sign up for Midjourney to generate your facade images.
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
 
+**Generate Your Facade**
+Create Facade: Use Midjourney to generate a facade image with a text prompt, like "Building facade with parametric window shapes, openings, front view" Pick your favorite image to download.
+**Edit in Photoshop**
+Open and Edit Image: In Photoshop, open your chosen image. Apply a depth blur effect to enhance details and output depth map only, and save the edited image.
+Convert to 3D in Rhino
+Open Rhino & Import Image: Launch Rhino, activate the "Texture-v3" GH file, and import your edited image.
+Create 3D Model: Adjust the depth settings in "Texture-v3" to transform your image into a 3D model. Refine your model using Rhino’s tools as needed.
+Save Your Model: Once satisfied with your adjustments, save your 3D model.
 
-
+This is an easy way to create a 3D model from a 2D image using Rhino and Photoshop. It's important to note that that 3d model will not be directly editable in Rhino. Experiment with different images and settings to explore the creative possibilities!
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+Prepare for the workshop by installing Rhino 7, Adobe Photoshop, and the "Texture-v3" files on your computer, and register for a Midjourney account to create facade images. Begin by using Midjourney to generate a facade image with a specified prompt, then edit this image in Photoshop to apply a depth blur and produce a depth map. Finally, import this edited image into Rhino, utilize the "Texture-v3" settings to transform it into a 3D model, make necessary refinements, and save the completed model. This process integrates AI and software tools to streamline the transformation of 2D images into detailed 3D architectural models.
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+ Participants will learn to easily generate detailed facade designs using AI and software tools including Midjourney, Photoshop, "Texture v3", and Rhino 7. The workshop will demonstrate an easy method to quickly create 3D architectural model elements from 2d AI-generated images, enabling attendees to focus more on creative design elements.
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+3D Model File: Submission of a Rhino file (.3dm) containing the 3D facade model.
+
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+Install Rhino 7, Adobe Photoshop, and "Texture-v3" files, and create a Midjourney account.
+Generate a facade image with Midjourney, edit for depth in Photoshop, and save.
+Import the edited image into Rhino, convert it to 3D using "Texture-v3", refine and save the model.
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+0 pts - No attempt.
+6 pts - Deliverables are incomplete or submitted after the deadline.
+9 pts - A complete set of deliverables submitted on time.
+10 pts - All steps completed on time, with a great 3d facade detail.
 
 
 
