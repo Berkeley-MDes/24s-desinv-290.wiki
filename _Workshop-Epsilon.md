@@ -95,7 +95,7 @@ In advance of this workshop, we should complete the following steps:
 ![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/da96098e-eb2a-40f0-b825-39d56f25e59d)
 ![03](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0aeba6a3-4e3e-47b5-90b9-49a385fcdae1)
 
-**8. Click 'Refresh All Files'
+**8. Click 'Refresh All Files'**
 ![04](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/ec875e37-4cc0-4aac-8c66-2f12e8114350)
 
 **9. Change default model into LoRA model you made (Weight parameter should be around 1.0)**
