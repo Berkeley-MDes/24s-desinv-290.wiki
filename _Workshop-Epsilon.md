@@ -93,19 +93,24 @@ In advance of this workshop, we should complete the following steps:
 
 * [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
 
-**7. Put LoRA you created, and then click url**
+**7. Put LoRA model you made, and then click url**
 ![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/da96098e-eb2a-40f0-b825-39d56f25e59d)
 ![03](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0aeba6a3-4e3e-47b5-90b9-49a385fcdae1)
 
-### 8. Change model into LoRA you made
+**8. Click 'Refresh All Files'
 ![04](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/ec875e37-4cc0-4aac-8c66-2f12e8114350)
+
+**9. Change default model into LoRA model you made (Weight parameter should be around 1.0)**
 ![05](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/cf8e8506-e7ee-4027-a5b9-c1ab76e9458f)
 
-### 9. Type ‘trigger prompt’ with other words you want to generate
+**10. Type ‘trigger prompt’ with other words you want to generate**
 ![06](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/9a04fff8-58c0-4704-b585-285d68139cce)
 
+**11. Generate images in a specific style you trained**
 
-### 10. Generate images with text/image
+![bandicam 2024-04-11 22-31-45-266](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/6b71867a-d992-45fa-82ed-9d98209b767c)
+
+![2024-04-12_05-32-48_6840](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/cdeefab2-5fda-4874-896b-c0f2aa7b9314)
 
 
 
