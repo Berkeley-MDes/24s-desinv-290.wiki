@@ -110,12 +110,13 @@ In advance of this workshop, we should complete the following steps:
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+Through this experience, we can get a better understanding of what is happening behind the image-generation tool and how it works. The project showcases how adaptive learning models can be tailored to meet the demands of creative industries, offering a straightforward process for generating diverse and intricate design elements.
 
 ## Learning Objectives & Outcomes
 
 **Part 1: Train dataset for LoRA model**
 * Creating a LoRA model with a specific style
+
 **Part 2: Apply LoRA model to Stable Diffusion(Fooocus)**
 * Generate images using LoRA model via Fooocus
 
