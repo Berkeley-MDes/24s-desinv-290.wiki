@@ -8,7 +8,16 @@ _The authors of this workshop should remove any placeholder text (in italics), a
 _NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
 
 ## Rationale & Intended Outcomes
-We started thinking about how great it would be if there was an AI that could learn to create designs in any style we want. This kind of AI could take over the boring parts of designing, like making lots of similar drawings. This approach may allow designers to concentrate more on generating innovative ideas and pushing the boundaries of creativity, significantly reducing the burden of repetitive and labor-intensive tasks.
+What if there is an AI that could learn to create designs in any style we want?
+In this workshop, we will create a LoRA model easily without coding. By using a LoRA model, we are going to generate architecture images that is resembling a style of our dataset. Building our own LoRA model helps us create images or graphics in their unique style by reducing the burden of repetitive and labor-intensive tasks. Through this experience, we can get a better understanding of what is happening behind the image-generation tool and how it works.
+
+After this workshop, we will be able to:
+
+* Understand the role of Huggingface and Ngrok used for LoRA training
+* Build LoRA model with a specific style in Colab
+* Apply LoRA model to Stable diffusion
+* Generate images using LoRA model
+
 
 
 ## Resources
