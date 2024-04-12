@@ -33,22 +33,22 @@ In advance of this workshop, we should complete the following steps:
 * Get token from [Hugging Face](https://huggingface.co/)
 > sign up | sign in
 
-<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/16e64cfc-f262-43a8-a1d3-f607822137cf" width="800">
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/16e64cfc-f262-43a8-a1d3-f607822137cf" width="900">
 
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/16e64cfc-f262-43a8-a1d3-f607822137cf)
 
 > get token
-
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/b0bf41a2-e337-495c-b0ca-2a8969bc9d28)
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/b0bf41a2-e337-495c-b0ca-2a8969bc9d28" width="900">
 
 * Get token from [Ngrok](https://ngrok.com/)
 > Sign up | Sign in
 
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/5ff37db3-4d56-4aa8-83f4-48a5d652dc87)
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/5ff37db3-4d56-4aa8-83f4-48a5d652dc87" width="900">
+
 
 > get token
 
-![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/7e086813-90bc-49da-9ecc-b7d1a192a073)
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/7e086813-90bc-49da-9ecc-b7d1a192a073" width="900">
+
 
 
 ## Walkthrough
