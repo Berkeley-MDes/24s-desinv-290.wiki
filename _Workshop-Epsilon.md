@@ -110,11 +110,6 @@ In advance of this workshop, we should complete the following steps:
 
 ![bandicam 2024-04-11 22-31-45-266](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/6b71867a-d992-45fa-82ed-9d98209b767c)
 
-![2024-04-12_05-32-48_6840](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/cdeefab2-5fda-4874-896b-c0f2aa7b9314)
-
-
-
-
 
 # Problem Set
 _write a brief (1-2 sentence) overview of your problem set here._
