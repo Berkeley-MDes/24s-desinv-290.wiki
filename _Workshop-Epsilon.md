@@ -1,7 +1,6 @@
 by LEEM Yoojin & KIM Rayoung (Ray)
 # Create your LoRA model without coding
-
-![bandicam 2024-04-11 22-31-45-266](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/5025258d-ecc2-4328-8f14-fccc5979b3f6)![2024-04-12_05-32-48_6840](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/57c91201-5275-4b40-8b34-44d1c6c8d849)
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/523dbfb1-040e-4460-8b6c-6ffd05055be4)
 
 
 ## Rationale & Intended Outcomes
