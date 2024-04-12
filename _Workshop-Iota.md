@@ -1,7 +1,7 @@
 by FU Zhongyuan & CHIGHITASHVILI Ana
 # AI-Powered Facade Design: Generating 3D Models Workshop
 
-_[include a "splash image" here]_
+_[![](file:///C:/Users/chigh/OneDrive/Pictures/Screenshots/Screenshot%202024-04-11%20224120.png)]_
 
 _The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
 
