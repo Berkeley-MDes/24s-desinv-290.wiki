@@ -8,7 +8,7 @@ The workshop is designed to help the architectural design process by using AI to
 
 ## Resources
 
-
+https://www.midjourney.com/home
 
 
 ## Preparatory Steps
