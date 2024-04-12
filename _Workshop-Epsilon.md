@@ -115,7 +115,10 @@ In advance of this workshop, we should complete the following steps:
 _write a brief (1-2 sentence) overview of your problem set here._
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+
+### Part 1: Train dataset for LoRA model
+
+### Part 2: Apply LoRA model to Stable Diffusion(Fooocus)
 
 ## Deliverables
 _enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
