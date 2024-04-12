@@ -55,14 +55,14 @@ In advance of this workshop, we should complete the following steps:
 
 ## Walkthrough
 
-### [Phase 01 _ Training LoRA]
+### [PART 1: Training dataset]
 
-### 1. Open colab
+**1. Open colab for training dataset**
 
 * [Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
 ![01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0efd00e0-c0a2-4799-9583-ae781af8629a)
 
-### 2. Get tokens from Huggingface and Ngrok and then copy tokens
+**2. Copy your tokens from Huggingface and Ngrok**
 
 * [huggingface](https://huggingface.co/settings/tokens)
 ![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/37017b99-a5a3-4eb5-adfd-ecbf13267c5f)
@@ -70,30 +70,30 @@ In advance of this workshop, we should complete the following steps:
 * [ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
 ![03](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/e518de50-5d13-4ceb-9334-67c8d06ad4fe)
 
-### 3. Run code with tokens to make your LoRA model
+**3. Paste your tokens to run the code and then click autotrain public url**
+
 ![05](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/774759f4-7697-4722-a985-718edb9e068b)
 
-### 4. Enter your specific prompt to trigger LoRA  model in stable diffusion and upload training files
+**4. Enter your specific prompt to trigger LoRA model in stable diffusion and upload training files**
 
 ![07](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/38090a76-2182-4b7e-8cee-010c280c1c8d)
 ![08](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/dec1addf-4261-4db8-b3a9-f2e3267a969b)
 ![09](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/9d05e06e-7893-478f-8189-b307156e6cd7)
 ![10](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/763663ed-76ba-49df-ab25-bd3d429c89b3)
 ![12](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/b599ee08-55ec-434f-ba0d-cd4345ea3c36)
-![13](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/49e08a93-8c52-4f3e-baae-a3a755d6319a)
 
 
-### 5. When it’s done, download the LoRA Model to your local computer
+**5. When it’s done, download the LoRA Model to your local computer**
 ![01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/71ef3c51-c2c6-4b01-873f-102c74aca069)
 
 
-### [Phase 02 _ Applying LoRA Model in Stable diffusion]
+### [PART 02: Applying LoRA Model in Stable diffusion]
 
-### 6. Run Fooocus
+**6. Open Colab for running Stable Diffusion(Fooocus)**
 
 * [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
 
-### 7. Put LoRA you created, and click url
+**7. Put LoRA you created, and then click url**
 ![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/da96098e-eb2a-40f0-b825-39d56f25e59d)
 ![03](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0aeba6a3-4e3e-47b5-90b9-49a385fcdae1)
 
