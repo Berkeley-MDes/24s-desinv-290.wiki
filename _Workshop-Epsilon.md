@@ -12,7 +12,8 @@ We started thinking about how great it would be if there was an AI that could le
 
 
 ## Resources
-* [colab](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+* [Colab](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+(I would recommend to subscribe Colab Pro to reduce training time, offering faster GPUs and more memory!)
 
 * [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
 
@@ -29,29 +30,46 @@ _this section should list any steps that your peers should take in advance of yo
 
 ### [Phase 01 _ Training LoRA]
 
-1. Open colab
+### 1. Open colab
+
 [Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+![01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0efd00e0-c0a2-4799-9583-ae781af8629a)
 
-2. Get tokens from Huggingface and Ngrok and then copy tokens
+### 2. Get tokens from Huggingface and Ngrok and then copy tokens
 
-3. Run code with tokens to make your LoRA model
+* [huggingface](https://huggingface.co/settings/tokens)
+![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/37017b99-a5a3-4eb5-adfd-ecbf13267c5f)
 
-4. Enter your specific prompt to trigger LoRA  model in stable diffusion and upload training files
+* [ngrok](https://dashboard.ngrok.com/get-started/your-authtoken)
+![03](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/e518de50-5d13-4ceb-9334-67c8d06ad4fe)
 
-5. When it’s done, download the LoRA Model to your local computer
+### 3. Run code with tokens to make your LoRA model
+![05](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/774759f4-7697-4722-a985-718edb9e068b)
+
+### 4. Enter your specific prompt to trigger LoRA  model in stable diffusion and upload training files
+
+![07](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/38090a76-2182-4b7e-8cee-010c280c1c8d)
+![08](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/dec1addf-4261-4db8-b3a9-f2e3267a969b)
+![09](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/9d05e06e-7893-478f-8189-b307156e6cd7)
+![10](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/763663ed-76ba-49df-ab25-bd3d429c89b3)
+![12](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/b599ee08-55ec-434f-ba0d-cd4345ea3c36)
+![13](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/49e08a93-8c52-4f3e-baae-a3a755d6319a)
+
+
+### 5. When it’s done, download the LoRA Model to your local computer
 
 
 ### [Phase 02 _ Applying LoRA Model in Stable diffusion]
 
-6. Run Fooocus
+### 6. Run Fooocus
 
-7. Put LoRA you created, and click url
+### 7. Put LoRA you created, and click url
 
-8. Change model into LoRA you made
+### 8. Change model into LoRA you made
 
-9. Type ‘trigger prompt’ with other words you want to generate
+### 9. Type ‘trigger prompt’ with other words you want to generate
 
-10. Generate images with text/image
+### 10. Generate images with text/image
 
 
 
