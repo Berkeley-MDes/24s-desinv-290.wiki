@@ -120,10 +120,12 @@ Through this experience, we can get a better understanding of what is happening 
 * Generate images using LoRA model via Fooocus
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+Share three screenshot of the workshop including:
 
-## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
+* dataset (the image folder) for training.
+* training process.
+* generated images applied LoRA model
+
 
 ## Rubric
 
