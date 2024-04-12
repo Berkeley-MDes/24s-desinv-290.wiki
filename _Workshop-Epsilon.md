@@ -130,11 +130,8 @@ Share three screenshot of the workshop including:
 ## Rubric
 
 * 10pt : final deliverable is made by own collected data and made a new version of LoRA
-
 * 9pt : All steps completed on time using their own input images
-
 * 7pt : The Deliverable is uncomplete and submitted over deadline
-
 * 0pt : No attempt
 
 
