@@ -112,9 +112,9 @@ _write a brief (1-2 sentence) overview of your problem set here._
 
 ## Learning Objectives & Outcomes
 
-### Part 1: Train dataset for LoRA model
+**Part 1: Train dataset for LoRA model**
 
-### Part 2: Apply LoRA model to Stable Diffusion(Fooocus)
+**Part 2: Apply LoRA model to Stable Diffusion(Fooocus)**
 
 ## Deliverables
 _enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
