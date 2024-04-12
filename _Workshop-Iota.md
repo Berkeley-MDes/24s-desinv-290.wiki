@@ -1,5 +1,5 @@
 by FU Zhongyuan & CHIGHITASHVILI Ana
-# Placeholder Workshop Title
+# AI-Powered Facade Design: Generating 3D Models Workshop
 
 _[include a "splash image" here]_
 
