@@ -32,7 +32,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 ### 1. Open colab
 
-[Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
+* [Auto train LoRA model](https://colab.research.google.com/github/huggingface/autotrain-advanced/blob/main/colabs/AutoTrain.ipynb)
 ![01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/0efd00e0-c0a2-4799-9583-ae781af8629a)
 
 ### 2. Get tokens from Huggingface and Ngrok and then copy tokens
