@@ -87,9 +87,8 @@ In advance of this workshop, we should complete the following steps:
 
 ### [PART 02: Applying LoRA Model in Stable diffusion]
 
-**6. Open Colab for running Stable Diffusion(Fooocus)**
+**6. Open Colab for running Stable Diffusion ([Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb))**
 
-* [Fooocus](https://colab.research.google.com/github/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)
 
 **7. Put LoRA model you made, and then click url**
 ![02](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/da96098e-eb2a-40f0-b825-39d56f25e59d)
