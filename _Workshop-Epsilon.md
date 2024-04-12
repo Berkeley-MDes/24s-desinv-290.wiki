@@ -57,6 +57,7 @@ _this section should list any steps that your peers should take in advance of yo
 
 
 ### 5. When it’s done, download the LoRA Model to your local computer
+![01](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/71ef3c51-c2c6-4b01-873f-102c74aca069)
 
 
 ### [Phase 02 _ Applying LoRA Model in Stable diffusion]
