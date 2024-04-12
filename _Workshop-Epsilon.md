@@ -33,6 +33,8 @@ In advance of this workshop, we should complete the following steps:
 * Get token from [Hugging Face](https://huggingface.co/)
 > sign up | sign in
 
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/16e64cfc-f262-43a8-a1d3-f607822137cf" width="800">
+
 ![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/16e64cfc-f262-43a8-a1d3-f607822137cf)
 
 > get token
