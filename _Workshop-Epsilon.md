@@ -106,6 +106,7 @@ In advance of this workshop, we should complete the following steps:
 
 **11. Generate images in a specific style you trained**
 
+<img src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/6b71867a-d992-45fa-82ed-9d98209b767c" width="900">
 ![bandicam 2024-04-11 22-31-45-266](https://github.com/Berkeley-MDes/24s-desinv-290/assets/124556282/6b71867a-d992-45fa-82ed-9d98209b767c)
 
 
