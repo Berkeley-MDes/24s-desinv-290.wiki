@@ -1,19 +1,14 @@
 by FU Zhongyuan & CHIGHITASHVILI Ana
 # AI-Powered Facade Design: Generating 3D Models Workshop
 
-
 ![Screenshot 2024-04-11 224120](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157787184/0d6e1dcf-89c9-4ddc-97f0-43a20f7e573d)
 
-_The authors of this workshop should remove any placeholder text (in italics), and replace this with their own content._
-
-_NOTE: To preserve the links here on our class wiki, you can adjust the 'placeholder workshop title', but **do not rename this page**._
-
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
-
+The workshop is designed to help the architectural design process by using AI to make facade design from 2d image. The primary goal is to decrease the time needed to do the modeling of the difficult facade elements in Rhino. This proces will enable architects to focus more on creativity and generating their ideas using AI. Transforming AI image to 3D object is easier with this workflow, especialy when designing complex facade elements.
 
 ## Resources
-_this section should enumerate useful resources related to your workshop. this may include materials that students should download in advance, sample files, as well as links to external learning resources and/or documentation._
+
+
 
 
 ## Preparatory Steps
