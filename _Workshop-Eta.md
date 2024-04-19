@@ -23,21 +23,21 @@ https://www.youtube.com/watch?v=4--aplOBPIE
 
 ## Preparatory Steps
 
-* Make sure you are using Rhino 8 
+### 1. Make sure you are using Rhino 8 
 
 https://www.rhino3d.com/download/
 
-* Install the two Grasshopper plug-ins: Firefly and jSwan
+### 2. Install the two Grasshopper plug-ins: Firefly and jSwan
 
 Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI/grasshopper
 
 jSwan: https://www.food4rhino.com/en/app/jswan
 
-* Create a new OPEN API key and make sure add some credit. 
+### 3. Create a new OPEN API key and make sure add some credit. 
 
 https://platform.openai.com/api-keys
 
-*  Store your OPEN API key as a .env variables
+### 4.  Store your OPEN API key as a .env variables
 
 
 #### My Laptop > right click > Properties 
@@ -66,7 +66,50 @@ The whole process would happens in the interface of Grasshopper.
 #### Make it two outputs which are "out" and "response".
 
 ### 2. Embedded codes to allow the C# Script Component to send the request
-> 
+
+#### Add specific coding to the C# script which allows you to send the request to OPEN AI
+>   {
+    if (url == null) return;
+
+    var data = Encoding.ASCII.GetBytes(body);
+
+    var request = (HttpWebRequest) WebRequest.Create(url);
+    request.Method = "POST";
+    request.ContentType = "application/json";
+    request.ContentLength = body.Length;
+
+    // If required by the server, set the credentials.
+    if (bearerToken.Length > 0)
+    {
+      System.Net.ServicePointManager.Expect100Continue = true;
+      System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12; //the auth type
+
+      request.PreAuthenticate = true;
+      request.Headers.Add("Authorization", "Bearer " + bearerToken);
+    }
+    else
+    {
+      request.Credentials = System.Net.CredentialCache.DefaultCredentials;
+    }
+
+    using (var stream = request.GetRequestStream())
+    {
+      stream.Write(data, 0, data.Length);
+    }
+
+    var res = (HttpWebResponse) request.GetResponse();
+
+    var responseString = new StreamReader(res.GetResponseStream()).ReadToEnd();
+
+    response = responseString;
+  }
+
+#### Add another code to connect 
+
+> using System.Net;   // for requests
+> using System.Text;  // for class Encoding
+> using System.IO;    // for StreamReader
+
 
 ### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
