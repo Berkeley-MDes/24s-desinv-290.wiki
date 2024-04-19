@@ -12,11 +12,11 @@ In this workshop, we will delve into the inner workings of DALL-E and explore ho
 
 
 ## Resources
-1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
+### 1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
 
 https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI. 
 
-2. There is also a video helping you to go through the process step by step.
+### 2. There is also a video helping you to go through the process step by step.
 
 https://www.youtube.com/watch?v=4--aplOBPIE
 
@@ -54,6 +54,7 @@ Advanced system setting > Environmental variables > User variables for your lapt
 
 
 ### 2. Set up Grasshopper Components 
+
 
 
 # Problem Set
