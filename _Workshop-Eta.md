@@ -18,8 +18,11 @@ https://www.youtube.com/watch?v=4--aplOBPIE
 
 
 ## Preparatory Steps
-### Make sure you are using Rhino 8: https://www.rhino3d.com/download/
+### Make sure you are using Rhino 8 
+https://www.rhino3d.com/download/
 ### Install the two Grasshopper plug-ins: Firefly and jSwan
+Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI/grasshopper
+jSwan: https://www.food4rhino.com/en/app/jswan
 
 
 
