@@ -13,8 +13,7 @@ In this workshop, we will delve into the inner workings of DALL-E and explore ho
 
 ## Resources
 1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
-https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI. Here you could find all the codes and the plug-in packages you need.
-
+https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI. 
 
 2. There is also a video helping you to go through the process step by step.
 https://www.youtube.com/watch?v=4--aplOBPIE
@@ -32,16 +31,24 @@ Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
 
 jSwan: https://www.food4rhino.com/en/app/jswan
 
-### 
+### Create a new OPEN API key and make sure add some credit. 
 
-
+https://platform.openai.com/api-keys
 
 
 
 
 ## Walkthrough
-_this in the "main" body of your workshop, and should articulate any background knowledge, and also offer a step-by-step of any procedures. we expect this section to be richly illustrated with helpful diagrams, screenshots, images of results, and anything else that might support your audience's learning. we strongly suggest organizing this section into sub-sections according to the needs of your topic._
+1.  Call the Dall-E API from the terminal
 
+    - My Laptop > right click > Properties 
+    
+![WhatsApp Image 2024-04-18 at 18 27 19_a2d5b518](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/bae13b77-0c4b-4acb-9f27-1dec69e014a1)
+
+
+    - Advanced system setting > Environmental variables > User variables for your laptop > New
+
+![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
 
 
 
