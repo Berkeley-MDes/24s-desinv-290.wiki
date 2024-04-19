@@ -57,7 +57,7 @@ https://platform.openai.com/api-keys
 
 The whole process would happens in the interface of Grasshopper.
 
-### Start with a C# Script Component that could call your API key
+### 1. Start with a C# Script Component that could call your API key
 
 #### Add three inputs and name them  "url", "bearerToken", "body" 
 
@@ -65,7 +65,7 @@ The whole process would happens in the interface of Grasshopper.
 
 #### Make it two outputs which are "out" and "response".
 
-### Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
+### 2. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
 #### There will be totally four inputs: "prompt", "n", "size", "response_format"
 
