@@ -1,7 +1,8 @@
 by Mike Ren & Ada Fang
 # Dall-E API in Grasshopper
 
-![041924](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/347ca25b-fe58-4c01-945e-75ff7658943f)
+
+![0419242](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/16cd22e2-066b-480c-ab49-677d59766adc)
 
 
 
