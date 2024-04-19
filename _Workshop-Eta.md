@@ -68,7 +68,8 @@ The whole process would happens in the interface of Grasshopper.
 ### 2. Embedded codes to allow the C# Script Component to send the request
 
 #### Add specific coding to the C# script which allows you to send the request to OPEN AI
->   {
+
+    {
     if (url == null) return;
 
     var data = Encoding.ASCII.GetBytes(body);
@@ -104,12 +105,11 @@ The whole process would happens in the interface of Grasshopper.
     response = responseString;
   }
 
+
 #### Add another code to connect 
 
-> using System.Net;   // for requests
-
+  using System.Net;   // for requests
   using System.Text;  // for class Encoding
-
   using System.IO;    // for StreamReader
 
 
