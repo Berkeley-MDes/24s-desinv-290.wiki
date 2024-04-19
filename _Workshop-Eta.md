@@ -45,6 +45,7 @@ https://platform.openai.com/api-keys
 ![1713547089271(1)](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/188fd21a-0457-4dc0-8a4f-b9bfe0ec48ef)
 
 
+
 #### Advanced system setting > Environmental variables > User variables for your laptop > New
 
 ![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
@@ -53,19 +54,23 @@ https://platform.openai.com/api-keys
 
 
 ## Walkthrough
-### 1.  Call the Dall-E API from the terminal
 
-My Laptop > right click > Properties 
+The whole process would happens in the interface of Grasshopper.
 
-![1713547089271(1)](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/188fd21a-0457-4dc0-8a4f-b9bfe0ec48ef)
+### Start with a C# Script Component that could call your API key
 
+#### Add three inputs and name them  "url", "bearerToken", "body" 
 
-Advanced system setting > Environmental variables > User variables for your laptop > New
+#### Right click every input and go to "Type Hint" > select "string"
 
-![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
+#### Make it two outputs which are "out" and "response".
 
+### Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
-### 2. Set up Grasshopper Components 
+#### There will be totally four inputs: "prompt", "n", "size", "response_format"
+
+![input](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/40c90de9-5309-4997-9bfb-dd9bcc057d22)
+
 
 
 
