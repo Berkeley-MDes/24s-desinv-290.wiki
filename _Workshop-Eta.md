@@ -6,7 +6,7 @@ _[include a "splash image" here]_
 
 
 ## Rationale & Intended Outcomes
-_add a brief statement of your motivation for the workshop here, as well as a short description of what you expect your peers to get out of it._
+_In this workshop, we will delve into the inner workings of DALL-E and explore how to integrate and utilize the DALL-E API within Grasshopper. We will build the DALLE-E API on the Grasshopper interface through C-sharp component. By the end of this session, you will have the skills to generate images directly from Grasshopper by setting up this powerful tool._
 
 
 ## Resources
