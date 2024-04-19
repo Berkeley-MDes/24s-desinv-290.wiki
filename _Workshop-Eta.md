@@ -107,8 +107,8 @@ The whole process would happens in the interface of Grasshopper.
 #### Add another code to connect 
 
 > using System.Net;   // for requests
-> using System.Text;  // for class Encoding
-> using System.IO;    // for StreamReader
+  using System.Text;  // for class Encoding
+  using System.IO;    // for StreamReader
 
 
 ### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
@@ -117,7 +117,7 @@ The whole process would happens in the interface of Grasshopper.
 
 ![input](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/40c90de9-5309-4997-9bfb-dd9bcc057d22)
 
-### 4. Connect 
+### 4. Connect the Input of Json to OPENAI_API_KEY C# script component. 
 
 
 
