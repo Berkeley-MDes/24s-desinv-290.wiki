@@ -12,12 +12,13 @@ In this workshop, we will delve into the inner workings of DALL-E and explore ho
 
 
 ## Resources
-This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
+1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
+https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
 
 Here you could find all the codes and the plug-in packages you need.
 
 
-There is also a video helping you to go through the process step by step.
+2. There is also a video helping you to go through the process step by step.
 https://www.youtube.com/watch?v=4--aplOBPIE
 
 
