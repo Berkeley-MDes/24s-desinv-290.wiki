@@ -13,9 +13,7 @@ In this workshop, we will delve into the inner workings of DALL-E and explore ho
 
 ## Resources
 1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
-https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
-
-Here you could find all the codes and the plug-in packages you need.
+https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI. Here you could find all the codes and the plug-in packages you need.
 
 
 2. There is also a video helping you to go through the process step by step.
@@ -23,10 +21,10 @@ https://www.youtube.com/watch?v=4--aplOBPIE
 
 
 ## Preparatory Steps
-### Make sure you are using Rhino 8 
+1. Make sure you are using Rhino 8 
 https://www.rhino3d.com/download/
 
-### Install the two Grasshopper plug-ins: Firefly and jSwan
+2. Install the two Grasshopper plug-ins: Firefly and jSwan
 Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI/grasshopper
 
 jSwan: https://www.food4rhino.com/en/app/jswan
