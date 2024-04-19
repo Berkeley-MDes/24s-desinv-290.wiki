@@ -107,7 +107,9 @@ The whole process would happens in the interface of Grasshopper.
 #### Add another code to connect 
 
 > using System.Net;   // for requests
+
   using System.Text;  // for class Encoding
+
   using System.IO;    // for StreamReader
 
 
