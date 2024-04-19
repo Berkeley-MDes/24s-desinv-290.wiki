@@ -6,16 +6,15 @@ _[include a "splash image" here]_
 
 
 ## Rationale & Intended Outcomes
-_In this workshop, we will delve into the inner workings of DALL-E and explore how to integrate and utilize the DALL-E API within Grasshopper. We will build the DALLE-E API on the Grasshopper interface through C-sharp component. By the end of this session, you will have the skills to generate images directly from Grasshopper by setting up this powerful tool._
+In this workshop, we will delve into the inner workings of DALL-E and explore how to integrate and utilize the DALL-E API within Grasshopper. We will build the DALLE-E API on the Grasshopper interface through C-sharp component. By the end of this session, you will have the skills to generate images directly from Grasshopper by setting up this powerful tool.
 
 
 ## Resources
-_This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
+This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI
 Here you could find the all the codes and the plug-in packages you need.
 
 There is also a video helping you to go through the process step by step.
 https://www.youtube.com/watch?v=4--aplOBPIE
-_
 
 
 ## Preparatory Steps
