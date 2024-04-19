@@ -42,13 +42,11 @@ https://platform.openai.com/api-keys
 1.  Call the Dall-E API from the terminal
 
     - My Laptop > right click > Properties 
-    
-![WhatsApp Image 2024-04-18 at 18 27 19_a2d5b518](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/bae13b77-0c4b-4acb-9f27-1dec69e014a1)
+    ![WhatsApp Image 2024-04-18 at 18 27 19_a2d5b518](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/bae13b77-0c4b-4acb-9f27-1dec69e014a1)
 
 
     - Advanced system setting > Environmental variables > User variables for your laptop > New
-
-![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
+    ![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
 
 
 
