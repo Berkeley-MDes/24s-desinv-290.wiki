@@ -65,6 +65,7 @@ The whole process would happens in the interface of Grasshopper.
 
 #### Make it two outputs which are "out" and "response".
 
+
 ### 2. Embedded codes to allow the C# Script Component to send the request
 
 #### Add specific coding to the C# script which allows you to send the request to OPEN AI
@@ -104,6 +105,8 @@ The whole process would happens in the interface of Grasshopper.
 
     response = responseString;
     }
+
+![coding](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/843029c5-89fe-45a9-9674-08f932638561)
 
 
 #### Add another code to connect 
