@@ -18,7 +18,9 @@ https://www.youtube.com/watch?v=4--aplOBPIE
 
 
 ## Preparatory Steps
-_this section should list any steps that your peers should take in advance of your workshop. if there are files to download or software to install, describe this here. links should be provided in the 'resources' section above._
+### Make sure you are using Rhino 8: https://www.rhino3d.com/download/
+### Install the two Grasshopper plug-ins: Firefly and jSwan
+
 
 
 
