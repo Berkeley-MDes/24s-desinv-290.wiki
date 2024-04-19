@@ -1,5 +1,5 @@
 by Mike Ren & Ada Fang
-# Dall-E API in Grasshopper
+# Use Dall-E API in Grasshopper
 
 
 ![0419242](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/16cd22e2-066b-480c-ab49-677d59766adc)
@@ -23,21 +23,21 @@ https://www.youtube.com/watch?v=4--aplOBPIE
 
 ## Preparatory Steps
 
-### 1. Make sure you are using Rhino 8 
+* Make sure you are using Rhino 8 
 
 https://www.rhino3d.com/download/
 
-### 2. Install the two Grasshopper plug-ins: Firefly and jSwan
+* Install the two Grasshopper plug-ins: Firefly and jSwan
 
 Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI/grasshopper
 
 jSwan: https://www.food4rhino.com/en/app/jswan
 
-### 3. Create a new OPEN API key and make sure add some credit. 
+* Create a new OPEN API key and make sure add some credit. 
 
 https://platform.openai.com/api-keys
 
-### 4. Store your OPEN API key as a .env variables
+*  Store your OPEN API key as a .env variables
 
 
 #### My Laptop > right click > Properties 
@@ -65,11 +65,16 @@ The whole process would happens in the interface of Grasshopper.
 
 #### Make it two outputs which are "out" and "response".
 
-### 2. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
+### 2. Embedded codes to allow the C# Script Component to send the request
+> 
+
+### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
 #### There will be totally four inputs: "prompt", "n", "size", "response_format"
 
 ![input](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/40c90de9-5309-4997-9bfb-dd9bcc057d22)
+
+### 4. Connect 
 
 
 
