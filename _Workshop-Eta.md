@@ -1,7 +1,8 @@
 by Mike Ren & Ada Fang
 # Dall-E API in Grasshopper
 
-_[include a "splash image" here]_
+![041924](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/347ca25b-fe58-4c01-945e-75ff7658943f)
+
 
 
 
