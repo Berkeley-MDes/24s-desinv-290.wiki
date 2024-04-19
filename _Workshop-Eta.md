@@ -13,25 +13,27 @@ In this workshop, we will delve into the inner workings of DALL-E and explore ho
 
 ## Resources
 1. This workshop is inspired by the Parametric Camp, which you could find the original resource on their Github:
+
 https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI. 
 
 2. There is also a video helping you to go through the process step by step.
+
 https://www.youtube.com/watch?v=4--aplOBPIE
 
 
 ## Preparatory Steps
 
-### Make sure you are using Rhino 8 
+### 1. Make sure you are using Rhino 8 
 
 https://www.rhino3d.com/download/
 
-### Install the two Grasshopper plug-ins: Firefly and jSwan
+### 2. Install the two Grasshopper plug-ins: Firefly and jSwan
 
 Firefly: https://github.com/ParametricCamp/TutorialFiles/tree/master/Fun_With_AI/grasshopper
 
 jSwan: https://www.food4rhino.com/en/app/jswan
 
-### Create a new OPEN API key and make sure add some credit. 
+### 3. Create a new OPEN API key and make sure add some credit. 
 
 https://platform.openai.com/api-keys
 
@@ -39,15 +41,20 @@ https://platform.openai.com/api-keys
 
 
 ## Walkthrough
-1.  Call the Dall-E API from the terminal
+### 1.  Call the Dall-E API from the terminal
 
     - My Laptop > right click > Properties 
+
     ![1713547089271(1)](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/188fd21a-0457-4dc0-8a4f-b9bfe0ec48ef)
 
+
     - Advanced system setting > Environmental variables > User variables for your laptop > New
+
     ![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
 
-2. 
+
+### 2. Set up Grasshopper Components 
+
 
 # Problem Set
 _write a brief (1-2 sentence) overview of your problem set here._
