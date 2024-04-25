@@ -129,7 +129,7 @@ The whole process would happens in the interface of Grasshopper.
 
 
 # Problem Set
-_write a brief (1-2 sentence) overview of your problem set here._
+In this problem set, students can use DALL-E AI in Grasshopper to enhance their creativity and get a sense of the combination of image and architecture. This workshop also provides a tutorial for students to introduce the DALL-E AI API to the another application, which is Grasshopper. Learning how to build the connection and the bridge between different applications or resources is a significant skills.  
 
 ## Learning Objectives & Outcomes
 _enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
@@ -141,7 +141,11 @@ _enumerate the concrete deliverables for the problem set here. by reading this, 
 _this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
 
 ## Rubric
-_describe how student work should be evaluated here. using a scale of 1-10, articulate the features/qualities of work you expect to see. on-time and complete work of minimal quality should receive no less than a 6/10, while a 10/10 should be reserved for work that is truly excellent._
+
+0 pts - No attempt.
+6 pts - Deliverables are incomplete or submitted after the deadline.
+9 pts - A complete set of deliverables submitted on time.
+10 pts - All steps completed on time, with a great floor plan.
 
 
 
