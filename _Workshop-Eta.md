@@ -61,16 +61,76 @@ The whole process would happens in the interface of Grasshopper.
 
 * #### Add three inputs and name them  "url", "bearerToken", "body" 
 
-#### Right click every input and go to "Type Hint" > select "string"
+* #### Right click every input and go to "Type Hint" > select "string"
 
-#### Make it two outputs which are "out" and "response".
-
+* #### Make it two outputs which are "out" and "response".
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/a049834c-d442-4d60-a7dd-e296813aece0)
 
 ### 2. Embedded codes to allow the C# Script Component to send the request
 
-#### Add specific coding to the C# script which allows you to send the request to OPEN AI
+* #### Double click on the C# component you just created. Add specific codes to the C# script which allows you to send the request to OPEN AI.
 
-    {
+Delete the original code and copy and paste the codes below:
+
+
+using System;
+using System.Collections;
+using System.Collections.Generic;
+
+using Rhino;
+using Rhino.Geometry;
+
+using Grasshopper;
+using Grasshopper.Kernel;
+using Grasshopper.Kernel.Data;
+using Grasshopper.Kernel.Types;
+
+using System.Net;   // for requests
+using System.Text;  // for class Encoding
+using System.IO;    // for StreamReader
+
+/// <summary>
+/// This class will be instantiated on demand by the Script component.
+/// </summary>
+public class Script_Instance : GH_ScriptInstance
+{
+  /// <summary>Print a String to the [Out] Parameter of the Script component.</summary>
+  /// <param name="text">String to print.</param>
+  private void Print(string text) { /* Implementation hidden. */ }
+  /// <summary>Print a formatted String to the [Out] Parameter of the Script component.</summary>
+  /// <param name="format">String format.</param>
+  /// <param name="args">Formatting parameters.</param>
+  private void Print(string format, params object[] args) { /* Implementation hidden. */ }
+  /// <summary>Print useful information about an object instance to the [Out] Parameter of the Script component. </summary>
+  /// <param name="obj">Object instance to parse.</param>
+  private void Reflect(object obj) { /* Implementation hidden. */ }
+  /// <summary>Print the signatures of all the overloads of a specific method to the [Out] Parameter of the Script component. </summary>
+  /// <param name="obj">Object instance to parse.</param>
+  private void Reflect(object obj, string method_name) { /* Implementation hidden. */ }
+
+  /// <summary>Gets the current Rhino document.</summary>
+  private readonly RhinoDoc RhinoDocument;
+  /// <summary>Gets the Grasshopper document that owns this script.</summary>
+  private readonly GH_Document GrasshopperDocument;
+  /// <summary>Gets the Grasshopper script component that owns this script.</summary>
+  private readonly IGH_Component Component;
+  /// <summary>
+  /// Gets the current iteration count. The first call to RunScript() is associated with Iteration==0.
+  /// Any subsequent call within the same solution will increment the Iteration count.
+  /// </summary>
+  private readonly int Iteration;
+
+  /// <summary>
+  /// This procedure contains the user code. Input parameters are provided as regular arguments,
+  /// Output parameters as ref arguments. You don't have to assign output parameters,
+  /// they will have a default value.
+  /// </summary>
+  private void RunScript(
+	string url,
+	string bearerToken,
+	string body,
+	ref object response)
+  {
     if (url == null) return;
 
     var data = Encoding.ASCII.GetBytes(body);
@@ -104,16 +164,12 @@ The whole process would happens in the interface of Grasshopper.
     var responseString = new StreamReader(res.GetResponseStream()).ReadToEnd();
 
     response = responseString;
-    }
+  }
 
-![coding](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/843029c5-89fe-45a9-9674-08f932638561)
+  // <Custom additional code> 
 
-
-#### Add another code to connect 
-
-    using System.Net;   // for requests
-    using System.Text;  // for class Encoding
-    using System.IO;    // for StreamReader
+  // </Custom additional code> 
+}
 
 
 ### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
