@@ -67,6 +67,7 @@ The whole process would happens in the interface of Grasshopper.
 
 * #### Double click on the C# component you just created. Add specific codes to the C# script which allows you to send the request to OPEN AI. Please add the codes between the "{" and "}".
 
+
     if (url == null) return;
 
     var data = Encoding.ASCII.GetBytes(body);
