@@ -113,9 +113,7 @@ The interface of Script Editor will be like this:
 * #### Add another codes, the libraries needed for the operations.
 
     using System.Net;   // for requests
-
     using System.Text;  // for class Encoding
-
     using System.IO;    // for StreamReader
 
 After adding the codes, the interface of Script Editor would be like this:
