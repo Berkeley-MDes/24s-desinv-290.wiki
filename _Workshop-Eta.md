@@ -72,8 +72,7 @@ The whole process would happens in the interface of Grasshopper.
 
 Please add the codes between the "{" and "}".
 
-`{
-if (url == null) return;
+`if (url == null) return;
 
 var data = Encoding.ASCII.GetBytes(body);
 
@@ -105,20 +104,36 @@ var res = (HttpWebResponse) request.GetResponse();
 
 var responseString = new StreamReader(res.GetResponseStream()).ReadToEnd();
 
-response = responseString;
-}`
+response = responseString;`
+
 
 The interface of Script Editor will be like this:
 ![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/bad0fbd8-8cd6-443d-a7df-e64b324134b7)
 
-* #### Add another codes which is the libraries that  are needed for the operations.
+* #### Add another codes, the libraries needed for the operations.
 
 `using System.Net;   // for requests
+
 using System.Text;  // for class Encoding
+
 using System.IO;    // for StreamReader`
 
+After adding the codes, the interface of Script Editor would be like this:
 
-### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/a38a4050-f92a-4911-88de-8456b3f185b4)
+
+Then your DALL-E Request tool is good to go.
+
+### 3. Connect the C# component you just built with your API.
+
+* Add one panel: https://api.openai.com/v1/images/generations
+* Add another panel: your API key
+* Connect the first to the input of "url" and connect the second to the input of "bearerToken"
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/b49bd349-72fa-431b-b0b4-ff5bab7bb970)
+
+
+
+### 3. Use "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
 #### There will be four inputs: "prompt", "n", "size", "response_format"
 
