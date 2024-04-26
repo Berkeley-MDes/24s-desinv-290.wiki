@@ -8,7 +8,8 @@ by Mike Ren & Ada Fang
 
 
 ## Rationale & Intended Outcomes
-In this workshop, we will delve into the inner workings of DALL-E and explore how to integrate and utilize the DALL-E API within Grasshopper. We will build the DALLE-E API on the Grasshopper interface through C-sharp component. By the end of this session, you will have the skills to generate images directly from Grasshopper by setting up this powerful tool.
+In this workshop, we will delve into the inner workings of DALL-E and explore how to integrate and utilize the DALL-E API within Grasshopper. We will use the C# to bring DALLE-E API to the Grasshopper to directly generate image. By the end of this session, student could learn how to build the bridge between different applications or resources. And this skillset could help students enhance their creativity  and get a sense of the combination of image and architecture. It has the potential that the images could be used to generated to build the facade, landscape texture and even urban fabric. 
+
 
 
 ## Resources
@@ -118,9 +119,17 @@ The whole process would happens in the interface of Grasshopper.
 
 ### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
 
-#### There will be totally four inputs: "prompt", "n", "size", "response_format"
+#### There will be four inputs: "prompt", "n", "size", "response_format"
 
 ![input](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/40c90de9-5309-4997-9bfb-dd9bcc057d22)
+
+* Drag a panel to type your prompt
+* "n" means that how many images you would like to generate. You can make it through "number slider" component.
+* To adjust the "size" of the image, we will use "Expression" component to keep the image in a specific format. 
+
+  We will have only one variable "x" > double click on the middle to change the expression: Format("{0}x{0}", x) 
+* For the response format, please type "b64_json" in a panel and connect. 
+
 
 
 ### 4. Connect the Input of Json to OPENAI_API_KEY C# script component. 
@@ -129,10 +138,15 @@ The whole process would happens in the interface of Grasshopper.
 
 
 # Problem Set
-In this problem set, students can use DALL-E AI in Grasshopper to enhance their creativity and get a sense of the combination of image and architecture. This workshop also provides a tutorial for students to introduce the DALL-E AI API to the another application, which is Grasshopper. Learning how to build the connection and the bridge between different applications or resources is a significant skills.  
+* This tool helps students explore parametric facade design concepts by leveraging AI-generated imagery and image sampling techniques. 
+* Students could create custom terrain and bump maps to simulate diverse landscapes. 
+* This tool facilitates the generation of urban fabric and urban mapping, enabling students to visualize and analyze complex urban environments
+
 
 ## Learning Objectives & Outcomes
-* students can use DALL-E AI in Grasshopper to enhance their creativity and get a sense of the combination of image and architecture. This workshop also provides a tutorial for students to introduce the DALL-E AI API to the another application, which is Grasshopper. Learning how to build the connection and the bridge between different applications or resources is a significant skills.  
+* Get to know and take advantage of C# script, jsWan and Flyfire.
+* Learn to bring the Dall-E API to diverse design tools such as Grasshopper.
+
 
 ## Deliverables
 * A screenshot of your Grasshopper component 
@@ -142,7 +156,7 @@ In this problem set, students can use DALL-E AI in Grasshopper to enhance their 
 * Set up the component of C# script which could call API key.
 * Build up the bridge between the Dall-E and Grasshopper allowing users to send the request.
 * Use Serialize Json to translate to the language that Grasshopper could interpret.
-* Creating a gif to demonstrate your actions in Grasshopper.
+* Create a gif to demonstrate your actions in Grasshopper.
  
 ## Rubric
 
