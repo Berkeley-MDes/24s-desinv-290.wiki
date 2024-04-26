@@ -65,9 +65,7 @@ The whole process would happens in the interface of Grasshopper.
 
 ### 2. Embedded codes to allow the C# Script Component to send the request
 
-* #### Double click on the C# component you just created. Add specific codes to the C# script which allows you to send the request to OPEN AI.
-
-Please add the codes between the "{" and "}".
+* #### Double click on the C# component you just created. Add specific codes to the C# script which allows you to send the request to OPEN AI. Please add the codes between the "{" and "}".
 
     if (url == null) return;
 
