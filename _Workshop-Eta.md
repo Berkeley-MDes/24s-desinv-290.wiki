@@ -59,10 +59,7 @@ The whole process would happens in the interface of Grasshopper.
 
 ### 1. Start with a C# Script Component that could call your API key
 
-* #### Add three inputs and name them  "url", "bearerToken", "body" 
-
-* #### Right click every input and go to "Type Hint" > select "string"
-
+* #### Add three inputs and name them  "url", "bearerToken", "body". Right click every input and go to "Type Hint" > select "string"
 * #### Make it two outputs which are "out" and "response".
 ![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/a049834c-d442-4d60-a7dd-e296813aece0)
 
