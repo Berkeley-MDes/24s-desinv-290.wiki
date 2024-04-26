@@ -71,41 +71,41 @@ The whole process would happens in the interface of Grasshopper.
 * #### Double click on the C# component you just created. Add specific codes to the C# script which allows you to send the request to OPEN AI.
 
 
-{
-if (url == null) return;
+`{`
+`if (url == null) return;`
 
-var data = Encoding.ASCII.GetBytes(body);
+`var data = Encoding.ASCII.GetBytes(body);`
 
-var request = (HttpWebRequest) WebRequest.Create(url);
-request.Method = "POST";
-request.ContentType = "application/json";
-request.ContentLength = body.Length;
+`var request = (HttpWebRequest) WebRequest.Create(url);`
+`request.Method = "POST";`
+`request.ContentType = "application/json";`
+`request.ContentLength = body.Length;`
 
-// If required by the server, set the credentials.
-if (bearerToken.Length > 0)
-{
-  System.Net.ServicePointManager.Expect100Continue = true;
-  System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12; //the auth type
+`// If required by the server, set the credentials.`
+`if (bearerToken.Length > 0)`
+`{`
+  `System.Net.ServicePointManager.Expect100Continue = true;`
+  `System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12; //the auth type`
 
-  request.PreAuthenticate = true;
-  request.Headers.Add("Authorization", "Bearer " + bearerToken);
-}
-else
-{
-  request.Credentials = System.Net.CredentialCache.DefaultCredentials;
-}
+  `request.PreAuthenticate = true;`
+  `request.Headers.Add("Authorization", "Bearer " + bearerToken);`
+`}`
+`else`
+`{`
+  `request.Credentials = System.Net.CredentialCache.DefaultCredentials;`
+`}`
 
-using (var stream = request.GetRequestStream())
-{
-  stream.Write(data, 0, data.Length);
-}
+`using (var stream = request.GetRequestStream())`
+`{`
+  `stream.Write(data, 0, data.Length);`
+`}`
 
-var res = (HttpWebResponse) request.GetResponse();
+`var res = (HttpWebResponse) request.GetResponse();`
 
-var responseString = new StreamReader(res.GetResponseStream()).ReadToEnd();
+`var responseString = new StreamReader(res.GetResponseStream()).ReadToEnd();`
 
-response = responseString;
-}
+`response = responseString;`
+`}`
 
 
 ### 3. Drag a "Serialize Json" component to transfer your prompt to Json (ready for Grasshopper)
