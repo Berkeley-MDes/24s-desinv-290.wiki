@@ -49,8 +49,7 @@ https://platform.openai.com/api-keys
 
 #### Advanced system setting > Environmental variables > User variables for your laptop > New
 
-![environmental variables](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/7e56e677-42d5-4ce2-b4de-11d8228ba9e1)
-
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/cec85d04-ef24-4cba-99d1-36275fb2f000)
 
 
 
