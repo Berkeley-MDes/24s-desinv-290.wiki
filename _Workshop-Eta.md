@@ -132,14 +132,18 @@ The whole process would happens in the interface of Grasshopper.
 In this problem set, students can use DALL-E AI in Grasshopper to enhance their creativity and get a sense of the combination of image and architecture. This workshop also provides a tutorial for students to introduce the DALL-E AI API to the another application, which is Grasshopper. Learning how to build the connection and the bridge between different applications or resources is a significant skills.  
 
 ## Learning Objectives & Outcomes
-_enumerate the learning objectives for the problem set here. by reading this, your audience should understand what you're hoping they take away from the exercise._
+* students can use DALL-E AI in Grasshopper to enhance their creativity and get a sense of the combination of image and architecture. This workshop also provides a tutorial for students to introduce the DALL-E AI API to the another application, which is Grasshopper. Learning how to build the connection and the bridge between different applications or resources is a significant skills.  
 
 ## Deliverables
-_enumerate the concrete deliverables for the problem set here. by reading this, your audience should understand what they'll make/do, and what they'll turn in._
+* A screenshot of your Grasshopper component 
+* Generate the at least two images by inputing the prompt.
 
 ## Guidelines
-_this is the "main" body of the problem set - articulate the steps to complete the problem set here. by reading this, your audience should understand what they should do. these steps should take a typical student of the class no more than 30m to complete._
-
+* Set up the component of C# script which could call API key.
+* Build up the bridge between the Dall-E and Grasshopper allowing users to send the request.
+* Use Serialize Json to translate to the language that Grasshopper could interpret.
+* Creating a gif to demonstrate your actions in Grasshopper.
+ 
 ## Rubric
 
 * 0 pts - No attempt.
