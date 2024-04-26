@@ -146,7 +146,22 @@ Then your DALL-E Request tool is good to go.
 
 
 
-### 4. Connect the Input of Json to OPENAI_API_KEY C# script component. 
+### 4. Deserialize the response and visualize it.
+
+* #### Use "Deserialize Json" component and connect to the "response"
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/602e7fef-aa94-4456-a99e-6e59226cea9d)
+
+* #### Also Deserialize the data.
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/6505ce80-df96-451f-9043-192fc3c8faac)
+
+* #### Add "Decode Base64 to Firefly Bitmap" and "Bitmap Painter"
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/79751339-7eb6-456b-976f-d7159ac03c51)
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/3132978e-b5ed-4e87-a0a8-a6e25fd31740)
+
+*#### Connect the component you would see the image!
+![image](https://github.com/Berkeley-MDes/24s-desinv-290/assets/157838810/bfbc93e7-e6da-4766-ac7c-ff14ef58a098)
+
+
 
 
 
