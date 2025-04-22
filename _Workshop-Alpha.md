@@ -1,7 +1,7 @@
 by RIETSCHEL Moritz & WANG Shaoyi
 # Open AI in Grasshopper
 
-<img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/9.gif?raw=true" width="75%">
+<img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/9.gif?raw=true" width="75%">
 
 
 
@@ -40,17 +40,17 @@ In advance of this workshop, students should complete the following steps:
 
     * Search “PackageManager” in Rhino Command line 
 
-        <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/1.png?raw=true" width="20%">
+        <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/1.png?raw=true" width="20%">
 
     * Search “BitmapPlus” and install
       
-        <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/2.png?raw=true" width="20%">
+        <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/2.png?raw=true" width="20%">
     * Restart Rhino
 
 * Buy some [OpenAI credits](https://platform.openai.com/account/billing/overview) (5$ is enough). 
   * This is not the same as a ChatGPT subscription. Please buy the credits at least one day before the workshop, they take some time to show up in your account.
 
-     <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/3.png?raw=true" width="40%">
+     <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/3.png?raw=true" width="40%">
 
 
 * Make sure you have administrator privileges on your computer. If the computer is yours, this should be no problem.
@@ -73,18 +73,18 @@ In advance of this workshop, students should complete the following steps:
 * Drag the Maths -> Python 3 Script Component
 * Zoom in the component and add the number of inputs and outputs by clicking on the black “+” (We need 3 inputs and 2 outputs)
       
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/4.png?raw=true" width="10%">
+    <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/4.png?raw=true" width="10%">
 
 * Right-click on each input/output, and change their names as follows (we need two components, one for text and one for image, do it by ctrl-c and ctrl-v):
       
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/5.png?raw=true" width="30%">
+    <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/5.png?raw=true" width="30%">
 
 #### 3. ChatGPT in Grasshopper
 
 * Attach panels, sliders, and toggles to the component for text generation
   * Make sure the toggle is False before you start
 
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/6.png?raw=true" width="50%">
+    <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/6.png?raw=true" width="50%">
 
 * Input your API key
   * Go to https://platform.openai.com/api-keys and get an API key
@@ -157,11 +157,11 @@ Next is inserting your API key. Then, we defined the generate_text function, in 
   * Make sure the toggle is False before you start
   * For PC users, set up the components with Bitmap+, this helps you visualize the image in Grasshopper
 
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/7.png?raw=true" width="50%">
+    <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/7.png?raw=true" width="50%">
 
   * For Mac users, attach a panel to "image", here will return a URL, and you can copy the URL to your browser
 
-    <img src="https://github.com/Wang-Shaoyi/Storing/blob/main/images/8.png?raw=true" width="50%">
+    <img src="https://github.com/Wang-Shaoyi/myFiles/blob/main/desinvimages/8.png?raw=true" width="50%">
 
 * Other steps are the same as in the previous part except for the code:
 
