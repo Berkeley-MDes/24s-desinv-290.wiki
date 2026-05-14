@@ -1,4 +1,4 @@
-by SITA John & CHEN Jeremy
+by CHEN Jeremy & SITA John
 # Web Maps Basics
 
 <img width="400" alt="240227_Map01" src="https://github.com/Berkeley-MDes/24s-desinv-290/assets/70067477/3e10732a-2458-4c80-a01d-f08386fed49f">
